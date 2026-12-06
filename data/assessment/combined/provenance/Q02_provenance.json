@@ -1,0 +1,328 @@
+{
+  "query_id": "Q02",
+  "query": "medieval economic strategy",
+  "documents": [
+    {
+      "assessment_id": "CB-Q02-001",
+      "app_id": "56707",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 3.9303,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.23783851416073082,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-002",
+      "app_id": "296",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Medieval Merchant",
+          "result_url": "https://boardgamegeek.com/boardgame/296/medieval-merchant",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 4.2757,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.2724492203236288,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-003",
+      "app_id": "17855",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.2404416523139647,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-004",
+      "app_id": "385610",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Kutná Hora: The City of Silver",
+          "result_url": "https://boardgamegeek.com/boardgame/385610/kutna-hora-the-city-of-silver",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 3.7935,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-005",
+      "app_id": "348",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Merchants of the Middle Ages (1999)",
+          "result_url": "https://boardgamegeek.com/boardgame/348/merchants-of-the-middle-ages",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 3.8887,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-006",
+      "app_id": "255042",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 4.0784,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.2557323029206767,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-007",
+      "app_id": "1014",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 4.1245,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.2605598285529367,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-008",
+      "app_id": "345520",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.2650915230816319,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-009",
+      "app_id": "911",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Empires of the Middle Ages",
+          "result_url": "https://boardgamegeek.com/boardgame/911/empires-of-the-middle-ages",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Empires of the Middle Ages (1980)",
+          "result_url": "https://boardgamegeek.com/boardgame/911/empires-of-the-middle-ages/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-010",
+      "app_id": "216849",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.24035364031861112,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-011",
+      "app_id": "78733",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 3.812,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-012",
+      "app_id": "163839",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 4.381,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-013",
+      "app_id": "45319",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.2433232375317835,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-014",
+      "app_id": "119881",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Medioevo Universale",
+          "result_url": "https://boardgamegeek.com/boardgame/119881/medioevo-universale",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 4.0387,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q02-015",
+      "app_id": "46323",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Warlords of Europe",
+          "result_url": "https://boardgamegeek.com/boardgame/46323/warlords-of-europe",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 4.0897,
+          "report": "medieval_economic_strategy_20261123_050243_842434.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.23614245870669684,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q02-016",
+      "app_id": "21355",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.24895538235967016,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "227502",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Medieval",
+          "result_url": "https://boardgamegeek.com/boardgame/227502/medieval",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        }
+      ]
+    },
+    {
+      "app_id": "452006",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Feodàlis",
+          "result_url": "https://boardgamegeek.com/boardgame/452006/feodalis",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        }
+      ]
+    },
+    {
+      "app_id": "481453",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Principe",
+          "result_url": "https://boardgamegeek.com/boardgame/481453/principe",
+          "search_expression": "site:boardgamegeek.com/boardgame medieval economic strategy"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "description": "Unified relevance-assessment pool from selected TF-IDF, Lucene BM25 BGG-only and Google BGG search results.",
+  "source_dataset": {
+    "filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": 17648
+  },
+  "systems": [
+    "tfidf",
+    "lucene_bgg_only",
+    "google"
+  ],
+  "tfidf_configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+  "top_k_per_system": 10,
+  "random_seed": 20261206,
+  "assessment_scale": {
+    "0": "Not relevant",
+    "1": "Partially relevant",
+    "2": "Highly relevant"
+  },
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "cooperative disease",
+      "unique_candidates": 15,
+      "reused_grades": 12,
+      "new_grades_required": 3,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 6
+      },
+      "assessment_file": "Q01_cooperative_disease.tsv",
+      "provenance_file": "provenance/Q01_provenance.json",
+      "excluded_google_candidates": 4
+    },
+    {
+      "query_id": "Q02",
+      "query": "medieval economic strategy",
+      "unique_candidates": 16,
+      "reused_grades": 1,
+      "new_grades_required": 15,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 7
+      },
+      "assessment_file": "Q02_medieval_economic_strategy.tsv",
+      "provenance_file": "provenance/Q02_provenance.json",
+      "excluded_google_candidates": 3
+    },
+    {
+      "query_id": "Q03",
+      "query": "space exploration",
+      "unique_candidates": 20,
+      "reused_grades": 0,
+      "new_grades_required": 20,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 7
+      },
+      "assessment_file": "Q03_space_exploration.tsv",
+      "provenance_file": "provenance/Q03_provenance.json",
+      "excluded_google_candidates": 3
+    },
+    {
+      "query_id": "Q04",
+      "query": "deck building fantasy",
+      "unique_candidates": 21,
+      "reused_grades": 0,
+      "new_grades_required": 21,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 8
+      },
+      "assessment_file": "Q04_deck_building_fantasy.tsv",
+      "provenance_file": "provenance/Q04_provenance.json",
+      "excluded_google_candidates": 2
+    },
+    {
+      "query_id": "Q05",
+      "query": "hidden role deduction",
+      "unique_candidates": 16,
+      "reused_grades": 0,
+      "new_grades_required": 16,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 5
+      },
+      "assessment_file": "Q05_hidden_role_deduction.tsv",
+      "provenance_file": "provenance/Q05_provenance.json",
+      "excluded_google_candidates": 5
+    },
+    {
+      "query_id": "Q06",
+      "query": "civilization development",
+      "unique_candidates": 15,
+      "reused_grades": 0,
+      "new_grades_required": 15,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 4
+      },
+      "assessment_file": "Q06_civilization_development.tsv",
+      "provenance_file": "provenance/Q06_provenance.json",
+      "excluded_google_candidates": 5
+    },
+    {
+      "query_id": "Q07",
+      "query": "train route building",
+      "unique_candidates": 19,
+      "reused_grades": 0,
+      "new_grades_required": 19,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 6
+      },
+      "assessment_file": "Q07_train_route_building.tsv",
+      "provenance_file": "provenance/Q07_provenance.json",
+      "excluded_google_candidates": 4
+    },
+    {
+      "query_id": "Q08",
+      "query": "negotiation trading",
+      "unique_candidates": 22,
+      "reused_grades": 0,
+      "new_grades_required": 22,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 9
+      },
+      "assessment_file": "Q08_negotiation_trading.tsv",
+      "provenance_file": "provenance/Q08_provenance.json",
+      "excluded_google_candidates": 1
+    },
+    {
+      "query_id": "Q09",
+      "query": "solo adventure campaign",
+      "unique_candidates": 15,
+      "reused_grades": 0,
+      "new_grades_required": 15,
+      "appearances_by_system": {
+        "tfidf": 10,
+        "lucene_bgg_only": 10,
+        "google": 6
+      },
+      "assessment_file": "Q09_solo_adventure_campaign.tsv",
+      "provenance_file": "provenance/Q09_provenance.json",
+      "excluded_google_candidates": 2
+    }
+  ],
+  "total_unique_candidates": 159,
+  "total_reused_grades": 13,
+  "total_new_grades_required": 146,
+  "total_excluded_google_candidates": 29
+}

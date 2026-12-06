@@ -1,0 +1,340 @@
+{
+  "query_id": "Q05",
+  "query": "hidden role deduction",
+  "documents": [
+    {
+      "assessment_id": "CB-Q05-001",
+      "app_id": "359235",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 5.4165,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.32914942066240616,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-002",
+      "app_id": "403000",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 4.957,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-003",
+      "app_id": "193213",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 5.5025,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.3371427976854057,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-004",
+      "app_id": "153064",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 5.0177,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-005",
+      "app_id": "359527",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 5.4519,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.3137434360788295,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-006",
+      "app_id": "339647",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 5.2481,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.31767091887247767,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-007",
+      "app_id": "134352",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Two Rooms and a Boom",
+          "result_url": "https://boardgamegeek.com/boardgame/134352/two-rooms-and-a-boom",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 5.0328,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.3047618695870156,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-008",
+      "app_id": "271601",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Feed the Kraken",
+          "result_url": "https://boardgamegeek.com/boardgame/271601/feed-the-kraken",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-009",
+      "app_id": "192927",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 5.4562,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.2930506128546465,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-010",
+      "app_id": "204431",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.3364170111479069,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-011",
+      "app_id": "156129",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Deception: Murder in Kong Kong (2014)",
+          "result_url": "https://boardgamegeek.com/boardgame/156129/deception-murder-in-hong-kong",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-012",
+      "app_id": "313262",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 5.1693,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.2988771522001127,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-013",
+      "app_id": "162660",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Secret Moon",
+          "result_url": "https://boardgamegeek.com/boardgame/162660/secret-moon/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-014",
+      "app_id": "373709",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.31059689067913704,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-015",
+      "app_id": "225167",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 5.2866,
+          "report": "hidden_role_deduction_20261123_050243_908534.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.32484865609345853,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q05-016",
+      "app_id": "291847",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Mantis Falls",
+          "result_url": "https://boardgamegeek.com/boardgame/291847/mantis-falls",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "365121",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "M.O.R.P.H.O.",
+          "result_url": "https://boardgamegeek.com/boardgame/365121/morpho/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ]
+    },
+    {
+      "app_id": "436655",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Exposure",
+          "result_url": "https://boardgamegeek.com/boardgame/436655/exposure",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ]
+    },
+    {
+      "app_id": "448652",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "IAgente",
+          "result_url": "https://boardgamegeek.com/boardgame/448652/iagente",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ]
+    },
+    {
+      "app_id": "461291",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Jane Siavash",
+          "result_url": "https://boardgamegeek.com/boardgame/461291/jane-siavash",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ]
+    },
+    {
+      "app_id": "471535",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "El Centinela",
+          "result_url": "https://boardgamegeek.com/boardgame/471535/el-centinela",
+          "search_expression": "site:boardgamegeek.com/boardgame hidden role deduction"
+        }
+      ]
+    }
+  ]
+}

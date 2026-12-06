@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "description": "Evaluation of TF-IDF, Lucene BM25 and Google rankings against manually assessed pooled relevance judgments.",
+  "configuration": {
+    "top_k": 10,
+    "tfidf_configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+    "systems": [
+      "tfidf",
+      "lucene_bgg_only",
+      "google"
+    ],
+    "queries": [
+      {
+        "query_id": "Q01",
+        "query": "cooperative disease"
+      },
+      {
+        "query_id": "Q02",
+        "query": "medieval economic strategy"
+      },
+      {
+        "query_id": "Q03",
+        "query": "space exploration"
+      },
+      {
+        "query_id": "Q04",
+        "query": "deck building fantasy"
+      },
+      {
+        "query_id": "Q05",
+        "query": "hidden role deduction"
+      },
+      {
+        "query_id": "Q06",
+        "query": "civilization development"
+      },
+      {
+        "query_id": "Q07",
+        "query": "train route building"
+      },
+      {
+        "query_id": "Q08",
+        "query": "negotiation trading"
+      },
+      {
+        "query_id": "Q09",
+        "query": "solo adventure campaign"
+      }
+    ]
+  },
+  "source_dataset": {
+    "filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "document_count": 17648,
+    "sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "identity_source": "data/assessment/combined/manifest.json",
+    "note": "Dataset identity is inherited from the assessment-pool manifest. The evaluator does not independently reload or verify the original dataset."
+  },
+  "input_files": {
+    "data/comparison_results/tfidf_vs_lucene/rankings_long.tsv": "7e3acdc68c9c90c1001194d9df0038f9e57519eed3f2e678390664ec94c3ccdb",
+    "data/google/google_results.tsv": "6f5473b512ee298ea6eb03c702c16e1de486de10293d4ac216f4690c9d48dd61",
+    "data/assessment/combined/manifest.json": "54c90e3276a662be1dfe36f24e03591b1fa065605b3f2273361d1693a4ff4374",
+    "data/lucene_experiment_results/bgg_only/civilization_development_20261123_050243_922577.json": "037285a48623848c16c7a1c3a606da5b6f88b0e1a2258240bcf26ae992883fe9",
+    "data/lucene_experiment_results/bgg_only/cooperative_disease_20261123_050243_806693.json": "773c9285a3c10466ff707ed3427e1dc6e63eaa4ca830191147adba798426096a",
+    "data/lucene_experiment_results/bgg_only/deck_building_fantasy_20261123_050243_884491.json": "ee4a140e8c871784cdd7de3a1fbc4d69eb257174adff4c33727a1a6e138bf6a1",
+    "data/lucene_experiment_results/bgg_only/hidden_role_deduction_20261123_050243_908534.json": "09fa51b91acf6c1e9ac8d6ee5762eaf39286f0e3ac5d64666bdfd6f1f3b2dc94",
+    "data/lucene_experiment_results/bgg_only/medieval_economic_strategy_20261123_050243_842434.json": "0e407c7b9ba55b92596bddeade96ec10df25c205bb9b4561e19b1ec1185fba3a",
+    "data/lucene_experiment_results/bgg_only/negotiation_trading_20261123_050243_953390.json": "8ef56874754fd111fd1f2233ba4ef2e969c0bbba04e951322b3736ea973439bb",
+    "data/lucene_experiment_results/bgg_only/solo_adventure_campaign_20261123_050243_975570.json": "b9778db738fa1ab0dcd6fc8dc85512f7e1cbb104ba7ee05bd0eedccf98b7e447",
+    "data/lucene_experiment_results/bgg_only/space_exploration_20261123_050243_861523.json": "6de8c56ab93741260848c281d1b405d4999c9e60252a6722bc369333ec0d736d",
+    "data/lucene_experiment_results/bgg_only/train_route_building_20261123_050243_939409.json": "c3e97fa71806dbc0e2da9288e3c24fd438800901bf0329e113a07d12456cfe38",
+    "data/assessment/combined_completed/Q01_cooperative_disease.tsv": "c7154f7b893c1029d051acade3703e7f5d86f7b1a433c3ecc8983522b9be34c5",
+    "data/assessment/combined_completed/Q02_medieval_economic_strategy.tsv": "c5387876d3f02a822b2f91df50cb0ec47c1a1a97cf335c3f2d6f7fbe82ca6f0c",
+    "data/assessment/combined_completed/Q03_space_exploration.tsv": "87215d10ba2e52d5c82946245a7f30dd675f84b68a39c7c72cdd30c6334185fa",
+    "data/assessment/combined_completed/Q04_deck_building_fantasy.tsv": "5a3c5463b5a402f73bb6b586ba264e1daa9117c2a43c48289661868f71dca061",
+    "data/assessment/combined_completed/Q05_hidden_role_deduction.tsv": "0a842e628ca9d50ebba2a8fdedb09f3c5fcbf3f140b424ca95ce2c9ea168e7eb",
+    "data/assessment/combined_completed/Q06_civilization_development.tsv": "79fc667a79e92638325d41921c77814403915d60ce3d71fd8b77ffeffb05d0b3",
+    "data/assessment/combined_completed/Q07_train_route_building.tsv": "9e3758be5ff03acfe9160ffb45940294f24b41988523912a8d912f1f105f5b24",
+    "data/assessment/combined_completed/Q08_negotiation_trading.tsv": "0d28a412e5f5aae65f4b8ec170cba01b1023624fe2b91eaea547caebed3aed02",
+    "data/assessment/combined_completed/Q09_solo_adventure_campaign.tsv": "002171529e327b91e9ee545c260b31d74393d0f27face3861c69db03124c3779"
+  },
+  "validation": {
+    "query_count": 9,
+    "system_count": 3,
+    "judged_candidates": 159,
+    "relevant_candidates": 144,
+    "tfidf_result_positions": 90,
+    "lucene_result_positions": 90,
+    "google_result_positions": 90,
+    "google_duplicate_positions": 6,
+    "google_unmapped_positions": 2
+  },
+  "metric_definitions": {
+    "precision_at_10": "Relevant results among the first 10 divided by 10. Grades 1 and 2 count as relevant.",
+    "pooled_recall_at_10": "Unique relevant results retrieved in the first 10 divided by all relevant candidates in that query's assessment pool.",
+    "f1_at_10": "Harmonic mean of Precision@10 and pooled Recall@10.",
+    "ndcg_at_10": "Normalized discounted cumulative gain using graded relevance gains of 2^grade - 1.",
+    "pooled_ap_at_10": "Average precision over the first 10 ranks, divided by the number of relevant candidates in the assessment pool.",
+    "macro_averaging": "Arithmetic mean across the nine queries, with each query contributing equally."
+  },
+  "metrics_by_query": {
+    "Q01": {
+      "tfidf": {
+        "precision_at_10": 0.8,
+        "pooled_recall_at_10": 0.8,
+        "f1_at_10": 0.8000000000000002,
+        "ndcg_at_10": 0.8738207380596659,
+        "pooled_ap_at_10": 0.78,
+        "relevant_in_top10": 8,
+        "relevant_in_pool": 10
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 0.7,
+        "pooled_recall_at_10": 0.7,
+        "f1_at_10": 0.7,
+        "ndcg_at_10": 0.6608927564513516,
+        "pooled_ap_at_10": 0.47976190476190483,
+        "relevant_in_top10": 7,
+        "relevant_in_pool": 10
+      },
+      "google": {
+        "precision_at_10": 0.3,
+        "pooled_recall_at_10": 0.3,
+        "f1_at_10": 0.3,
+        "ndcg_at_10": 0.46461976949421696,
+        "pooled_ap_at_10": 0.22999999999999998,
+        "relevant_in_top10": 3,
+        "relevant_in_pool": 10
+      }
+    },
+    "Q02": {
+      "tfidf": {
+        "precision_at_10": 0.6,
+        "pooled_recall_at_10": 0.5,
+        "f1_at_10": 0.5454545454545454,
+        "ndcg_at_10": 0.48575891074856775,
+        "pooled_ap_at_10": 0.3532407407407407,
+        "relevant_in_top10": 6,
+        "relevant_in_pool": 12
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.8333333333333334,
+        "f1_at_10": 0.9090909090909091,
+        "ndcg_at_10": 0.9016878981821421,
+        "pooled_ap_at_10": 0.8333333333333334,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 12
+      },
+      "google": {
+        "precision_at_10": 0.6,
+        "pooled_recall_at_10": 0.5,
+        "f1_at_10": 0.5454545454545454,
+        "ndcg_at_10": 0.6090126408394388,
+        "pooled_ap_at_10": 0.3643518518518518,
+        "relevant_in_top10": 6,
+        "relevant_in_pool": 12
+      }
+    },
+    "Q03": {
+      "tfidf": {
+        "precision_at_10": 0.8,
+        "pooled_recall_at_10": 0.4444444444444444,
+        "f1_at_10": 0.5714285714285714,
+        "ndcg_at_10": 0.44853918833875256,
+        "pooled_ap_at_10": 0.3378968253968254,
+        "relevant_in_top10": 8,
+        "relevant_in_pool": 18
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.5555555555555556,
+        "f1_at_10": 0.7142857142857143,
+        "ndcg_at_10": 0.8990684392693267,
+        "pooled_ap_at_10": 0.5555555555555556,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 18
+      },
+      "google": {
+        "precision_at_10": 0.5,
+        "pooled_recall_at_10": 0.2777777777777778,
+        "f1_at_10": 0.35714285714285715,
+        "ndcg_at_10": 0.42515694091217593,
+        "pooled_ap_at_10": 0.17438271604938269,
+        "relevant_in_top10": 5,
+        "relevant_in_pool": 18
+      }
+    },
+    "Q04": {
+      "tfidf": {
+        "precision_at_10": 0.9,
+        "pooled_recall_at_10": 0.47368421052631576,
+        "f1_at_10": 0.6206896551724138,
+        "ndcg_at_10": 0.7284550136059352,
+        "pooled_ap_at_10": 0.4559941520467837,
+        "relevant_in_top10": 9,
+        "relevant_in_pool": 19
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.5263157894736842,
+        "f1_at_10": 0.6896551724137931,
+        "ndcg_at_10": 0.9510907186004267,
+        "pooled_ap_at_10": 0.5263157894736842,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 19
+      },
+      "google": {
+        "precision_at_10": 0.7,
+        "pooled_recall_at_10": 0.3684210526315789,
+        "f1_at_10": 0.48275862068965514,
+        "ndcg_at_10": 0.6874708847784538,
+        "pooled_ap_at_10": 0.26361737677527153,
+        "relevant_in_top10": 7,
+        "relevant_in_pool": 19
+      }
+    },
+    "Q05": {
+      "tfidf": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.625,
+        "f1_at_10": 0.7692307692307693,
+        "ndcg_at_10": 0.7606971932189102,
+        "pooled_ap_at_10": 0.625,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 16
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.625,
+        "f1_at_10": 0.7692307692307693,
+        "ndcg_at_10": 0.8532721558012799,
+        "pooled_ap_at_10": 0.625,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 16
+      },
+      "google": {
+        "precision_at_10": 0.5,
+        "pooled_recall_at_10": 0.3125,
+        "f1_at_10": 0.38461538461538464,
+        "ndcg_at_10": 0.5442213638169618,
+        "pooled_ap_at_10": 0.2013888888888889,
+        "relevant_in_top10": 5,
+        "relevant_in_pool": 16
+      }
+    },
+    "Q06": {
+      "tfidf": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.6666666666666666,
+        "f1_at_10": 0.8,
+        "ndcg_at_10": 0.8743705652481898,
+        "pooled_ap_at_10": 0.6666666666666666,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 15
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.6666666666666666,
+        "f1_at_10": 0.8,
+        "ndcg_at_10": 0.9074250374176303,
+        "pooled_ap_at_10": 0.6666666666666666,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 15
+      },
+      "google": {
+        "precision_at_10": 0.4,
+        "pooled_recall_at_10": 0.26666666666666666,
+        "f1_at_10": 0.32,
+        "ndcg_at_10": 0.3718350524306281,
+        "pooled_ap_at_10": 0.12666666666666665,
+        "relevant_in_top10": 4,
+        "relevant_in_pool": 15
+      }
+    },
+    "Q07": {
+      "tfidf": {
+        "precision_at_10": 0.8,
+        "pooled_recall_at_10": 0.47058823529411764,
+        "f1_at_10": 0.5925925925925927,
+        "ndcg_at_10": 0.6568919318197834,
+        "pooled_ap_at_10": 0.3577731092436975,
+        "relevant_in_top10": 8,
+        "relevant_in_pool": 17
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 0.9,
+        "pooled_recall_at_10": 0.5294117647058824,
+        "f1_at_10": 0.6666666666666667,
+        "ndcg_at_10": 0.7869045571320277,
+        "pooled_ap_at_10": 0.46496265172735757,
+        "relevant_in_top10": 9,
+        "relevant_in_pool": 17
+      },
+      "google": {
+        "precision_at_10": 0.6,
+        "pooled_recall_at_10": 0.35294117647058826,
+        "f1_at_10": 0.4444444444444445,
+        "ndcg_at_10": 0.5363559634917963,
+        "pooled_ap_at_10": 0.29166666666666663,
+        "relevant_in_top10": 6,
+        "relevant_in_pool": 17
+      }
+    },
+    "Q08": {
+      "tfidf": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.45454545454545453,
+        "f1_at_10": 0.625,
+        "ndcg_at_10": 0.42203467342381934,
+        "pooled_ap_at_10": 0.45454545454545453,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 22
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.45454545454545453,
+        "f1_at_10": 0.625,
+        "ndcg_at_10": 0.6132349178757018,
+        "pooled_ap_at_10": 0.45454545454545453,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 22
+      },
+      "google": {
+        "precision_at_10": 0.8,
+        "pooled_recall_at_10": 0.36363636363636365,
+        "f1_at_10": 0.5000000000000001,
+        "ndcg_at_10": 0.7821953337483128,
+        "pooled_ap_at_10": 0.32570346320346316,
+        "relevant_in_top10": 8,
+        "relevant_in_pool": 22
+      }
+    },
+    "Q09": {
+      "tfidf": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.6666666666666666,
+        "f1_at_10": 0.8,
+        "ndcg_at_10": 0.9477344873475498,
+        "pooled_ap_at_10": 0.6666666666666666,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 15
+      },
+      "lucene_bgg_only": {
+        "precision_at_10": 1.0,
+        "pooled_recall_at_10": 0.6666666666666666,
+        "f1_at_10": 0.8,
+        "ndcg_at_10": 0.955830517697074,
+        "pooled_ap_at_10": 0.6666666666666666,
+        "relevant_in_top10": 10,
+        "relevant_in_pool": 15
+      },
+      "google": {
+        "precision_at_10": 0.5,
+        "pooled_recall_at_10": 0.3333333333333333,
+        "f1_at_10": 0.4,
+        "ndcg_at_10": 0.5686052916990006,
+        "pooled_ap_at_10": 0.27777777777777773,
+        "relevant_in_top10": 5,
+        "relevant_in_pool": 15
+      }
+    }
+  },
+  "macro_averages": {
+    "tfidf": {
+      "precision_at_10": 0.8777777777777778,
+      "pooled_recall_at_10": 0.5668439642381851,
+      "f1_at_10": 0.680488459319877,
+      "ndcg_at_10": 0.6887003002012415,
+      "pooled_ap_at_10": 0.521975957256315
+    },
+    "lucene_bgg_only": {
+      "precision_at_10": 0.9555555555555555,
+      "pooled_recall_at_10": 0.6174994701052492,
+      "f1_at_10": 0.7415476924097614,
+      "ndcg_at_10": 0.8366007776029956,
+      "pooled_ap_at_10": 0.5858675580811803
+    },
+    "google": {
+      "precision_at_10": 0.5444444444444445,
+      "pooled_recall_at_10": 0.34169737450181203,
+      "f1_at_10": 0.4149350947052097,
+      "ndcg_at_10": 0.5543859156901094,
+      "pooled_ap_at_10": 0.2506172675422188
+    }
+  }
+}

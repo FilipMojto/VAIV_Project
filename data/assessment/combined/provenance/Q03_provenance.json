@@ -1,0 +1,356 @@
+{
+  "query_id": "Q03",
+  "query": "space exploration",
+  "documents": [
+    {
+      "assessment_id": "CB-Q03-001",
+      "app_id": "12873",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.25167218577844297,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-002",
+      "app_id": "105199",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Space Mission",
+          "result_url": "https://boardgamegeek.com/boardgame/105199/space-mission",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        },
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Space Mission",
+          "result_url": "https://boardgamegeek.com/boardgame/105199/space-mission",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-003",
+      "app_id": "404544",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 3.6471,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-004",
+      "app_id": "68305",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 3.8645,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-005",
+      "app_id": "192346",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.25882423783537356,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-006",
+      "app_id": "84419",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 3.8722,
+          "report": "space_exploration_20261123_050243_861523.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.23196527125061683,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-007",
+      "app_id": "330403",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.2537568937632311,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-008",
+      "app_id": "172737",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "High Frontier (Third Edition)",
+          "result_url": "https://boardgamegeek.com/boardgame/172737/high-frontier-third-edition",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 3.7752,
+          "report": "space_exploration_20261123_050243_861523.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.24484572065595128,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-009",
+      "app_id": "450368",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.23155239225855886,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-010",
+      "app_id": "214029",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "SpaceCorp: 2025-2300AD",
+          "result_url": "https://boardgamegeek.com/boardgame/214029/spacecorp-2025-2300ad",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 3.6902,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-011",
+      "app_id": "3639",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.25037824095532074,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-012",
+      "app_id": "157135",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 3.6288,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-013",
+      "app_id": "197320",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.23130134926842255,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-014",
+      "app_id": "235817",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Space Explorers",
+          "result_url": "https://boardgamegeek.com/boardgame/235817/space-explorers/credits",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        },
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Space Explorers",
+          "result_url": "https://boardgamegeek.com/boardgame/235817/space-explorers",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-015",
+      "app_id": "5220",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 3.6559,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-016",
+      "app_id": "325494",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "ISS Vanguard",
+          "result_url": "https://boardgamegeek.com/boardgame/325494/iss-vanguard",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-017",
+      "app_id": "327900",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.2715666786251053,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-018",
+      "app_id": "124147",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 3.6855,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-019",
+      "app_id": "185302",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 3.9311,
+          "report": "space_exploration_20261123_050243_861523.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q03-020",
+      "app_id": "477606",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 3.7547,
+          "report": "space_exploration_20261123_050243_861523.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.2561584188687253,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "105350",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Starship! The Game of Space Exploration (2011)",
+          "result_url": "https://boardgamegeek.com/boardgame/105350/starship-the-game-of-space-exploration/ratings?rated=1&status=own",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ]
+    },
+    {
+      "app_id": "346246",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Space Explorers: Age of Ambition",
+          "result_url": "https://boardgamegeek.com/boardgame/346246/space-explorers-age-of-ambition",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ]
+    },
+    {
+      "app_id": "43238",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "The Conquest of Space: Rules Update #1 (1978)",
+          "result_url": "https://boardgamegeek.com/boardgame/43238/the-conquest-of-space-rules-update-1",
+          "search_expression": "site:boardgamegeek.com/boardgame space exploration"
+        }
+      ]
+    }
+  ]
+}

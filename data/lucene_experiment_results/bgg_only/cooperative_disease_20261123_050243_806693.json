@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.801490+01:00",
+  "query": {
+    "id": "Q01",
+    "text": "cooperative disease"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1051
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.09869119299401063
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "157789",
+      "game_title": "Pandemic: Contagion",
+      "score": 4.9536
+    },
+    {
+      "rank": 2,
+      "app_id": "161936",
+      "game_title": "Pandemic Legacy: Season 1",
+      "score": 4.808
+    },
+    {
+      "rank": 3,
+      "app_id": "301919",
+      "game_title": "Pandemic: Hot Zone – North America",
+      "score": 4.5349
+    },
+    {
+      "rank": 4,
+      "app_id": "30549",
+      "game_title": "Pandemic",
+      "score": 4.5215
+    },
+    {
+      "rank": 5,
+      "app_id": "150658",
+      "game_title": "Pandemic: The Cure",
+      "score": 4.4779
+    },
+    {
+      "rank": 6,
+      "app_id": "230765",
+      "game_title": "Side Effects",
+      "score": 4.4235
+    },
+    {
+      "rank": 7,
+      "app_id": "175095",
+      "game_title": "Dawn of the Zeds (Third Edition)",
+      "score": 4.3153
+    },
+    {
+      "rank": 8,
+      "app_id": "35047",
+      "game_title": "Black Death v1.01",
+      "score": 4.2063
+    },
+    {
+      "rank": 9,
+      "app_id": "419293",
+      "game_title": "Medical Mysteries: Miami Flatline",
+      "score": 4.1873
+    },
+    {
+      "rank": 10,
+      "app_id": "207310",
+      "game_title": "Infected",
+      "score": 4.1132
+    },
+    {
+      "rank": 11,
+      "app_id": "335541",
+      "game_title": "We Care: A Grizzled Game",
+      "score": 4.1132
+    },
+    {
+      "rank": 12,
+      "app_id": "198928",
+      "game_title": "Iberia",
+      "score": 3.9646
+    },
+    {
+      "rank": 13,
+      "app_id": "144826",
+      "game_title": "Zombie 15'",
+      "score": 3.8412
+    },
+    {
+      "rank": 14,
+      "app_id": "420863",
+      "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+      "score": 3.8412
+    },
+    {
+      "rank": 15,
+      "app_id": "205716",
+      "game_title": "New Angeles",
+      "score": 3.6031
+    },
+    {
+      "rank": 16,
+      "app_id": "228452",
+      "game_title": "Adamastor",
+      "score": 3.3927
+    },
+    {
+      "rank": 17,
+      "app_id": "195162",
+      "game_title": "Plague Inc.: The Board Game",
+      "score": 3.3811
+    },
+    {
+      "rank": 18,
+      "app_id": "200057",
+      "game_title": "Pioneer Days",
+      "score": 3.2527
+    },
+    {
+      "rank": 19,
+      "app_id": "201406",
+      "game_title": "OrganATTACK!",
+      "score": 3.0324
+    },
+    {
+      "rank": 20,
+      "app_id": "299104",
+      "game_title": "Apex Theropod Deck Building Game: Collected Edition",
+      "score": 2.7413
+    }
+  ]
+}

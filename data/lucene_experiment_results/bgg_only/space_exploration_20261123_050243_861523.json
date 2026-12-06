@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.857031+01:00",
+  "query": {
+    "id": "Q03",
+    "text": "space exploration"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1294
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.00919928200164577
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "185302",
+      "game_title": "Xtronaut: The Game of Solar System Exploration",
+      "score": 3.9311
+    },
+    {
+      "rank": 2,
+      "app_id": "84419",
+      "game_title": "Space Empires 4X",
+      "score": 3.8722
+    },
+    {
+      "rank": 3,
+      "app_id": "68305",
+      "game_title": "High Frontier Expansion",
+      "score": 3.8645
+    },
+    {
+      "rank": 4,
+      "app_id": "172737",
+      "game_title": "High Frontier (Third Edition)",
+      "score": 3.7752
+    },
+    {
+      "rank": 5,
+      "app_id": "477606",
+      "game_title": "High Frontier 4 All: The Right Stuff",
+      "score": 3.7547
+    },
+    {
+      "rank": 6,
+      "app_id": "214029",
+      "game_title": "SpaceCorp: 2025-2300AD",
+      "score": 3.6902
+    },
+    {
+      "rank": 7,
+      "app_id": "124147",
+      "game_title": "High Frontier Colonization",
+      "score": 3.6855
+    },
+    {
+      "rank": 8,
+      "app_id": "5220",
+      "game_title": "Star Trek Game",
+      "score": 3.6559
+    },
+    {
+      "rank": 9,
+      "app_id": "404544",
+      "game_title": "Dangerous Space: Core Set",
+      "score": 3.6471
+    },
+    {
+      "rank": 10,
+      "app_id": "157135",
+      "game_title": "Destination: Neptune",
+      "score": 3.6288
+    },
+    {
+      "rank": 11,
+      "app_id": "192346",
+      "game_title": "Edenia",
+      "score": 3.6246
+    },
+    {
+      "rank": 12,
+      "app_id": "3639",
+      "game_title": "Strange New Worlds",
+      "score": 3.6214
+    },
+    {
+      "rank": 13,
+      "app_id": "405296",
+      "game_title": "For All Mankind",
+      "score": 3.6133
+    },
+    {
+      "rank": 14,
+      "app_id": "354425",
+      "game_title": "Distant Suns",
+      "score": 3.5798
+    },
+    {
+      "rank": 15,
+      "app_id": "265017",
+      "game_title": "Tortuga 2199",
+      "score": 3.5323
+    },
+    {
+      "rank": 16,
+      "app_id": "243358",
+      "game_title": "Space Park",
+      "score": 3.5323
+    },
+    {
+      "rank": 17,
+      "app_id": "1897",
+      "game_title": "The Starfarers of Catan",
+      "score": 3.5291
+    },
+    {
+      "rank": 18,
+      "app_id": "233803",
+      "game_title": "Space Race: The Card Game – Interkosmos",
+      "score": 3.504
+    },
+    {
+      "rank": 19,
+      "app_id": "402764",
+      "game_title": "Master of Orion: Ad Astra",
+      "score": 3.4957
+    },
+    {
+      "rank": 20,
+      "app_id": "2678",
+      "game_title": "Voyage of the B.S.M. Pandora",
+      "score": 3.4928
+    }
+  ]
+}

@@ -24,6 +24,11 @@ TFIDF_COMPLETED_DIR = Path("data/assessment/completed")
 LUCENE_ASSESSMENT_DIR = Path("data/assessment/lucene_extension")
 LUCENE_COMPLETED_DIR = Path("data/assessment/lucene_extension_completed")
 
+GOOGLE_ASSESSMENT_DIR = Path("data/assessment/google_extension")
+GOOGLE_COMPLETED_DIR = Path("data/assessment/google_extension_completed")
+
+COMBINED_ASSESSMENT_DIR = Path("data/assessment/combined")
+COMBINED_COMPLETED_DIR = Path("data/assessment/combined_completed")
 
 QUERIES = {
     "Q01": {
@@ -179,6 +184,12 @@ def resolve_paths(query_id: str, source: str) -> tuple[Path, Path]:
     elif source == "lucene":
         assessment_dir = LUCENE_ASSESSMENT_DIR
         completed_dir = LUCENE_COMPLETED_DIR
+    elif source == "google":
+        assessment_dir = GOOGLE_ASSESSMENT_DIR
+        completed_dir = GOOGLE_COMPLETED_DIR
+    elif source == "combined":
+        assessment_dir = COMBINED_ASSESSMENT_DIR
+        completed_dir = COMBINED_COMPLETED_DIR
     else:
         raise ValueError(f"Unknown assessment source: {source}")
 
@@ -463,7 +474,7 @@ def main() -> None:
     parser.add_argument(
         "--source",
         default="tfidf",
-        choices=["tfidf", "lucene"],
+        choices=["tfidf", "lucene", "google", "combined"],
         help="Assessment pool source (default: tfidf).",
     )
 
@@ -478,14 +489,14 @@ def main() -> None:
     )
 
     if not source_path.is_file():
-        if args.source == "lucene":
+        if args.source in {"lucene", "google"}:
             print(
-                f"No Lucene extension assessment file exists for "
-                f"{query_id} ({query['name']})."
+                f"No {args.source.upper()} extension assessment file exists "
+                f"for {query_id} ({query['name']})."
             )
             print(
-                "This query had no additional Lucene documents "
-                "outside its original TF-IDF assessment pool."
+                f"This query had no additional {args.source.upper()} documents "
+                "outside the existing assessment pools."
             )
             return
 

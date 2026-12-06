@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.905547+01:00",
+  "query": {
+    "id": "Q05",
+    "text": "hidden role deduction"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1225
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.016218138000112958
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "193213",
+      "game_title": "Millions of Dollars",
+      "score": 5.5025
+    },
+    {
+      "rank": 2,
+      "app_id": "192927",
+      "game_title": "Last Friday",
+      "score": 5.4562
+    },
+    {
+      "rank": 3,
+      "app_id": "359527",
+      "game_title": "Hidden Leaders (Kickstarter Edition)",
+      "score": 5.4519
+    },
+    {
+      "rank": 4,
+      "app_id": "359235",
+      "game_title": "Death Note: Le Jeu d'Enquête",
+      "score": 5.4165
+    },
+    {
+      "rank": 5,
+      "app_id": "225167",
+      "game_title": "Human Punishment: Social Deduction 2.0",
+      "score": 5.2866
+    },
+    {
+      "rank": 6,
+      "app_id": "339647",
+      "game_title": "One Night Ultimate Werewolf: Epic Battle",
+      "score": 5.2481
+    },
+    {
+      "rank": 7,
+      "app_id": "313262",
+      "game_title": "Shamans",
+      "score": 5.1693
+    },
+    {
+      "rank": 8,
+      "app_id": "134352",
+      "game_title": "Two Rooms and a Boom",
+      "score": 5.0328
+    },
+    {
+      "rank": 9,
+      "app_id": "153064",
+      "game_title": "Good Cop Bad Cop",
+      "score": 5.0177
+    },
+    {
+      "rank": 10,
+      "app_id": "403000",
+      "game_title": "Traitors Aboard",
+      "score": 4.957
+    },
+    {
+      "rank": 11,
+      "app_id": "373709",
+      "game_title": "Werwölfe: Schnupperpack",
+      "score": 4.8772
+    },
+    {
+      "rank": 12,
+      "app_id": "176361",
+      "game_title": "One Night Revolution",
+      "score": 4.864
+    },
+    {
+      "rank": 13,
+      "app_id": "320718",
+      "game_title": "Hidden Leaders",
+      "score": 4.8604
+    },
+    {
+      "rank": 14,
+      "app_id": "204431",
+      "game_title": "One Night Ultimate Alien",
+      "score": 4.8373
+    },
+    {
+      "rank": 15,
+      "app_id": "470193",
+      "game_title": "Possess Me, Satan",
+      "score": 4.8177
+    },
+    {
+      "rank": 16,
+      "app_id": "163166",
+      "game_title": "One Night Ultimate Werewolf: Daybreak",
+      "score": 4.7683
+    },
+    {
+      "rank": 17,
+      "app_id": "343696",
+      "game_title": "Dune: Betrayal",
+      "score": 4.7041
+    },
+    {
+      "rank": 18,
+      "app_id": "370597",
+      "game_title": "Fugitive (Second Edition)",
+      "score": 4.7012
+    },
+    {
+      "rank": 19,
+      "app_id": "391824",
+      "game_title": "Clue Conspiracy",
+      "score": 4.6955
+    },
+    {
+      "rank": 20,
+      "app_id": "32969",
+      "game_title": "Innsmouth Escape",
+      "score": 4.678
+    }
+  ]
+}

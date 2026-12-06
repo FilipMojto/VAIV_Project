@@ -1,0 +1,355 @@
+{
+  "query_id": "Q07",
+  "query": "train route building",
+  "documents": [
+    {
+      "assessment_id": "CB-Q07-001",
+      "app_id": "445673",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Lightning Train",
+          "result_url": "https://boardgamegeek.com/boardgame/445673/lightning-train/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 6.1991,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.3477593358076215,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-002",
+      "app_id": "168",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Empire Builder",
+          "result_url": "https://boardgamegeek.com/boardgame/168/empire-builder",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-003",
+      "app_id": "205125",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 5.963,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.318316528406011,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-004",
+      "app_id": "235344",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 5.6805,
+          "report": "train_route_building_20261123_050243_939409.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-005",
+      "app_id": "424753",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 5.9225,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.3477318233212103,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-006",
+      "app_id": "39927",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 5.6889,
+          "report": "train_route_building_20261123_050243_939409.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-007",
+      "app_id": "38364",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 5.6173,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.3533748505727265,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-008",
+      "app_id": "147938",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 5.6241,
+          "report": "train_route_building_20261123_050243_939409.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-009",
+      "app_id": "138317",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.27878300798983463,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-010",
+      "app_id": "76674",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.31098701730033296,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-011",
+      "app_id": "2689",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "British Rails",
+          "result_url": "https://boardgamegeek.com/boardgame/2689/british-rails/ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-012",
+      "app_id": "341048",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Free Ride",
+          "result_url": "https://boardgamegeek.com/boardgame/341048/free-ride",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-013",
+      "app_id": "366488",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 5.9279,
+          "report": "train_route_building_20261123_050243_939409.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-014",
+      "app_id": "15999",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.3547467469682086,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-015",
+      "app_id": "418062",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Railroad Tiles",
+          "result_url": "https://boardgamegeek.com/boardgame/418062/railroad-tiles",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-016",
+      "app_id": "160069",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 5.7313,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.28995514268395534,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-017",
+      "app_id": "475595",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.2847434831559181,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-018",
+      "app_id": "33967",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 5.9344,
+          "report": "train_route_building_20261123_050243_939409.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.43856318051352394,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q07-019",
+      "app_id": "277184",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Across the United States",
+          "result_url": "https://boardgamegeek.com/boardgame/277184/across-the-united-states/ratings",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "119804",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Empire Express",
+          "result_url": "https://boardgamegeek.com/boardgame/119804/empire-express",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ]
+    },
+    {
+      "app_id": "229757",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Railway Rivals Map BU: Bulgaria (1992)",
+          "result_url": "https://boardgamegeek.com/boardgame/229757/railway-rivals-map-bu-bulgaria",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ]
+    },
+    {
+      "app_id": "299178",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Small Railroad Empires (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/299178/small-railroad-empires/videos/instructional",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ]
+    },
+    {
+      "app_id": "391043",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Trains on Tracks",
+          "result_url": "https://boardgamegeek.com/boardgame/391043/trains-on-tracks",
+          "search_expression": "site:boardgamegeek.com/boardgame train route building"
+        }
+      ]
+    }
+  ]
+}

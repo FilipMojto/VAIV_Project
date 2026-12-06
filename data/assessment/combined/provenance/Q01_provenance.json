@@ -1,0 +1,327 @@
+{
+  "query_id": "Q01",
+  "query": "cooperative disease",
+  "documents": [
+    {
+      "assessment_id": "CB-Q01-001",
+      "app_id": "230765",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 4.4235,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.16998763373075637,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "1"
+    },
+    {
+      "assessment_id": "CB-Q01-002",
+      "app_id": "157789",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Pandemic: Contagion",
+          "result_url": "https://boardgamegeek.com/boardgame/157789/pandemic-contagion/ratings?status=prevowned",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 4.9536,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.16652399533048817,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "1"
+    },
+    {
+      "assessment_id": "CB-Q01-003",
+      "app_id": "335541",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.1654387911576487,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-004",
+      "app_id": "150658",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 4.4779,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.17891232965475365,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-005",
+      "app_id": "35047",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 4.2063,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        }
+      ],
+      "reused_grade": "1"
+    },
+    {
+      "assessment_id": "CB-Q01-006",
+      "app_id": "232361",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "After the Virus",
+          "result_url": "https://boardgamegeek.com/boardgame/232361/after-the-virus",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q01-007",
+      "app_id": "161936",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Pandemic Legacy: Season 1",
+          "result_url": "https://boardgamegeek.com/boardgame/161936/pandemic-legacy-season-1",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 4.808,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.17838123834442074,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-008",
+      "app_id": "420863",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.178017995595467,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "1"
+    },
+    {
+      "assessment_id": "CB-Q01-009",
+      "app_id": "301919",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 4.5349,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.20573931483986813,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-010",
+      "app_id": "207310",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 4.1132,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.19463930716956007,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-011",
+      "app_id": "315196",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Dungeons & Dragons: Adventure Begins",
+          "result_url": "https://boardgamegeek.com/boardgame/315196/dungeons-and-dragons-adventure-begins",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q01-012",
+      "app_id": "175095",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 4.3153,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        }
+      ],
+      "reused_grade": "0"
+    },
+    {
+      "assessment_id": "CB-Q01-013",
+      "app_id": "153116",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Bravest Warriors Co-operative Dice Game",
+          "result_url": "https://boardgamegeek.com/boardgame/153116/bravest-warriors-co-operative-dice-game/ratings",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q01-014",
+      "app_id": "419293",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 4.1873,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.1701591310721611,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    },
+    {
+      "assessment_id": "CB-Q01-015",
+      "app_id": "30549",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Pandemic",
+          "result_url": "https://boardgamegeek.com/boardgame/30549/pandemic",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 4.5215,
+          "report": "cooperative_disease_20261123_050243_806693.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.1743984364806015,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": "2"
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "137136",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Pandemic: In the Lab",
+          "result_url": "https://boardgamegeek.com/boardgame/137136/pandemic-in-the-lab",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ]
+    },
+    {
+      "app_id": "168703",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Pandemic: State of Emergency",
+          "result_url": "https://boardgamegeek.com/boardgame/168703/pandemic-state-of-emergency",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ]
+    },
+    {
+      "app_id": "207017",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Pandemic: The Cure – Experimental Meds",
+          "result_url": "https://boardgamegeek.com/boardgame/207017/pandemic-the-cure-experimental-meds",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ]
+    },
+    {
+      "app_id": "40849",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Pandemic: On the Brink",
+          "result_url": "https://boardgamegeek.com/boardgame/40849/pandemic-on-the-brink",
+          "search_expression": "site:boardgamegeek.com/boardgame cooperative disease"
+        }
+      ]
+    }
+  ]
+}

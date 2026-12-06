@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.972714+01:00",
+  "query": {
+    "id": "Q09",
+    "text": "solo adventure campaign"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1277
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.01448159199935617
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "425505",
+      "game_title": "Storyfold: Wildwoods",
+      "score": 5.2665
+    },
+    {
+      "rank": 2,
+      "app_id": "297510",
+      "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+      "score": 4.9819
+    },
+    {
+      "rank": 3,
+      "app_id": "378136",
+      "game_title": "Hero Realms Dungeons",
+      "score": 4.9626
+    },
+    {
+      "rank": 4,
+      "app_id": "357956",
+      "game_title": "The Wizard of Oz Adventure Book Game",
+      "score": 4.886
+    },
+    {
+      "rank": 5,
+      "app_id": "308493",
+      "game_title": "Relics of Rajavihara",
+      "score": 4.8808
+    },
+    {
+      "rank": 6,
+      "app_id": "389031",
+      "game_title": "Fighting Fantasy Adventures",
+      "score": 4.8368
+    },
+    {
+      "rank": 7,
+      "app_id": "451233",
+      "game_title": "The Witcher: Legacy",
+      "score": 4.8016
+    },
+    {
+      "rank": 8,
+      "app_id": "313889",
+      "game_title": "Hoplomachus: Victorum",
+      "score": 4.7625
+    },
+    {
+      "rank": 9,
+      "app_id": "329613",
+      "game_title": "Paper App Dungeon",
+      "score": 4.6643
+    },
+    {
+      "rank": 10,
+      "app_id": "371643",
+      "game_title": "Wander: LaCluck's Revenge",
+      "score": 4.5742
+    },
+    {
+      "rank": 11,
+      "app_id": "379005",
+      "game_title": "The Lord of the Rings Adventure Book Game",
+      "score": 4.5646
+    },
+    {
+      "rank": 12,
+      "app_id": "415776",
+      "game_title": "Kingdom Legacy: Feudal Kingdom",
+      "score": 4.5552
+    },
+    {
+      "rank": 13,
+      "app_id": "382894",
+      "game_title": "The Hunters A.D. 1492",
+      "score": 4.4914
+    },
+    {
+      "rank": 14,
+      "app_id": "359758",
+      "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+      "score": 4.4603
+    },
+    {
+      "rank": 15,
+      "app_id": "151007",
+      "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+      "score": 4.4355
+    },
+    {
+      "rank": 16,
+      "app_id": "426342",
+      "game_title": "Aventuria: Curse of the Desert",
+      "score": 4.4288
+    },
+    {
+      "rank": 17,
+      "app_id": "226501",
+      "game_title": "Dragonfire",
+      "score": 4.3992
+    },
+    {
+      "rank": 18,
+      "app_id": "327077",
+      "game_title": "Cartaventura: Vinland",
+      "score": 4.3985
+    },
+    {
+      "rank": 19,
+      "app_id": "420033",
+      "game_title": "Vantage",
+      "score": 4.3676
+    },
+    {
+      "rank": 20,
+      "app_id": "341512",
+      "game_title": "In the Ashes",
+      "score": 4.3615
+    }
+  ]
+}

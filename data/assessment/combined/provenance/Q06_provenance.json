@@ -1,0 +1,333 @@
+{
+  "query_id": "Q06",
+  "query": "civilization development",
+  "documents": [
+    {
+      "assessment_id": "CB-Q06-001",
+      "app_id": "385680",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 4.6814,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.22223543764510928,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-002",
+      "app_id": "157096",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 4.6923,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.2257055943867805,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-003",
+      "app_id": "71",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Civilization",
+          "result_url": "https://boardgamegeek.com/boardgame/71/civilization",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 4.877,
+          "report": "civilization_development_20261123_050243_922577.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-004",
+      "app_id": "197269",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 4.7355,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.2322155545121964,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-005",
+      "app_id": "420523",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 4.7863,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.2531381159775801,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-006",
+      "app_id": "250754",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.2253643148238616,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-007",
+      "app_id": "334537",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 4.5958,
+          "report": "civilization_development_20261123_050243_922577.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-008",
+      "app_id": "421310",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 5.138,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.25435544439173235,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-009",
+      "app_id": "380109",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 5.0364,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.2384020509682002,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-010",
+      "app_id": "267304",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Mega Empires: The West (2019)",
+          "result_url": "https://boardgamegeek.com/boardgame/267304/mega-empires-the-west",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-011",
+      "app_id": "400817",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 4.7749,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.22037647524555187,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-012",
+      "app_id": "233247",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Civilization: A New Dawn (2017)",
+          "result_url": "https://boardgamegeek.com/boardgame/233247/civilization-a-new-dawn/files",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-013",
+      "app_id": "176334",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 4.8464,
+          "report": "civilization_development_20261123_050243_922577.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.22227912859980764,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-014",
+      "app_id": "181494",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "CVlizations",
+          "result_url": "https://boardgamegeek.com/boardgame/181494/cvlizations",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q06-015",
+      "app_id": "299659",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.20906060215302874,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "220558",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Ancient Civilizations of the Inner Sea (2019)",
+          "result_url": "https://boardgamegeek.com/boardgame/220558/ancient-civilizations-of-the-inner-sea/ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ]
+    },
+    {
+      "app_id": "280833",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Through the Ages: New Leaders and Wonders (2020)",
+          "result_url": "https://boardgamegeek.com/boardgame/280833/through-the-ages-new-leaders-and-wonders",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ]
+    },
+    {
+      "app_id": "338980",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Mega Empires: The East (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/338980/mega-empires-the-east",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ]
+    },
+    {
+      "app_id": "64824",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Civ Builder",
+          "result_url": "https://boardgamegeek.com/boardgame/64824/civ-builder",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ]
+    },
+    {
+      "app_id": "79843",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Civilization: The Expansion Project (2004)",
+          "result_url": "https://boardgamegeek.com/boardgame/79843/civilization-the-expansion-project/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        },
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Civilization: The Expansion Project",
+          "result_url": "https://boardgamegeek.com/boardgame/79843/civilization-the-expansion-project",
+          "search_expression": "site:boardgamegeek.com/boardgame civilization development"
+        }
+      ]
+    }
+  ]
+}

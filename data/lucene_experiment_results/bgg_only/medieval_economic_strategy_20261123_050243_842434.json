@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.838978+01:00",
+  "query": {
+    "id": "Q02",
+    "text": "medieval economic strategy"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1182
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.027229052000620868
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "163839",
+      "game_title": "Feudum",
+      "score": 4.381
+    },
+    {
+      "rank": 2,
+      "app_id": "296",
+      "game_title": "Medieval Merchant",
+      "score": 4.2757
+    },
+    {
+      "rank": 3,
+      "app_id": "1014",
+      "game_title": "Fief 2",
+      "score": 4.1245
+    },
+    {
+      "rank": 4,
+      "app_id": "46323",
+      "game_title": "Warlords of Europe",
+      "score": 4.0897
+    },
+    {
+      "rank": 5,
+      "app_id": "255042",
+      "game_title": "Medieval Realms",
+      "score": 4.0784
+    },
+    {
+      "rank": 6,
+      "app_id": "119881",
+      "game_title": "Medioevo Universale",
+      "score": 4.0387
+    },
+    {
+      "rank": 7,
+      "app_id": "56707",
+      "game_title": "Colonia",
+      "score": 3.9303
+    },
+    {
+      "rank": 8,
+      "app_id": "348",
+      "game_title": "Merchants of the Middle Ages",
+      "score": 3.8887
+    },
+    {
+      "rank": 9,
+      "app_id": "78733",
+      "game_title": "Key Market",
+      "score": 3.812
+    },
+    {
+      "rank": 10,
+      "app_id": "385610",
+      "game_title": "Kutná Hora: The City of Silver",
+      "score": 3.7935
+    },
+    {
+      "rank": 11,
+      "app_id": "36634",
+      "game_title": "Rice Wars",
+      "score": 3.7623
+    },
+    {
+      "rank": 12,
+      "app_id": "37231",
+      "game_title": "Comuni",
+      "score": 3.7201
+    },
+    {
+      "rank": 13,
+      "app_id": "259586",
+      "game_title": "Feudum: Big Box",
+      "score": 3.6936
+    },
+    {
+      "rank": 14,
+      "app_id": "27173",
+      "game_title": "Vikings",
+      "score": 3.6881
+    },
+    {
+      "rank": 15,
+      "app_id": "40831",
+      "game_title": "The Pillars of the Earth: Builders Duel",
+      "score": 3.6714
+    },
+    {
+      "rank": 16,
+      "app_id": "911",
+      "game_title": "Empires of the Middle Ages",
+      "score": 3.6552
+    },
+    {
+      "rank": 17,
+      "app_id": "45319",
+      "game_title": "Alcazar",
+      "score": 3.6532
+    },
+    {
+      "rank": 18,
+      "app_id": "160608",
+      "game_title": "Dungeon Bazar",
+      "score": 3.6532
+    },
+    {
+      "rank": 19,
+      "app_id": "303954",
+      "game_title": "Pax Viking",
+      "score": 3.6486
+    },
+    {
+      "rank": 20,
+      "app_id": "8989",
+      "game_title": "Hansa",
+      "score": 3.6118
+    }
+  ]
+}

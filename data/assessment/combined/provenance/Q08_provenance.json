@@ -1,0 +1,358 @@
+{
+  "query_id": "Q08",
+  "query": "negotiation trading",
+  "documents": [
+    {
+      "assessment_id": "CB-Q08-001",
+      "app_id": "1298",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.2804004728661029,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-002",
+      "app_id": "47",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Chinatown",
+          "result_url": "https://boardgamegeek.com/boardgame/47/chinatown",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        },
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Chinatown",
+          "result_url": "https://boardgamegeek.com/boardgame/47/chinatown/ratings",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-003",
+      "app_id": "227254",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 4.6217,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-004",
+      "app_id": "122",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 4.4986,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-005",
+      "app_id": "200184",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.2517587440844634,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-006",
+      "app_id": "14174",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 4.4101,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-007",
+      "app_id": "15046",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.2874674109823795,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-008",
+      "app_id": "168452",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 4.3401,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-009",
+      "app_id": "396618",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Waterfall Park",
+          "result_url": "https://boardgamegeek.com/boardgame/396618/waterfall-park./ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-010",
+      "app_id": "115",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "I'm the Boss!",
+          "result_url": "https://boardgamegeek.com/boardgame/115/im-the-boss",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-011",
+      "app_id": "4251",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 4.8468,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.3136711235292874,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-012",
+      "app_id": "24511",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 4.6432,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.24964990109581073,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-013",
+      "app_id": "317643",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Kyoto",
+          "result_url": "https://boardgamegeek.com/boardgame/317643/kyoto",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-014",
+      "app_id": "1345",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Genoa",
+          "result_url": "https://boardgamegeek.com/boardgame/1345/genoa",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-015",
+      "app_id": "11",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Bohnanza (1997)",
+          "result_url": "https://boardgamegeek.com/boardgame/11/bohnanza/ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-016",
+      "app_id": "12873",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 4.6751,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.3015353350173834,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-017",
+      "app_id": "277",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Res Publica",
+          "result_url": "https://boardgamegeek.com/boardgame/277/res-publica/ratings?rated=1&status=prevowned",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-018",
+      "app_id": "2929",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 4.3482,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.26235654330938196,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-019",
+      "app_id": "2972",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 4.3482,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.25084731788312287,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-020",
+      "app_id": "5758",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.2664263574904375,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-021",
+      "app_id": "202426",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Sidereal Confluence",
+          "result_url": "https://boardgamegeek.com/boardgame/202426/sidereal-confluence",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 4.3231,
+          "report": "negotiation_trading_20261123_050243_953390.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q08-022",
+      "app_id": "185104",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.2607222811622799,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "13041",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Negotiator",
+          "result_url": "https://boardgamegeek.com/boardgame/13041/negotiator",
+          "search_expression": "site:boardgamegeek.com/boardgame negotiation trading"
+        }
+      ]
+    }
+  ]
+}

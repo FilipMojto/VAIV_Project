@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.950061+01:00",
+  "query": {
+    "id": "Q08",
+    "text": "negotiation trading"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1053
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.0054462120024254546
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "4251",
+      "game_title": "Globopolis",
+      "score": 4.8468
+    },
+    {
+      "rank": 2,
+      "app_id": "12873",
+      "game_title": "Monopoly: Night Sky",
+      "score": 4.6751
+    },
+    {
+      "rank": 3,
+      "app_id": "24511",
+      "game_title": "Simply Catan",
+      "score": 4.6432
+    },
+    {
+      "rank": 4,
+      "app_id": "227254",
+      "game_title": "Hafid's Grand Bazaar",
+      "score": 4.6217
+    },
+    {
+      "rank": 5,
+      "app_id": "122",
+      "game_title": "Quo Vadis?",
+      "score": 4.4986
+    },
+    {
+      "rank": 6,
+      "app_id": "14174",
+      "game_title": "Monopoly: Chicago",
+      "score": 4.4101
+    },
+    {
+      "rank": 7,
+      "app_id": "2972",
+      "game_title": "Fantasy Business",
+      "score": 4.3482
+    },
+    {
+      "rank": 8,
+      "app_id": "2929",
+      "game_title": "Monopoly: The .com Edition",
+      "score": 4.3482
+    },
+    {
+      "rank": 9,
+      "app_id": "168452",
+      "game_title": "Bohnanza Schnupperspiel",
+      "score": 4.3401
+    },
+    {
+      "rank": 10,
+      "app_id": "202426",
+      "game_title": "Sidereal Confluence",
+      "score": 4.3231
+    },
+    {
+      "rank": 11,
+      "app_id": "147240",
+      "game_title": "Catan: Family Edition",
+      "score": 4.2848
+    },
+    {
+      "rank": 12,
+      "app_id": "128412",
+      "game_title": "Bohn to Be Wild!",
+      "score": 4.2723
+    },
+    {
+      "rank": 13,
+      "app_id": "36611",
+      "game_title": "Monopoly: The Portable Property Trading Game",
+      "score": 4.2723
+    },
+    {
+      "rank": 14,
+      "app_id": "20311",
+      "game_title": "Horse-opoly",
+      "score": 4.2723
+    },
+    {
+      "rank": 15,
+      "app_id": "1298",
+      "game_title": "Monopoly: Star Wars",
+      "score": 4.2526
+    },
+    {
+      "rank": 16,
+      "app_id": "185104",
+      "game_title": "Monopoly: Game of Thrones Collector's Edition",
+      "score": 4.2526
+    },
+    {
+      "rank": 17,
+      "app_id": "15046",
+      "game_title": "Monopoly: Star Wars Saga Edition",
+      "score": 4.2526
+    },
+    {
+      "rank": 18,
+      "app_id": "12976",
+      "game_title": "The Mutiny on Little Blue",
+      "score": 4.2366
+    },
+    {
+      "rank": 19,
+      "app_id": "12912",
+      "game_title": "Monopoly: Golf",
+      "score": 4.2068
+    },
+    {
+      "rank": 20,
+      "app_id": "37382",
+      "game_title": "Monopoly: Wonder of The World",
+      "score": 4.2064
+    }
+  ]
+}

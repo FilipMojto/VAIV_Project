@@ -1,0 +1,301 @@
+{
+  "query_id": "Q09",
+  "query": "solo adventure campaign",
+  "documents": [
+    {
+      "assessment_id": "CB-Q09-001",
+      "app_id": "357956",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 4.886,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.4411803080046069,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-002",
+      "app_id": "339789",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Welcome to the Moon (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/339789/welcome-to-the-moon/forums/66",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-003",
+      "app_id": "378136",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 4.9626,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.32992158710782804,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-004",
+      "app_id": "425505",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Storyfold: Wildwoods",
+          "result_url": "https://boardgamegeek.com/boardgame/425505/storyfold-wildwoods",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 5.2665,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-005",
+      "app_id": "379005",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.26497457006200775,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-006",
+      "app_id": "438685",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.2720509069529412,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-007",
+      "app_id": "371643",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 4.5742,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-008",
+      "app_id": "389031",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Fighting Fantasy Adventures",
+          "result_url": "https://boardgamegeek.com/boardgame/389031/fighting-fantasy-adventures",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 4.8368,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.30750379156577323,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-009",
+      "app_id": "313889",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 4.7625,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-010",
+      "app_id": "319223",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.2660366547532853,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-011",
+      "app_id": "297510",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 4.9819,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.26891969182273157,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-012",
+      "app_id": "451233",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 4.8016,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.30418927004231644,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-013",
+      "app_id": "337864",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Five Parsecs From Home: Solo Adventure Wargaming (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/337864/five-parsecs-from-home-solo-adventure-wargaming/files",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        },
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Five Parsecs From Home: Solo Adventure Wargaming (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/337864/five-parsecs-from-home-solo-adventure-wargaming/ratings",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-014",
+      "app_id": "329613",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 4.6643,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.2814523172277414,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q09-015",
+      "app_id": "308493",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Relics of Rajavihara",
+          "result_url": "https://boardgamegeek.com/boardgame/308493/relics-of-rajavihara",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 4.8808,
+          "report": "solo_adventure_campaign_20261123_050243_975570.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.28863869974184264,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "338841",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Lost Ruins of Arnak: The Search for Professor Kutil (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/338841/lost-ruins-of-arnak-the-search-for-professor-kutil/ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        }
+      ]
+    },
+    {
+      "app_id": "351618",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Invasion: Solo Adventure",
+          "result_url": "https://boardgamegeek.com/boardgame/351618/invasion-solo-adventure",
+          "search_expression": "site:boardgamegeek.com/boardgame solo adventure campaign"
+        }
+      ]
+    }
+  ]
+}

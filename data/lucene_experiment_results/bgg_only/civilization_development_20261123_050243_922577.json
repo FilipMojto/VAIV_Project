@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.919308+01:00",
+  "query": {
+    "id": "Q06",
+    "text": "civilization development"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 850
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.005842366001161281
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "421310",
+      "game_title": "Beyond the Horizon",
+      "score": 5.138
+    },
+    {
+      "rank": 2,
+      "app_id": "380109",
+      "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+      "score": 5.0364
+    },
+    {
+      "rank": 3,
+      "app_id": "71",
+      "game_title": "Civilization",
+      "score": 4.877
+    },
+    {
+      "rank": 4,
+      "app_id": "176334",
+      "game_title": "Guns &amp; Steel",
+      "score": 4.8464
+    },
+    {
+      "rank": 5,
+      "app_id": "420523",
+      "game_title": "Monumental Duel: Trade",
+      "score": 4.7863
+    },
+    {
+      "rank": 6,
+      "app_id": "400817",
+      "game_title": "Epochs: Course of Cultures",
+      "score": 4.7749
+    },
+    {
+      "rank": 7,
+      "app_id": "197269",
+      "game_title": "Guns &amp; Steel: Renaissance",
+      "score": 4.7355
+    },
+    {
+      "rank": 8,
+      "app_id": "157096",
+      "game_title": "Historia",
+      "score": 4.6923
+    },
+    {
+      "rank": 9,
+      "app_id": "385680",
+      "game_title": "Path of Civilization",
+      "score": 4.6814
+    },
+    {
+      "rank": 10,
+      "app_id": "334537",
+      "game_title": "Altay: Dawn of Civilization",
+      "score": 4.5958
+    },
+    {
+      "rank": 11,
+      "app_id": "31745",
+      "game_title": "Utopia",
+      "score": 4.5394
+    },
+    {
+      "rank": 12,
+      "app_id": "299659",
+      "game_title": "Clash of Cultures: Monumental Edition",
+      "score": 4.473
+    },
+    {
+      "rank": 13,
+      "app_id": "25420",
+      "game_title": "Ur",
+      "score": 4.473
+    },
+    {
+      "rank": 14,
+      "app_id": "217576",
+      "game_title": "Hellenica: Story of Greece",
+      "score": 4.3856
+    },
+    {
+      "rank": 15,
+      "app_id": "250754",
+      "game_title": "Trade on the Tigris",
+      "score": 4.3834
+    },
+    {
+      "rank": 16,
+      "app_id": "164027",
+      "game_title": "Uruk II: Die Entwicklung geht weiter",
+      "score": 4.3526
+    },
+    {
+      "rank": 17,
+      "app_id": "92319",
+      "game_title": "Olympos",
+      "score": 4.3464
+    },
+    {
+      "rank": 18,
+      "app_id": "152959",
+      "game_title": "The Settlers of Catan",
+      "score": 4.2613
+    },
+    {
+      "rank": 19,
+      "app_id": "29256",
+      "game_title": "Origins: How We Became Human",
+      "score": 4.1891
+    },
+    {
+      "rank": 20,
+      "app_id": "40",
+      "game_title": "Borderlands",
+      "score": 4.1078
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:43.936686+01:00",
+  "query": {
+    "id": "Q07",
+    "text": "train route building"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "bgg_only",
+    "path": "data/indexes/lucene_aligned/lucene_bgg",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1139
+  },
+  "timings": {
+    "index_open_seconds": 1.675652327001444,
+    "search_seconds": 0.009717713001009542
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "445673",
+      "game_title": "Lightning Train",
+      "score": 6.1991
+    },
+    {
+      "rank": 2,
+      "app_id": "205125",
+      "game_title": "Ticket to Ride: First Journey (U.S.)",
+      "score": 5.963
+    },
+    {
+      "rank": 3,
+      "app_id": "33967",
+      "game_title": "Take the Train",
+      "score": 5.9344
+    },
+    {
+      "rank": 4,
+      "app_id": "366488",
+      "game_title": "Ticket to Ride: Ghost Train",
+      "score": 5.9279
+    },
+    {
+      "rank": 5,
+      "app_id": "424753",
+      "game_title": "Station to Station",
+      "score": 5.9225
+    },
+    {
+      "rank": 6,
+      "app_id": "160069",
+      "game_title": "Ticket to Ride: 10th Anniversary",
+      "score": 5.7313
+    },
+    {
+      "rank": 7,
+      "app_id": "39927",
+      "game_title": "Last Train to Wensleydale",
+      "score": 5.6889
+    },
+    {
+      "rank": 8,
+      "app_id": "235344",
+      "game_title": "TOKYO METRO",
+      "score": 5.6805
+    },
+    {
+      "rank": 9,
+      "app_id": "147938",
+      "game_title": "Ticket to Ride Map Collection 4: Nederland",
+      "score": 5.6241
+    },
+    {
+      "rank": 10,
+      "app_id": "38364",
+      "game_title": "Days of Steam",
+      "score": 5.6173
+    },
+    {
+      "rank": 11,
+      "app_id": "53383",
+      "game_title": "Ticket to Ride: Europa 1912",
+      "score": 5.5646
+    },
+    {
+      "rank": 12,
+      "app_id": "218208",
+      "game_title": "Ticket to Ride: First Journey (Europe)",
+      "score": 5.5348
+    },
+    {
+      "rank": 13,
+      "app_id": "317311",
+      "game_title": "Switch &amp; Signal",
+      "score": 5.4943
+    },
+    {
+      "rank": 14,
+      "app_id": "2612",
+      "game_title": "18AL",
+      "score": 5.4715
+    },
+    {
+      "rank": 15,
+      "app_id": "202670",
+      "game_title": "Ticket to Ride: Rails &amp; Sails",
+      "score": 5.4395
+    },
+    {
+      "rank": 16,
+      "app_id": "458230",
+      "game_title": "Ghosts Galore",
+      "score": 5.4022
+    },
+    {
+      "rank": 17,
+      "app_id": "559",
+      "game_title": "Metro",
+      "score": 5.3867
+    },
+    {
+      "rank": 18,
+      "app_id": "76674",
+      "game_title": "String Railway",
+      "score": 5.3848
+    },
+    {
+      "rank": 19,
+      "app_id": "15999",
+      "game_title": "1825 Unit 3",
+      "score": 5.3575
+    },
+    {
+      "rank": 20,
+      "app_id": "14996",
+      "game_title": "Ticket to Ride: Europe",
+      "score": 5.2969
+    }
+  ]
+}

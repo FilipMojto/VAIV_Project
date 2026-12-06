@@ -1,0 +1,357 @@
+{
+  "query_id": "Q04",
+  "query": "deck building fantasy",
+  "documents": [
+    {
+      "assessment_id": "CB-Q04-001",
+      "app_id": "147020",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 2,
+          "result_title": "Star Realms",
+          "result_url": "https://boardgamegeek.com/boardgame/147020/star-realms",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-002",
+      "app_id": "69789",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 9,
+          "result_title": "Ascension: Deckbuilding Game (2010)",
+          "result_url": "https://boardgamegeek.com/boardgame/69789/ascension-deckbuilding-game",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-003",
+      "app_id": "174518",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 3,
+          "score": 3.7619,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 3,
+          "score": 0.3248558440543884,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-004",
+      "app_id": "180616",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 6,
+          "score": 0.29924626059559556,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-005",
+      "app_id": "175846",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 7,
+          "score": 0.298546099275255,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-006",
+      "app_id": "138104",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 5,
+          "score": 3.7009,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-007",
+      "app_id": "127839",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 4,
+          "score": 3.7518,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 1,
+          "score": 0.3345573288923828,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-008",
+      "app_id": "426589",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 4,
+          "score": 0.30515557905601287,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-009",
+      "app_id": "95064",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 10,
+          "score": 3.5943,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-010",
+      "app_id": "325810",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 6,
+          "score": 3.6554,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 5,
+          "score": 0.30387211999304503,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-011",
+      "app_id": "94362",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 6,
+          "result_title": "Rune Age",
+          "result_url": "https://boardgamegeek.com/boardgame/94362/rune-age/ratings?rated=1&comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 2,
+          "score": 3.7897,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-012",
+      "app_id": "142555",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 9,
+          "score": 3.6415,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-013",
+      "app_id": "112092",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 8,
+          "result_title": "Shadowrift",
+          "result_url": "https://boardgamegeek.com/boardgame/112092/shadowrift",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-014",
+      "app_id": "254375",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 10,
+          "score": 0.2951780093226815,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-015",
+      "app_id": "412268",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 8,
+          "score": 3.6515,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-016",
+      "app_id": "199042",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 5,
+          "result_title": "Harry Potter: Hogwarts Battle (2016)",
+          "result_url": "https://boardgamegeek.com/boardgame/199042/harry-potter-hogwarts-battle",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-017",
+      "app_id": "188178",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 4,
+          "result_title": "Draconis Invasion",
+          "result_url": "https://boardgamegeek.com/boardgame/188178/draconis-invasion",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        },
+        {
+          "system": "lucene_bgg_only",
+          "rank": 1,
+          "score": 3.9737,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 8,
+          "score": 0.29696466072331684,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-018",
+      "app_id": "448160",
+      "appearances": [
+        {
+          "system": "tfidf",
+          "rank": 9,
+          "score": 0.2957911469466431,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-019",
+      "app_id": "254992",
+      "appearances": [
+        {
+          "system": "lucene_bgg_only",
+          "rank": 7,
+          "score": 3.6545,
+          "report": "deck_building_fantasy_20261123_050243_884491.json"
+        },
+        {
+          "system": "tfidf",
+          "rank": 2,
+          "score": 0.3268177458503784,
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-020",
+      "app_id": "201808",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 7,
+          "result_title": "Clank!: A Deck-Building Adventure",
+          "result_url": "https://boardgamegeek.com/boardgame/201808/clank-a-deck-building-adventure",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    },
+    {
+      "assessment_id": "CB-Q04-021",
+      "app_id": "198994",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 1,
+          "result_title": "Hero Realms",
+          "result_url": "https://boardgamegeek.com/boardgame/198994/hero-realms",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ],
+      "reused_grade": null
+    }
+  ],
+  "excluded_google_results": [
+    {
+      "app_id": "169555",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 3,
+          "result_title": "Emergents: Genesis - The Deckbuilding Game (2015)",
+          "result_url": "https://boardgamegeek.com/boardgame/169555/emergents-genesis-the-deckbuilding-game/ratings?comment=1",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ]
+    },
+    {
+      "app_id": "272223",
+      "reason": "Not present in the local BGG evaluation corpus",
+      "appearances": [
+        {
+          "system": "google",
+          "rank": 10,
+          "result_title": "Invictus: A Team Deck Building Game (2021)",
+          "result_url": "https://boardgamegeek.com/boardgame/272223/invictus-a-team-deck-building-game/ratings",
+          "search_expression": "site:boardgamegeek.com/boardgame deck building fantasy"
+        }
+      ]
+    }
+  ]
+}
