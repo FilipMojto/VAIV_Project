@@ -1,0 +1,4066 @@
+{
+  "created_at": "2026-11-21T02:51:02.089120+01:00",
+  "query": "train route building",
+  "processed_terms": {
+    "train": 1,
+    "route": 1,
+    "building": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 4446,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 2.886400034185499e-05,
+    "candidate_retrieval_seconds": 0.9410789999965345,
+    "document_enrichment_seconds": 12.450935885935905,
+    "ranking_wall_seconds": 98.99170275099459,
+    "total_experiment_seconds": 99.9766440599924
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.779093424862367,
+        "sorting_seconds": 0.004905348003376275,
+        "total_seconds": 2.7839987728657434,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 26.16402562667524
+        },
+        {
+          "rank": 2,
+          "app_id": "34127",
+          "game_title": "Ticket to Ride: The Card Game",
+          "score": 24.41975725156356
+        },
+        {
+          "rank": 3,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 24.112678971687274
+        },
+        {
+          "rank": 4,
+          "app_id": "283790",
+          "game_title": "Truck Off: The Food Truck Frenzy Roll And Write",
+          "score": 20.72387280682481
+        },
+        {
+          "rank": 5,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 20.1061362066659
+        },
+        {
+          "rank": 6,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 18.824275271571814
+        },
+        {
+          "rank": 7,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 17.442683751116828
+        },
+        {
+          "rank": 8,
+          "app_id": "197451",
+          "game_title": "Rail Raiders Infinite",
+          "score": 17.442683751116828
+        },
+        {
+          "rank": 9,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 17.21260789320592
+        },
+        {
+          "rank": 10,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 15.792515161768243
+        },
+        {
+          "rank": 11,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 15.20539324879844
+        },
+        {
+          "rank": 12,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 14.873331081330853
+        },
+        {
+          "rank": 13,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 14.873331081330853
+        },
+        {
+          "rank": 14,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 14.579770124845952
+        },
+        {
+          "rank": 15,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 14.51065422667416
+        },
+        {
+          "rank": 16,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 14.217093270189258
+        },
+        {
+          "rank": 17,
+          "app_id": "158899",
+          "game_title": "Colt Express",
+          "score": 13.954147000893462
+        },
+        {
+          "rank": 18,
+          "app_id": "355224",
+          "game_title": "Isle of Trains: All Aboard",
+          "score": 13.461124873686758
+        },
+        {
+          "rank": 19,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 13.361394288325856
+        },
+        {
+          "rank": 20,
+          "app_id": "58099",
+          "game_title": "Granada",
+          "score": 13.13808560300228
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.563559446585714,
+        "sorting_seconds": 0.01196131699543912,
+        "total_seconds": 2.575520763581153,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.6139251988419315
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.6055162389963296
+        },
+        {
+          "rank": 3,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 0.5650173906791301
+        },
+        {
+          "rank": 4,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 0.5258656945666585
+        },
+        {
+          "rank": 5,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 0.47818956845689564
+        },
+        {
+          "rank": 6,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.44130402164510424
+        },
+        {
+          "rank": 7,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.4332031139356243
+        },
+        {
+          "rank": 8,
+          "app_id": "406454",
+          "game_title": "En Route",
+          "score": 0.43065748259478204
+        },
+        {
+          "rank": 9,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 0.4146281421235476
+        },
+        {
+          "rank": 10,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.4091226957279631
+        },
+        {
+          "rank": 11,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 0.39983994222899794
+        },
+        {
+          "rank": 12,
+          "app_id": "456332",
+          "game_title": "High Moon",
+          "score": 0.39659114406235957
+        },
+        {
+          "rank": 13,
+          "app_id": "435934",
+          "game_title": "Mexican Train Dominoes: Double 18",
+          "score": 0.3925303419451179
+        },
+        {
+          "rank": 14,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.3669186834755591
+        },
+        {
+          "rank": 15,
+          "app_id": "34127",
+          "game_title": "Ticket to Ride: The Card Game",
+          "score": 0.3560678983348698
+        },
+        {
+          "rank": 16,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 0.355424576860391
+        },
+        {
+          "rank": 17,
+          "app_id": "20954",
+          "game_title": "Alpen Express",
+          "score": 0.3395166230301308
+        },
+        {
+          "rank": 18,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 0.3302381796053587
+        },
+        {
+          "rank": 19,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 0.33010607920418505
+        },
+        {
+          "rank": 20,
+          "app_id": "450539",
+          "game_title": "The Glasgow Train Robbery",
+          "score": 0.32941341368709526
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.4711918653774774,
+        "sorting_seconds": 0.004542451002635062,
+        "total_seconds": 2.4757343163801124,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 42.102952555579726
+        },
+        {
+          "rank": 2,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 41.143941300748914
+        },
+        {
+          "rank": 3,
+          "app_id": "34127",
+          "game_title": "Ticket to Ride: The Card Game",
+          "score": 38.40101188069899
+        },
+        {
+          "rank": 4,
+          "app_id": "283790",
+          "game_title": "Truck Off: The Food Truck Frenzy Roll And Write",
+          "score": 35.71536064786557
+        },
+        {
+          "rank": 5,
+          "app_id": "58099",
+          "game_title": "Granada",
+          "score": 34.136420247973554
+        },
+        {
+          "rank": 6,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 33.093075354495646
+        },
+        {
+          "rank": 7,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 29.81031824369031
+        },
+        {
+          "rank": 8,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 29.201090867586682
+        },
+        {
+          "rank": 9,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 27.78513882829231
+        },
+        {
+          "rank": 10,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 27.429294200499275
+        },
+        {
+          "rank": 11,
+          "app_id": "197451",
+          "game_title": "Rail Raiders Infinite",
+          "score": 27.429294200499275
+        },
+        {
+          "rank": 12,
+          "app_id": "140709",
+          "game_title": "Alhambra: Family Box",
+          "score": 26.008701141313182
+        },
+        {
+          "rank": 13,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 25.194523003063566
+        },
+        {
+          "rank": 14,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 24.864287094345862
+        },
+        {
+          "rank": 15,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 24.864287094345862
+        },
+        {
+          "rank": 16,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 24.502381717486976
+        },
+        {
+          "rank": 17,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 24.401312563997564
+        },
+        {
+          "rank": 18,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 23.568979181731493
+        },
+        {
+          "rank": 19,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 23.353326650627938
+        },
+        {
+          "rank": 20,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 23.207073804872607
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.541535304277204,
+        "sorting_seconds": 0.004775124994921498,
+        "total_seconds": 2.5463104292721255,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.6191071266946553
+        },
+        {
+          "rank": 2,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.5645133176791002
+        },
+        {
+          "rank": 3,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 0.550304398290501
+        },
+        {
+          "rank": 4,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 0.49947828228338714
+        },
+        {
+          "rank": 5,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 0.4459081587905602
+        },
+        {
+          "rank": 6,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.43372089402319053
+        },
+        {
+          "rank": 7,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.42113640267455316
+        },
+        {
+          "rank": 8,
+          "app_id": "456332",
+          "game_title": "High Moon",
+          "score": 0.42076075100687865
+        },
+        {
+          "rank": 9,
+          "app_id": "406454",
+          "game_title": "En Route",
+          "score": 0.4048587178531959
+        },
+        {
+          "rank": 10,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.3975956793583364
+        },
+        {
+          "rank": 11,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 0.39351722239245346
+        },
+        {
+          "rank": 12,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.38272839190484875
+        },
+        {
+          "rank": 13,
+          "app_id": "435934",
+          "game_title": "Mexican Train Dominoes: Double 18",
+          "score": 0.37477390513887393
+        },
+        {
+          "rank": 14,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 0.3677334134539718
+        },
+        {
+          "rank": 15,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.3646749227128702
+        },
+        {
+          "rank": 16,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 0.35609226742203515
+        },
+        {
+          "rank": 17,
+          "app_id": "63829",
+          "game_title": "Irondale",
+          "score": 0.3503151380663714
+        },
+        {
+          "rank": 18,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 0.34951008188611327
+        },
+        {
+          "rank": 19,
+          "app_id": "283790",
+          "game_title": "Truck Off: The Food Truck Frenzy Roll And Write",
+          "score": 0.3470544318359217
+        },
+        {
+          "rank": 20,
+          "app_id": "8051",
+          "game_title": "Attika",
+          "score": 0.3388087259310353
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.543054478461272,
+        "sorting_seconds": 0.0046932230034144595,
+        "total_seconds": 2.5477477014646865,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 26.045571640942264
+        },
+        {
+          "rank": 2,
+          "app_id": "34127",
+          "game_title": "Ticket to Ride: The Card Game",
+          "score": 24.30920019821278
+        },
+        {
+          "rank": 3,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 23.682119448981677
+        },
+        {
+          "rank": 4,
+          "app_id": "283790",
+          "game_title": "Truck Off: The Food Truck Frenzy Roll And Write",
+          "score": 20.447520412243072
+        },
+        {
+          "rank": 5,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 19.85190663354022
+        },
+        {
+          "rank": 6,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 18.726882454777716
+        },
+        {
+          "rank": 7,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 17.363714427294845
+        },
+        {
+          "rank": 8,
+          "app_id": "197451",
+          "game_title": "Rail Raiders Infinite",
+          "score": 17.363714427294845
+        },
+        {
+          "rank": 9,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 16.778928514637336
+        },
+        {
+          "rank": 10,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 15.394613068867667
+        },
+        {
+          "rank": 11,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 14.9074975053816
+        },
+        {
+          "rank": 12,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 14.642792305351772
+        },
+        {
+          "rank": 13,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 14.642792305351772
+        },
+        {
+          "rank": 14,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 14.399234523608738
+        },
+        {
+          "rank": 15,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 14.269588890105158
+        },
+        {
+          "rank": 16,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 14.026031108362124
+        },
+        {
+          "rank": 17,
+          "app_id": "158899",
+          "game_title": "Colt Express",
+          "score": 13.890971541835874
+        },
+        {
+          "rank": 18,
+          "app_id": "355224",
+          "game_title": "Isle of Trains: All Aboard",
+          "score": 13.171126062652116
+        },
+        {
+          "rank": 19,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 12.932982213931755
+        },
+        {
+          "rank": 20,
+          "app_id": "406454",
+          "game_title": "En Route",
+          "score": 12.776775229118707
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.6039827096974477,
+        "sorting_seconds": 0.005235324002569541,
+        "total_seconds": 2.6092180337000173,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.6156725991227786
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.5971485763908824
+        },
+        {
+          "rank": 3,
+          "app_id": "11634",
+          "game_title": "Mexican Train",
+          "score": 0.5666914927285948
+        },
+        {
+          "rank": 4,
+          "app_id": "180602",
+          "game_title": "Game of Trains",
+          "score": 0.5324365202827935
+        },
+        {
+          "rank": 5,
+          "app_id": "154906",
+          "game_title": "Isle of Trains",
+          "score": 0.4729740844461856
+        },
+        {
+          "rank": 6,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.4402500740753262
+        },
+        {
+          "rank": 7,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.43514122911672687
+        },
+        {
+          "rank": 8,
+          "app_id": "406454",
+          "game_title": "En Route",
+          "score": 0.4280900136938532
+        },
+        {
+          "rank": 9,
+          "app_id": "21790",
+          "game_title": "Thurn and Taxis",
+          "score": 0.4159306834451968
+        },
+        {
+          "rank": 10,
+          "app_id": "147721",
+          "game_title": "Karnickel",
+          "score": 0.40329339450521035
+        },
+        {
+          "rank": 11,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.39997959181384407
+        },
+        {
+          "rank": 12,
+          "app_id": "435934",
+          "game_title": "Mexican Train Dominoes: Double 18",
+          "score": 0.39407672362635426
+        },
+        {
+          "rank": 13,
+          "app_id": "456332",
+          "game_title": "High Moon",
+          "score": 0.3887772833761398
+        },
+        {
+          "rank": 14,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.3615543585000406
+        },
+        {
+          "rank": 15,
+          "app_id": "34127",
+          "game_title": "Ticket to Ride: The Card Game",
+          "score": 0.36079661488778625
+        },
+        {
+          "rank": 16,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 0.3493339356088671
+        },
+        {
+          "rank": 17,
+          "app_id": "20954",
+          "game_title": "Alpen Express",
+          "score": 0.3420089245822657
+        },
+        {
+          "rank": 18,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 0.33060186354278737
+        },
+        {
+          "rank": 19,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 0.32919880021628933
+        },
+        {
+          "rank": 20,
+          "app_id": "450539",
+          "game_title": "The Glasgow Train Robbery",
+          "score": 0.32752308818365256
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.4593238185043447,
+        "sorting_seconds": 0.004406709005706944,
+        "total_seconds": 2.4637305275100516,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 6.158515302533144
+        },
+        {
+          "rank": 2,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 5.802475272058069
+        },
+        {
+          "rank": 3,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 5.802475272058069
+        },
+        {
+          "rank": 4,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 5.767328253355568
+        },
+        {
+          "rank": 5,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 5.7125929154424275
+        },
+        {
+          "rank": 6,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 5.685072872527958
+        },
+        {
+          "rank": 7,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 5.625212413591075
+        },
+        {
+          "rank": 8,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 5.415511514044188
+        },
+        {
+          "rank": 9,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 5.405869038015201
+        },
+        {
+          "rank": 10,
+          "app_id": "182078",
+          "game_title": "Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania",
+          "score": 5.242897214969802
+        },
+        {
+          "rank": 11,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 5.238929019974324
+        },
+        {
+          "rank": 12,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 5.225560804584895
+        },
+        {
+          "rank": 13,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 5.217537711724496
+        },
+        {
+          "rank": 14,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 5.217537711724496
+        },
+        {
+          "rank": 15,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 5.20400346673474
+        },
+        {
+          "rank": 16,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 5.159005619524858
+        },
+        {
+          "rank": 17,
+          "app_id": "165876",
+          "game_title": "Spike",
+          "score": 5.108787636616962
+        },
+        {
+          "rank": 18,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 5.108787636616962
+        },
+        {
+          "rank": 19,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 4.99961102463223
+        },
+        {
+          "rank": 20,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 4.99961102463223
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.5328666962013813,
+        "sorting_seconds": 0.005419377994257957,
+        "total_seconds": 2.5382860741956392,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.41851780510061165
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.3186369569027159
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3158049250644062
+        },
+        {
+          "rank": 4,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.3118604605233198
+        },
+        {
+          "rank": 5,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.3117038095694336
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3107935584395704
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.27696236170731553
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.2588245313185605
+        },
+        {
+          "rank": 9,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.2478778165716869
+        },
+        {
+          "rank": 10,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.24443206550995047
+        },
+        {
+          "rank": 11,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.2409892385289965
+        },
+        {
+          "rank": 12,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.2390785764687418
+        },
+        {
+          "rank": 13,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.23822170026454703
+        },
+        {
+          "rank": 14,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.23803389516239049
+        },
+        {
+          "rank": 15,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.23740814819139455
+        },
+        {
+          "rank": 16,
+          "app_id": "475595",
+          "game_title": "Through The Mountains",
+          "score": 0.2325342961607248
+        },
+        {
+          "rank": 17,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.2313915536265128
+        },
+        {
+          "rank": 18,
+          "app_id": "2555",
+          "game_title": "Vom Kap bis Kairo",
+          "score": 0.23038677603856986
+        },
+        {
+          "rank": 19,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.2276158797120089
+        },
+        {
+          "rank": 20,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 0.2273208176403133
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.497211756897741,
+        "sorting_seconds": 0.004578667998430319,
+        "total_seconds": 2.5017904248961713,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 10.660128693641013
+        },
+        {
+          "rank": 2,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 10.214817737677382
+        },
+        {
+          "rank": 3,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 10.159063838232118
+        },
+        {
+          "rank": 4,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 10.100241987993996
+        },
+        {
+          "rank": 5,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 10.100241987993996
+        },
+        {
+          "rank": 6,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 10.065169733214915
+        },
+        {
+          "rank": 7,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 10.0021908864815
+        },
+        {
+          "rank": 8,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 9.678680627489403
+        },
+        {
+          "rank": 9,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 9.60700245430635
+        },
+        {
+          "rank": 10,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 9.537111719266381
+        },
+        {
+          "rank": 11,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 9.491726525870003
+        },
+        {
+          "rank": 12,
+          "app_id": "182078",
+          "game_title": "Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania",
+          "score": 9.194244390079728
+        },
+        {
+          "rank": 13,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 9.156060122685936
+        },
+        {
+          "rank": 14,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 9.117665004819145
+        },
+        {
+          "rank": 15,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 9.117665004819145
+        },
+        {
+          "rank": 16,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 9.067541561354677
+        },
+        {
+          "rank": 17,
+          "app_id": "165876",
+          "game_title": "Spike",
+          "score": 8.883911242498973
+        },
+        {
+          "rank": 18,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 8.883911242498973
+        },
+        {
+          "rank": 19,
+          "app_id": "206941",
+          "game_title": "First Class: All Aboard the Orient Express!",
+          "score": 8.83378871871049
+        },
+        {
+          "rank": 20,
+          "app_id": "12750",
+          "game_title": "1860: Railways on the Isle of Wight",
+          "score": 8.781298422882115
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.5848850442125695,
+        "sorting_seconds": 0.005056329988292418,
+        "total_seconds": 2.589941374200862,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.43856318051352383
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3547467469682087
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.35337485057272655
+        },
+        {
+          "rank": 4,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.3477593358076213
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.34773182332121033
+        },
+        {
+          "rank": 6,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.318316528406011
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.31098701730033296
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.2899551426839554
+        },
+        {
+          "rank": 9,
+          "app_id": "475595",
+          "game_title": "Through The Mountains",
+          "score": 0.2847434831559181
+        },
+        {
+          "rank": 10,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.2787830079898346
+        },
+        {
+          "rank": 11,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.27664293430269726
+        },
+        {
+          "rank": 12,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.2761011687460973
+        },
+        {
+          "rank": 13,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.27474935839988934
+        },
+        {
+          "rank": 14,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.2713206938638446
+        },
+        {
+          "rank": 15,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.2712097714557676
+        },
+        {
+          "rank": 16,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.27019113218980717
+        },
+        {
+          "rank": 17,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.27007809415703354
+        },
+        {
+          "rank": 18,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 0.26946072057318676
+        },
+        {
+          "rank": 19,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.2667311981797371
+        },
+        {
+          "rank": 20,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.2632002411585106
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.592796589320642,
+        "sorting_seconds": 0.005851201989571564,
+        "total_seconds": 2.5986477913102135,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 5.996611046417864
+        },
+        {
+          "rank": 2,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 5.642182937643679
+        },
+        {
+          "rank": 3,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 5.642182937643679
+        },
+        {
+          "rank": 4,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 5.606015789817479
+        },
+        {
+          "rank": 5,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 5.514568139267723
+        },
+        {
+          "rank": 6,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 5.474331543832258
+        },
+        {
+          "rank": 7,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 5.418405187203997
+        },
+        {
+          "rank": 8,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 5.256971104204594
+        },
+        {
+          "rank": 9,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 5.216559096338748
+        },
+        {
+          "rank": 10,
+          "app_id": "182078",
+          "game_title": "Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania",
+          "score": 5.086658613066056
+        },
+        {
+          "rank": 11,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 5.075206554972634
+        },
+        {
+          "rank": 12,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 5.063556693139501
+        },
+        {
+          "rank": 13,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 5.063556693139501
+        },
+        {
+          "rank": 14,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 5.0084628063106695
+        },
+        {
+          "rank": 15,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 4.974476410038033
+        },
+        {
+          "rank": 16,
+          "app_id": "165876",
+          "game_title": "Spike",
+          "score": 4.958962061275618
+        },
+        {
+          "rank": 17,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 4.958962061275618
+        },
+        {
+          "rank": 18,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 4.956121488855916
+        },
+        {
+          "rank": 19,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 4.846616638802147
+        },
+        {
+          "rank": 20,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 4.846616638802147
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.6683488654525718,
+        "sorting_seconds": 0.005220936989644542,
+        "total_seconds": 2.6735698024422163,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.41348043272458396
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.31099936854999655
+        },
+        {
+          "rank": 3,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.3088524813457799
+        },
+        {
+          "rank": 4,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.30867262326750394
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.30370467251985167
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3024881270585265
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.26929031874547565
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.25356041513745525
+        },
+        {
+          "rank": 9,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.24122883735501746
+        },
+        {
+          "rank": 10,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.23958027675037635
+        },
+        {
+          "rank": 11,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.23551757746638155
+        },
+        {
+          "rank": 12,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.23492869650660028
+        },
+        {
+          "rank": 13,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.23356826140782447
+        },
+        {
+          "rank": 14,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.2330541837907188
+        },
+        {
+          "rank": 15,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.2322137906865634
+        },
+        {
+          "rank": 16,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.2278239896541541
+        },
+        {
+          "rank": 17,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.2259891053803097
+        },
+        {
+          "rank": 18,
+          "app_id": "2555",
+          "game_title": "Vom Kap bis Kairo",
+          "score": 0.22534028472652826
+        },
+        {
+          "rank": 19,
+          "app_id": "24439",
+          "game_title": "Ticket to Ride: USA 1910",
+          "score": 0.22411981438050604
+        },
+        {
+          "rank": 20,
+          "app_id": "300751",
+          "game_title": "Mini Express",
+          "score": 0.22216809183154326
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.2048201378638623,
+        "sorting_seconds": 0.005314882000675425,
+        "total_seconds": 3.2101350198645378,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 2.95152950308495
+        },
+        {
+          "rank": 2,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 2.5686762261527782
+        },
+        {
+          "rank": 3,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 2.391924911980881
+        },
+        {
+          "rank": 4,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 2.3890489637569945
+        },
+        {
+          "rank": 5,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 2.354719914770553
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 2.344676887199475
+        },
+        {
+          "rank": 7,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 2.3282427453684877
+        },
+        {
+          "rank": 8,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 2.3282427453684877
+        },
+        {
+          "rank": 9,
+          "app_id": "66837",
+          "game_title": "1862: Railway Mania in the Eastern Counties",
+          "score": 2.3134521241067447
+        },
+        {
+          "rank": 10,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 2.312721670520414
+        },
+        {
+          "rank": 11,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 2.3068220742694554
+        },
+        {
+          "rank": 12,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 2.3025254576029375
+        },
+        {
+          "rank": 13,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 2.288889595352104
+        },
+        {
+          "rank": 14,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 2.258327417171038
+        },
+        {
+          "rank": 15,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 2.255234654129829
+        },
+        {
+          "rank": 16,
+          "app_id": "15954",
+          "game_title": "Conquest of Paradise",
+          "score": 2.2231845939445307
+        },
+        {
+          "rank": 17,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 2.221270831936553
+        },
+        {
+          "rank": 18,
+          "app_id": "131188",
+          "game_title": "Ticket to Ride Map Collection 3: The Heart of Africa",
+          "score": 2.219608655513871
+        },
+        {
+          "rank": 19,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 2.2190570567545413
+        },
+        {
+          "rank": 20,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 2.2158178719030985
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.2890485959796933,
+        "sorting_seconds": 0.005785599001683295,
+        "total_seconds": 3.2948341949813766,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.433294586535496
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3170892244756732
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3095985865450624
+        },
+        {
+          "rank": 4,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.30896970576682536
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.2822749030066401
+        },
+        {
+          "rank": 6,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.26719015627407905
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.26058624930595364
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.25385481113485153
+        },
+        {
+          "rank": 9,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.24730128686374192
+        },
+        {
+          "rank": 10,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.24682477928524443
+        },
+        {
+          "rank": 11,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.23624266003101035
+        },
+        {
+          "rank": 12,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.2281259525209997
+        },
+        {
+          "rank": 13,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.22603017355510302
+        },
+        {
+          "rank": 14,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.22541806779562565
+        },
+        {
+          "rank": 15,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.22460871274211205
+        },
+        {
+          "rank": 16,
+          "app_id": "94",
+          "game_title": "Union Pacific",
+          "score": 0.22384462086707213
+        },
+        {
+          "rank": 17,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.22377571531941537
+        },
+        {
+          "rank": 18,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.22269732653310476
+        },
+        {
+          "rank": 19,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.22261749187113652
+        },
+        {
+          "rank": 20,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.2220993079081891
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.236711340287002,
+        "sorting_seconds": 0.007965516007971019,
+        "total_seconds": 3.244676856294973,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 5.199816821510687
+        },
+        {
+          "rank": 2,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 4.511645552554446
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 4.2878007750629274
+        },
+        {
+          "rank": 4,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 4.265653316724334
+        },
+        {
+          "rank": 5,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 4.218435802858149
+        },
+        {
+          "rank": 6,
+          "app_id": "66837",
+          "game_title": "1862: Railway Mania in the Eastern Counties",
+          "score": 4.212252752877031
+        },
+        {
+          "rank": 7,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 4.186769762723404
+        },
+        {
+          "rank": 8,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 4.144798639286796
+        },
+        {
+          "rank": 9,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 4.139458400078576
+        },
+        {
+          "rank": 10,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 4.139458400078576
+        },
+        {
+          "rank": 11,
+          "app_id": "15954",
+          "game_title": "Conquest of Paradise",
+          "score": 4.110952673947706
+        },
+        {
+          "rank": 12,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 4.105567650679717
+        },
+        {
+          "rank": 13,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 4.0954069280949605
+        },
+        {
+          "rank": 14,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 4.069621800158711
+        },
+        {
+          "rank": 15,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 4.065423283796127
+        },
+        {
+          "rank": 16,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 4.020696250761387
+        },
+        {
+          "rank": 17,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 3.9924136715062444
+        },
+        {
+          "rank": 18,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 3.984781456386459
+        },
+        {
+          "rank": 19,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 3.978773399423309
+        },
+        {
+          "rank": 20,
+          "app_id": "206941",
+          "game_title": "First Class: All Aboard the Orient Express!",
+          "score": 3.970381094876406
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.2716764170181705,
+        "sorting_seconds": 0.005847274995176122,
+        "total_seconds": 3.2775236920133466,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.4569633619080338
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3619327920983489
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3492061980040934
+        },
+        {
+          "rank": 4,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.33521607104447687
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.316107506848343
+        },
+        {
+          "rank": 6,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.3033930010948112
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2923402542617457
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.2878219404065023
+        },
+        {
+          "rank": 9,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.2792205617143392
+        },
+        {
+          "rank": 10,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.27481121460855984
+        },
+        {
+          "rank": 11,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.2735901274151878
+        },
+        {
+          "rank": 12,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.2709625668680508
+        },
+        {
+          "rank": 13,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.27087982803672983
+        },
+        {
+          "rank": 14,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.2681315042635248
+        },
+        {
+          "rank": 15,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.26764169625131906
+        },
+        {
+          "rank": 16,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.26565638222547516
+        },
+        {
+          "rank": 17,
+          "app_id": "66837",
+          "game_title": "1862: Railway Mania in the Eastern Counties",
+          "score": 0.261472183545004
+        },
+        {
+          "rank": 18,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.25986004998339185
+        },
+        {
+          "rank": 19,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.2572906476805946
+        },
+        {
+          "rank": 20,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.25615562760174243
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.27807913091965,
+        "sorting_seconds": 0.02473684199503623,
+        "total_seconds": 3.3028159729146864,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 2.8525842581574428
+        },
+        {
+          "rank": 2,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 2.486660096305534
+        },
+        {
+          "rank": 3,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 2.308308097847638
+        },
+        {
+          "rank": 4,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 2.300998273939418
+        },
+        {
+          "rank": 5,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 2.2729964129330016
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 2.254876532490762
+        },
+        {
+          "rank": 7,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 2.2464353095828713
+        },
+        {
+          "rank": 8,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 2.2464353095828713
+        },
+        {
+          "rank": 9,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 2.2260868942389624
+        },
+        {
+          "rank": 10,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 2.2255016881713345
+        },
+        {
+          "rank": 11,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 2.223595016878056
+        },
+        {
+          "rank": 12,
+          "app_id": "66837",
+          "game_title": "1862: Railway Mania in the Eastern Counties",
+          "score": 2.2155077693684175
+        },
+        {
+          "rank": 13,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 2.2106454566968257
+        },
+        {
+          "rank": 14,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 2.1762362066557026
+        },
+        {
+          "rank": 15,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 2.1696785307730826
+        },
+        {
+          "rank": 16,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 2.1432373862478276
+        },
+        {
+          "rank": 17,
+          "app_id": "131188",
+          "game_title": "Ticket to Ride Map Collection 3: The Heart of Africa",
+          "score": 2.139268322102488
+        },
+        {
+          "rank": 18,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 2.1385667274897324
+        },
+        {
+          "rank": 19,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 2.134766336551613
+        },
+        {
+          "rank": 20,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 2.1290366080196965
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.365061230302672,
+        "sorting_seconds": 0.005160152999451384,
+        "total_seconds": 3.3702213833021233,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.4269665763273709
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3086439253231952
+        },
+        {
+          "rank": 3,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.3025000392711822
+        },
+        {
+          "rank": 4,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3021443095214061
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.2750231877374989
+        },
+        {
+          "rank": 6,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.26290310026511143
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2537950915060452
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.24691571199358686
+        },
+        {
+          "rank": 9,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.2407405482578392
+        },
+        {
+          "rank": 10,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.2397768568108855
+        },
+        {
+          "rank": 11,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.23052944299525147
+        },
+        {
+          "rank": 12,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.22132412963634418
+        },
+        {
+          "rank": 13,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.22044238346824352
+        },
+        {
+          "rank": 14,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.2201825362581635
+        },
+        {
+          "rank": 15,
+          "app_id": "94",
+          "game_title": "Union Pacific",
+          "score": 0.2187483433855415
+        },
+        {
+          "rank": 16,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.2178984489391654
+        },
+        {
+          "rank": 17,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.21751627413628605
+        },
+        {
+          "rank": 18,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.21738893154617892
+        },
+        {
+          "rank": 19,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.21708971762385246
+        },
+        {
+          "rank": 20,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.2154087261300889
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.5489530894119525,
+        "sorting_seconds": 0.005276971001876518,
+        "total_seconds": 2.554230060413829,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "100473",
+          "game_title": "String Railway: Transport",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 2,
+          "app_id": "102151",
+          "game_title": "Colorado Midland",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 3,
+          "app_id": "106637",
+          "game_title": "Ticket to Ride Map Collection 1: Asia + Legendary Asia",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 4,
+          "app_id": "111732",
+          "game_title": "Kings of Air and Steam",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 5,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 6,
+          "app_id": "12750",
+          "game_title": "1860: Railways on the Isle of Wight",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 7,
+          "app_id": "131188",
+          "game_title": "Ticket to Ride Map Collection 3: The Heart of Africa",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 9,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 10,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 11,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 12,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 13,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 14,
+          "app_id": "157",
+          "game_title": "Eurorails",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 15,
+          "app_id": "15954",
+          "game_title": "Conquest of Paradise",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 16,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 17,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 18,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 19,
+          "app_id": "162738",
+          "game_title": "Light Rail",
+          "score": 3.7514830195191595
+        },
+        {
+          "rank": 20,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 3.7514830195191595
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.6033913918363396,
+        "sorting_seconds": 0.004970841007889248,
+        "total_seconds": 2.608362232844229,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.43048795944224477
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3455159079608812
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.30454404822914516
+        },
+        {
+          "rank": 4,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.2599039642484279
+        },
+        {
+          "rank": 5,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.2585140701250702
+        },
+        {
+          "rank": 6,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2582062022564341
+        },
+        {
+          "rank": 7,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.2567658472365431
+        },
+        {
+          "rank": 8,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.25546540735568174
+        },
+        {
+          "rank": 9,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.24553018989480263
+        },
+        {
+          "rank": 10,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.23984376474077823
+        },
+        {
+          "rank": 11,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.2342721328935837
+        },
+        {
+          "rank": 12,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.2312208017979867
+        },
+        {
+          "rank": 13,
+          "app_id": "94",
+          "game_title": "Union Pacific",
+          "score": 0.229793629851797
+        },
+        {
+          "rank": 14,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.22757387916747274
+        },
+        {
+          "rank": 15,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.2268781301269958
+        },
+        {
+          "rank": 16,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.22679714525805078
+        },
+        {
+          "rank": 17,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.22232564984960196
+        },
+        {
+          "rank": 18,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.22181096357294613
+        },
+        {
+          "rank": 19,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.22054842875141395
+        },
+        {
+          "rank": 20,
+          "app_id": "43365",
+          "game_title": "Kansas Pacific",
+          "score": 0.21867167483076735
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.573103395450744,
+        "sorting_seconds": 0.004678604993387125,
+        "total_seconds": 2.577782000444131,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "100473",
+          "game_title": "String Railway: Transport",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 2,
+          "app_id": "102151",
+          "game_title": "Colorado Midland",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 3,
+          "app_id": "106637",
+          "game_title": "Ticket to Ride Map Collection 1: Asia + Legendary Asia",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 4,
+          "app_id": "111732",
+          "game_title": "Kings of Air and Steam",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 5,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 6,
+          "app_id": "12750",
+          "game_title": "1860: Railways on the Isle of Wight",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 7,
+          "app_id": "131188",
+          "game_title": "Ticket to Ride Map Collection 3: The Heart of Africa",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 9,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 10,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 11,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 12,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 13,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 14,
+          "app_id": "157",
+          "game_title": "Eurorails",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 15,
+          "app_id": "15954",
+          "game_title": "Conquest of Paradise",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 16,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 17,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 18,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 19,
+          "app_id": "162738",
+          "game_title": "Light Rail",
+          "score": 6.74949728457304
+        },
+        {
+          "rank": 20,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 6.74949728457304
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.626147159768152,
+        "sorting_seconds": 0.007459461005055346,
+        "total_seconds": 2.6336066207732074,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.4643605033433682
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3933774763116309
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3491448899928379
+        },
+        {
+          "rank": 4,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.3200422815745643
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.2935974978173074
+        },
+        {
+          "rank": 6,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.29341076189036047
+        },
+        {
+          "rank": 7,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.2917129605673413
+        },
+        {
+          "rank": 8,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.28827598327810056
+        },
+        {
+          "rank": 9,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.28385436969258
+        },
+        {
+          "rank": 10,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.27992941102289376
+        },
+        {
+          "rank": 11,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.27926548021471426
+        },
+        {
+          "rank": 12,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.2790995089434776
+        },
+        {
+          "rank": 13,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.2720227661715684
+        },
+        {
+          "rank": 14,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.2620406546570714
+        },
+        {
+          "rank": 15,
+          "app_id": "43365",
+          "game_title": "Kansas Pacific",
+          "score": 0.26005622379812293
+        },
+        {
+          "rank": 16,
+          "app_id": "66837",
+          "game_title": "1862: Railway Mania in the Eastern Counties",
+          "score": 0.25995757225987753
+        },
+        {
+          "rank": 17,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.25966646215658745
+        },
+        {
+          "rank": 18,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.25712023205163836
+        },
+        {
+          "rank": 19,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.254634376195203
+        },
+        {
+          "rank": 20,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.2535403977844399
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.641480186575791,
+        "sorting_seconds": 0.005779968996648677,
+        "total_seconds": 2.6472601555724395,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "100473",
+          "game_title": "String Railway: Transport",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 2,
+          "app_id": "102151",
+          "game_title": "Colorado Midland",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 3,
+          "app_id": "106637",
+          "game_title": "Ticket to Ride Map Collection 1: Asia + Legendary Asia",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 4,
+          "app_id": "111732",
+          "game_title": "Kings of Air and Steam",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 5,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 6,
+          "app_id": "12750",
+          "game_title": "1860: Railways on the Isle of Wight",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 7,
+          "app_id": "131188",
+          "game_title": "Ticket to Ride Map Collection 3: The Heart of Africa",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 8,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 9,
+          "app_id": "138704",
+          "game_title": "Northern Pacific",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 10,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 11,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 12,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 13,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 14,
+          "app_id": "157",
+          "game_title": "Eurorails",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 15,
+          "app_id": "15954",
+          "game_title": "Conquest of Paradise",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 16,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 17,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 18,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 19,
+          "app_id": "162738",
+          "game_title": "Light Rail",
+          "score": 3.607802451985219
+        },
+        {
+          "rank": 20,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 3.607802451985219
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.7106139364041155,
+        "sorting_seconds": 0.005593441994278692,
+        "total_seconds": 2.716207378398394,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.42254873120188724
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3366331795560705
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.2965957440800603
+        },
+        {
+          "rank": 4,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.25305222618567613
+        },
+        {
+          "rank": 5,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2519446089846168
+        },
+        {
+          "rank": 6,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.25035502779692576
+        },
+        {
+          "rank": 7,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.24968617572668428
+        },
+        {
+          "rank": 8,
+          "app_id": "119637",
+          "game_title": "Zug um Zug: Deutschland",
+          "score": 0.24931061171039637
+        },
+        {
+          "rank": 9,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.24066241147232975
+        },
+        {
+          "rank": 10,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.2282204827561328
+        },
+        {
+          "rank": 11,
+          "app_id": "6663",
+          "game_title": "Lunar Rails",
+          "score": 0.2272243563323451
+        },
+        {
+          "rank": 12,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.2252689472951342
+        },
+        {
+          "rank": 13,
+          "app_id": "94",
+          "game_title": "Union Pacific",
+          "score": 0.2245445159952425
+        },
+        {
+          "rank": 14,
+          "app_id": "96026",
+          "game_title": "18OE: On the Rails of the Orient Express",
+          "score": 0.221258005645625
+        },
+        {
+          "rank": 15,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.22007189833897647
+        },
+        {
+          "rank": 16,
+          "app_id": "328237",
+          "game_title": "18SJ: Railways in the Frozen North",
+          "score": 0.21948105564036074
+        },
+        {
+          "rank": 17,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.21627217234336138
+        },
+        {
+          "rank": 18,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.21500194934952996
+        },
+        {
+          "rank": 19,
+          "app_id": "43365",
+          "game_title": "Kansas Pacific",
+          "score": 0.21208802514121938
+        },
+        {
+          "rank": 20,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.2093246399353082
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9901595475676004,
+        "sorting_seconds": 0.005803563006338663,
+        "total_seconds": 2.995963110573939,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 4.768238208945798
+        },
+        {
+          "rank": 2,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 4.606017904084635
+        },
+        {
+          "rank": 3,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 4.512727686963693
+        },
+        {
+          "rank": 4,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 4.503292643683677
+        },
+        {
+          "rank": 5,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 4.4921508596384365
+        },
+        {
+          "rank": 6,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 4.413861935684448
+        },
+        {
+          "rank": 7,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 4.411274356336102
+        },
+        {
+          "rank": 8,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 4.379153387120271
+        },
+        {
+          "rank": 9,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 4.322390670950354
+        },
+        {
+          "rank": 10,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 4.2957084676618065
+        },
+        {
+          "rank": 11,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 4.283886025901305
+        },
+        {
+          "rank": 12,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 4.2017791227441466
+        },
+        {
+          "rank": 13,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 4.1971383077045985
+        },
+        {
+          "rank": 14,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 4.1966572142200915
+        },
+        {
+          "rank": 15,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 4.176229608881967
+        },
+        {
+          "rank": 16,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 4.174957543211353
+        },
+        {
+          "rank": 17,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 4.160273165170168
+        },
+        {
+          "rank": 18,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 4.113895103383232
+        },
+        {
+          "rank": 19,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 4.100774979011842
+        },
+        {
+          "rank": 20,
+          "app_id": "182078",
+          "game_title": "Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania",
+          "score": 4.060651639583728
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.0762565701734275,
+        "sorting_seconds": 0.0050184489955427125,
+        "total_seconds": 3.08127501916897,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.4185178051006116
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.3186369569027158
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.31580492506440627
+        },
+        {
+          "rank": 4,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.3118604605233198
+        },
+        {
+          "rank": 5,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.31170380956943367
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.31079355843957046
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2769623617073155
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.25882453131856054
+        },
+        {
+          "rank": 9,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.2478778165716869
+        },
+        {
+          "rank": 10,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.24443206550995045
+        },
+        {
+          "rank": 11,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.24098923852899645
+        },
+        {
+          "rank": 12,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.23907857646874187
+        },
+        {
+          "rank": 13,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.2382217002645471
+        },
+        {
+          "rank": 14,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.23803389516239043
+        },
+        {
+          "rank": 15,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.23740814819139452
+        },
+        {
+          "rank": 16,
+          "app_id": "475595",
+          "game_title": "Through The Mountains",
+          "score": 0.23253429616072485
+        },
+        {
+          "rank": 17,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.23139155362651287
+        },
+        {
+          "rank": 18,
+          "app_id": "2555",
+          "game_title": "Vom Kap bis Kairo",
+          "score": 0.23038677603856994
+        },
+        {
+          "rank": 19,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.22761587971200886
+        },
+        {
+          "rank": 20,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 0.22732081764031328
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.0304279613337712,
+        "sorting_seconds": 0.005299131997162476,
+        "total_seconds": 3.0357270933309337,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 8.478404947493166
+        },
+        {
+          "rank": 2,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 8.230823241290967
+        },
+        {
+          "rank": 3,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 8.032517450581125
+        },
+        {
+          "rank": 4,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 7.859168548390213
+        },
+        {
+          "rank": 5,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 7.839465453180745
+        },
+        {
+          "rank": 6,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 7.811340158983231
+        },
+        {
+          "rank": 7,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 7.806059601870897
+        },
+        {
+          "rank": 8,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 7.683113078773388
+        },
+        {
+          "rank": 9,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 7.615115909227234
+        },
+        {
+          "rank": 10,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 7.573492560715836
+        },
+        {
+          "rank": 11,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 7.5238910458573365
+        },
+        {
+          "rank": 12,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 7.508334996685497
+        },
+        {
+          "rank": 13,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 7.506765246467177
+        },
+        {
+          "rank": 14,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 7.480342824020642
+        },
+        {
+          "rank": 15,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 7.374668231001225
+        },
+        {
+          "rank": 16,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 7.295752592799635
+        },
+        {
+          "rank": 17,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 7.28215882117603
+        },
+        {
+          "rank": 18,
+          "app_id": "206941",
+          "game_title": "First Class: All Aboard the Orient Express!",
+          "score": 7.274701609160603
+        },
+        {
+          "rank": 19,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 7.260729295141762
+        },
+        {
+          "rank": 20,
+          "app_id": "360242",
+          "game_title": "1822PNW",
+          "score": 7.165088172770059
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.101287561672507,
+        "sorting_seconds": 0.004699033001088537,
+        "total_seconds": 3.1059865946735954,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.43856318051352394
+        },
+        {
+          "rank": 2,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.3547467469682086
+        },
+        {
+          "rank": 3,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.3533748505727265
+        },
+        {
+          "rank": 4,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.3477593358076215
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.3477318233212103
+        },
+        {
+          "rank": 6,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.318316528406011
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.31098701730033296
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.28995514268395534
+        },
+        {
+          "rank": 9,
+          "app_id": "475595",
+          "game_title": "Through The Mountains",
+          "score": 0.2847434831559181
+        },
+        {
+          "rank": 10,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.27878300798983463
+        },
+        {
+          "rank": 11,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.27664293430269726
+        },
+        {
+          "rank": 12,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.27610116874609736
+        },
+        {
+          "rank": 13,
+          "app_id": "160726",
+          "game_title": "Switch and Signal",
+          "score": 0.2747493583998894
+        },
+        {
+          "rank": 14,
+          "app_id": "323495",
+          "game_title": "Labyrinth das Kartenspiel Demo",
+          "score": 0.27132069386384455
+        },
+        {
+          "rank": 15,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.2712097714557675
+        },
+        {
+          "rank": 16,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.27019113218980717
+        },
+        {
+          "rank": 17,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.2700780941570336
+        },
+        {
+          "rank": 18,
+          "app_id": "278824",
+          "game_title": "Rollecate",
+          "score": 0.26946072057318676
+        },
+        {
+          "rank": 19,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.2667311981797371
+        },
+        {
+          "rank": 20,
+          "app_id": "410599",
+          "game_title": "1894",
+          "score": 0.2632002411585106
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.1161358553217724,
+        "sorting_seconds": 0.004922230000374839,
+        "total_seconds": 3.1210580853221472,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 4.592937074296653
+        },
+        {
+          "rank": 2,
+          "app_id": "39927",
+          "game_title": "Last Train to Wensleydale",
+          "score": 4.43527632260138
+        },
+        {
+          "rank": 3,
+          "app_id": "202670",
+          "game_title": "Ticket to Ride: Rails &amp; Sails",
+          "score": 4.394090355834848
+        },
+        {
+          "rank": 4,
+          "app_id": "366488",
+          "game_title": "Ticket to Ride: Ghost Train",
+          "score": 4.377335320210211
+        },
+        {
+          "rank": 5,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 4.33643222509015
+        },
+        {
+          "rank": 6,
+          "app_id": "218208",
+          "game_title": "Ticket to Ride: First Journey (Europe)",
+          "score": 4.291929794609983
+        },
+        {
+          "rank": 7,
+          "app_id": "1447",
+          "game_title": "1841: Railways in Northern Italy",
+          "score": 4.256794459534268
+        },
+        {
+          "rank": 8,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 4.250725818311056
+        },
+        {
+          "rank": 9,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 4.202985407090976
+        },
+        {
+          "rank": 10,
+          "app_id": "559",
+          "game_title": "Metro",
+          "score": 4.168932658469594
+        },
+        {
+          "rank": 11,
+          "app_id": "9209",
+          "game_title": "Ticket to Ride",
+          "score": 4.158474226020315
+        },
+        {
+          "rank": 12,
+          "app_id": "83667",
+          "game_title": "First Train to Nuremberg",
+          "score": 4.075907447846629
+        },
+        {
+          "rank": 13,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 4.073199396619315
+        },
+        {
+          "rank": 14,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 4.071963071674903
+        },
+        {
+          "rank": 15,
+          "app_id": "14996",
+          "game_title": "Ticket to Ride: Europe",
+          "score": 4.051745359500981
+        },
+        {
+          "rank": 16,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 4.016272942274064
+        },
+        {
+          "rank": 17,
+          "app_id": "552",
+          "game_title": "Bus",
+          "score": 3.9972162761772845
+        },
+        {
+          "rank": 18,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 3.9848308418530696
+        },
+        {
+          "rank": 19,
+          "app_id": "168",
+          "game_title": "Empire Builder",
+          "score": 3.9772582015148727
+        },
+        {
+          "rank": 20,
+          "app_id": "182078",
+          "game_title": "Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania",
+          "score": 3.9396440155595043
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.1782391019369243,
+        "sorting_seconds": 0.004911870011710562,
+        "total_seconds": 3.183150971948635,
+        "documents_ranked": 4446
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "33967",
+          "game_title": "Take the Train",
+          "score": 0.41348043272458396
+        },
+        {
+          "rank": 2,
+          "app_id": "445673",
+          "game_title": "Lightning Train",
+          "score": 0.31099936854999666
+        },
+        {
+          "rank": 3,
+          "app_id": "205125",
+          "game_title": "Ticket to Ride: First Journey (U.S.)",
+          "score": 0.3088524813457798
+        },
+        {
+          "rank": 4,
+          "app_id": "38364",
+          "game_title": "Days of Steam",
+          "score": 0.30867262326750394
+        },
+        {
+          "rank": 5,
+          "app_id": "424753",
+          "game_title": "Station to Station",
+          "score": 0.3037046725198516
+        },
+        {
+          "rank": 6,
+          "app_id": "15999",
+          "game_title": "1825 Unit 3",
+          "score": 0.30248812705852657
+        },
+        {
+          "rank": 7,
+          "app_id": "76674",
+          "game_title": "String Railway",
+          "score": 0.2692903187454757
+        },
+        {
+          "rank": 8,
+          "app_id": "160069",
+          "game_title": "Ticket to Ride: 10th Anniversary",
+          "score": 0.25356041513745525
+        },
+        {
+          "rank": 9,
+          "app_id": "138317",
+          "game_title": "Trains and Stations",
+          "score": 0.24122883735501752
+        },
+        {
+          "rank": 10,
+          "app_id": "235344",
+          "game_title": "TOKYO METRO",
+          "score": 0.2395802767503763
+        },
+        {
+          "rank": 11,
+          "app_id": "163841",
+          "game_title": "18CZ",
+          "score": 0.23551757746638152
+        },
+        {
+          "rank": 12,
+          "app_id": "155586",
+          "game_title": "Tchu Tchu Train",
+          "score": 0.23492869650660028
+        },
+        {
+          "rank": 13,
+          "app_id": "317311",
+          "game_title": "Switch &amp; Signal",
+          "score": 0.23356826140782438
+        },
+        {
+          "rank": 14,
+          "app_id": "53383",
+          "game_title": "Ticket to Ride: Europa 1912",
+          "score": 0.23305418379071885
+        },
+        {
+          "rank": 15,
+          "app_id": "458230",
+          "game_title": "Ghosts Galore",
+          "score": 0.23221379068656334
+        },
+        {
+          "rank": 16,
+          "app_id": "302755",
+          "game_title": "Stop the Train!",
+          "score": 0.22782398965415404
+        },
+        {
+          "rank": 17,
+          "app_id": "147938",
+          "game_title": "Ticket to Ride Map Collection 4: Nederland",
+          "score": 0.2259891053803098
+        },
+        {
+          "rank": 18,
+          "app_id": "2555",
+          "game_title": "Vom Kap bis Kairo",
+          "score": 0.2253402847265283
+        },
+        {
+          "rank": 19,
+          "app_id": "24439",
+          "game_title": "Ticket to Ride: USA 1910",
+          "score": 0.2241198143805061
+        },
+        {
+          "rank": 20,
+          "app_id": "300751",
+          "game_title": "Mini Express",
+          "score": 0.22216809183154326
+        }
+      ]
+    }
+  }
+}

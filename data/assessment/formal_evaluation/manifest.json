@@ -1,0 +1,98 @@
+{
+  "description": "Formal BGG relevance-assessment pools",
+  "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+  "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+  "document_count": "17648",
+  "top_k_per_configuration": 20,
+  "configuration_count": 30,
+  "random_seed": 20261121,
+  "assessment_scale": {
+    "0": "Not relevant",
+    "1": "Partially relevant",
+    "2": "Highly relevant"
+  },
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "cooperative disease",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 63,
+      "assessment_file": "Q01_cooperative_disease.tsv",
+      "provenance_file": "provenance/Q01_provenance.json"
+    },
+    {
+      "query_id": "Q02",
+      "query": "medieval economic strategy",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 92,
+      "assessment_file": "Q02_medieval_economic_strategy.tsv",
+      "provenance_file": "provenance/Q02_provenance.json"
+    },
+    {
+      "query_id": "Q03",
+      "query": "space exploration",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 92,
+      "assessment_file": "Q03_space_exploration.tsv",
+      "provenance_file": "provenance/Q03_provenance.json"
+    },
+    {
+      "query_id": "Q04",
+      "query": "deck building fantasy",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 93,
+      "assessment_file": "Q04_deck_building_fantasy.tsv",
+      "provenance_file": "provenance/Q04_provenance.json"
+    },
+    {
+      "query_id": "Q05",
+      "query": "hidden role deduction",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 82,
+      "assessment_file": "Q05_hidden_role_deduction.tsv",
+      "provenance_file": "provenance/Q05_provenance.json"
+    },
+    {
+      "query_id": "Q06",
+      "query": "civilization development",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 62,
+      "assessment_file": "Q06_civilization_development.tsv",
+      "provenance_file": "provenance/Q06_provenance.json"
+    },
+    {
+      "query_id": "Q07",
+      "query": "train route building",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 78,
+      "assessment_file": "Q07_train_route_building.tsv",
+      "provenance_file": "provenance/Q07_provenance.json"
+    },
+    {
+      "query_id": "Q08",
+      "query": "negotiation trading",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 78,
+      "assessment_file": "Q08_negotiation_trading.tsv",
+      "provenance_file": "provenance/Q08_provenance.json"
+    },
+    {
+      "query_id": "Q09",
+      "query": "solo adventure campaign",
+      "report_filename": null,
+      "result_entries": 600,
+      "unique_documents": 91,
+      "assessment_file": "Q09_solo_adventure_campaign.tsv",
+      "provenance_file": "provenance/Q09_provenance.json"
+    }
+  ],
+  "total_unique_documents_across_queries": 712
+}

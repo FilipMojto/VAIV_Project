@@ -1,0 +1,688 @@
+
+Query: deck building fantasy
+Processed terms: {'deck': 1, 'building': 1, 'fantasy': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 7783
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 1.9971 seconds
+Document enrichment: 22.9090 seconds
+Complete ranking stage: 213.5489 seconds
+Total experiment: 215.6153 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_logarithmic__idf_classic__norm_none: 5.6537 seconds (7783 documents)
+tf_natural__idf_smoothed__norm_none: 5.7324 seconds (7783 documents)
+tf_boolean__idf_classic__norm_none: 5.7718 seconds (7783 documents)
+tf_logarithmic__idf_smoothed__norm_none: 5.7719 seconds (7783 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 5.7901 seconds (7783 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 7.1539 seconds (7783 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 7.0353 seconds (7783 documents)
+tf_maximum__idf_probabilistic__norm_none: 6.9948 seconds (7783 documents)
+tf_maximum__idf_classic__norm_euclidean: 6.9648 seconds (7783 documents)
+tf_log_average__idf_probabilistic__norm_euclidean: 6.9285 seconds (7783 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [20.499728] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  2. [20.003956] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  3. [17.886728] 201808 — Clank!: A Deck-Building Adventure
+  4. [16.207243] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  5. [15.591460] 94362 — Rune Age
+  6. [15.471112] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  7. [13.594243] 145633 — Ascension: Apprentice Edition
+  8. [13.204691] 122690 — Star Trek Deck Building Game: The Original Series
+  9. [13.138086] 58099 — Granada
+ 10. [12.901087] 257501 — KeyForge: Call of the Archons
+ 11. [12.819426] 79073 — Resident Evil Deck Building Game
+ 12. [11.438329] 174570 — Legendary Encounters: A Predator Deck Building Game
+ 13. [11.370796] 19643 — World of Warcraft Trading Card Game
+ 14. [11.178627] 175846 — Deck Building: The Deck Building Game
+ 15. [10.832049] 138233 — Ascension: Rise of Vigil
+ 16. [10.682855] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 17. [10.595978] 260837 — Summoner Wars: Alliances Master Set Big Box
+ 18. [10.446784] 159469 — Ortus Regni
+ 19. [10.423153] 111502 — Star Trek Deck Building Game: The Next Generation – Next Phase
+ 20. [10.187082] 252985 — Legendary: A Marvel Deck Building Game – Marvel Studios, Phase 1
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.672645] 175846 — Deck Building: The Deck Building Game
+  2. [0.488477] 127839 — Mage Tower, A Tower Defense Card Game
+  3. [0.486656] 145633 — Ascension: Apprentice Edition
+  4. [0.469746] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  5. [0.455425] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  6. [0.417349] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  7. [0.412239] 94362 — Rune Age
+  8. [0.411846] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  9. [0.387081] 221368 — DC Deck-Building Game: Confrontations
+ 10. [0.383266] 5460 — The Deck of Dice
+ 11. [0.379344] 201808 — Clank!: A Deck-Building Adventure
+ 12. [0.378049] 6711 — Hit the Deck
+ 13. [0.372785] 122690 — Star Trek Deck Building Game: The Original Series
+ 14. [0.366261] 69789 — Ascension: Deckbuilding Game
+ 15. [0.366015] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 16. [0.365394] 308755 — Ascension: Eternal
+ 17. [0.364440] 142852 — DC Deck-Building Game: Heroes Unite
+ 18. [0.356960] 264566 — Card Capture
+ 19. [0.354843] 467046 — Fantasy Ink
+ 20. [0.347431] 188178 — Draconis Invasion
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [49.496770] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  2. [48.001041] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  3. [42.884118] 201808 — Clank!: A Deck-Building Adventure
+  4. [39.204912] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  5. [37.468891] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  6. [36.589105] 94362 — Rune Age
+  7. [34.136420] 58099 — Granada
+  8. [32.592259] 145633 — Ascension: Apprentice Edition
+  9. [32.202815] 122690 — Star Trek Deck Building Game: The Original Series
+ 10. [30.817564] 79073 — Resident Evil Deck Building Game
+ 11. [29.899104] 257501 — KeyForge: Call of the Archons
+ 12. [27.436662] 174570 — Legendary Encounters: A Predator Deck Building Game
+ 13. [27.177032] 175846 — Deck Building: The Deck Building Game
+ 14. [26.369050] 19643 — World of Warcraft Trading Card Game
+ 15. [26.008701] 140709 — Alhambra: Family Box
+ 16. [25.830455] 138233 — Ascension: Rise of Vigil
+ 17. [25.681303] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 18. [25.421674] 111502 — Star Trek Deck Building Game: The Next Generation – Next Phase
+ 19. [24.594355] 260837 — Summoner Wars: Alliances Master Set Big Box
+ 20. [24.445203] 159469 — Ortus Regni
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.870986] 175846 — Deck Building: The Deck Building Game
+  2. [0.616484] 145633 — Ascension: Apprentice Edition
+  3. [0.573853] 127839 — Mage Tower, A Tower Defense Card Game
+  4. [0.554653] 221368 — DC Deck-Building Game: Confrontations
+  5. [0.553583] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  6. [0.542472] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  7. [0.532742] 94362 — Rune Age
+  8. [0.518408] 122690 — Star Trek Deck Building Game: The Original Series
+  9. [0.517074] 188178 — Draconis Invasion
+ 10. [0.508835] 69789 — Ascension: Deckbuilding Game
+ 11. [0.494761] 142852 — DC Deck-Building Game: Heroes Unite
+ 12. [0.492480] 201808 — Clank!: A Deck-Building Adventure
+ 13. [0.490825] 308755 — Ascension: Eternal
+ 14. [0.481742] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 15. [0.472651] 160958 — DC Deck-Building Game: Rivals – Batman vs The Joker
+ 16. [0.470115] 5460 — The Deck of Dice
+ 17. [0.465107] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+ 18. [0.456251] 337961 — Transformers Deck-Building Game
+ 19. [0.454462] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+ 20. [0.444630] 185123 — Ascension: Dreamscape
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [17.703256] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  2. [17.358341] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  3. [15.530210] 201808 — Clank!: A Deck-Building Adventure
+  4. [13.976929] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  5. [13.753925] 94362 — Rune Age
+  6. [13.328672] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  7. [11.803883] 145633 — Ascension: Apprentice Edition
+  8. [11.487460] 257501 — KeyForge: Call of the Archons
+  9. [11.313837] 122690 — Star Trek Deck Building Game: The Original Series
+ 10. [11.108917] 79073 — Resident Evil Deck Building Game
+ 11. [10.673523] 58099 — Granada
+ 12. [10.120883] 19643 — World of Warcraft Trading Card Game
+ 13. [9.929042] 174570 — Legendary Encounters: A Predator Deck Building Game
+ 14. [9.602345] 175846 — Deck Building: The Deck Building Game
+ 15. [9.444134] 138233 — Ascension: Rise of Vigil
+ 16. [9.425917] 260837 — Summoner Wars: Alliances Master Set Big Box
+ 17. [9.257431] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 18. [9.239213] 159469 — Ortus Regni
+ 19. [8.930733] 111502 — Star Trek Deck Building Game: The Next Generation – Next Phase
+ 20. [8.912516] 252985 — Legendary: A Marvel Deck Building Game – Marvel Studios, Phase 1
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.602259] 175846 — Deck Building: The Deck Building Game
+  2. [0.446217] 127839 — Mage Tower, A Tower Defense Card Game
+  3. [0.437526] 145633 — Ascension: Apprentice Edition
+  4. [0.412733] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  5. [0.403811] 155460 — The Hobbit: An Unexpected Journey Deck-Building Game
+  6. [0.373154] 94362 — Rune Age
+  7. [0.367774] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  8. [0.366629] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  9. [0.356248] 5460 — The Deck of Dice
+ 10. [0.350949] 6711 — Hit the Deck
+ 11. [0.338824] 201808 — Clank!: A Deck-Building Adventure
+ 12. [0.337064] 221368 — DC Deck-Building Game: Confrontations
+ 13. [0.329130] 467046 — Fantasy Ink
+ 14. [0.326631] 264566 — Card Capture
+ 15. [0.325818] 308755 — Ascension: Eternal
+ 16. [0.325712] 146652 — Legendary Encounters: An Alien Deck Building Game
+ 17. [0.325651] 122690 — Star Trek Deck Building Game: The Original Series
+ 18. [0.325564] 69789 — Ascension: Deckbuilding Game
+ 19. [0.321573] 142852 — DC Deck-Building Game: Heroes Unite
+ 20. [0.314854] 198994 — Hero Realms
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [3.872631] 94362 — Rune Age
+  2. [3.842658] 201808 — Clank!: A Deck-Building Adventure
+  3. [3.737006] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  4. [3.701236] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  5. [3.568204] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  6. [3.564071] 133632 — Mythotopia
+  7. [3.473816] 122690 — Star Trek Deck Building Game: The Original Series
+  8. [3.458037] 145633 — Ascension: Apprentice Edition
+  9. [3.448081] 22827 — StarCraft: The Board Game
+ 10. [3.430312] 188178 — Draconis Invasion
+ 11. [3.411967] 316554 — Dune: Imperium
+ 12. [3.396188] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 13. [3.396188] 198994 — Hero Realms
+ 14. [3.353693] 95064 — Ascension: Return of the Fallen
+ 15. [3.298394] 127839 — Mage Tower, A Tower Defense Card Game
+ 16. [3.298394] 53953 — Thunderstone
+ 17. [3.298394] 85897 — Thunderstone: Dragonspire
+ 18. [3.288051] 138233 — Ascension: Rise of Vigil
+ 19. [3.278935] 344974 — Adventure Realms
+ 20. [3.214838] 308755 — Ascension: Eternal
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.239816] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.223278] 174518 — Ylandyss
+  3. [0.205354] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  4. [0.203800] 254992 — Battle of the Bards
+  5. [0.203168] 325810 — Ascension: Fourth Edition
+  6. [0.200576] 308755 — Ascension: Eternal
+  7. [0.199989] 145633 — Ascension: Apprentice Edition
+  8. [0.197843] 180616 — Ascension: Year Two Collector's Edition
+  9. [0.197269] 172155 — Ascension: Dawn of Champions
+ 10. [0.194886] 448160 — Les Soeurs de l'Alliance
+ 11. [0.192941] 188178 — Draconis Invasion
+ 12. [0.192217] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.191830] 175846 — Deck Building: The Deck Building Game
+ 14. [0.190638] 200456 — Ascension X: War of Shadows
+ 15. [0.190130] 185123 — Ascension: Dreamscape
+ 16. [0.189426] 230273 — Ascension: Valley of the Ancients
+ 17. [0.186059] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+ 18. [0.185412] 187377 — Vikings Gone Wild
+ 19. [0.184137] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 20. [0.180047] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [9.222308] 201808 — Clank!: A Deck-Building Adventure
+  2. [9.206510] 94362 — Rune Age
+  3. [9.008306] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  4. [8.910214] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  5. [8.601111] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  6. [8.545821] 133632 — Mythotopia
+  7. [8.381798] 122690 — Star Trek Deck Building Game: The Original Series
+  8. [8.314866] 145633 — Ascension: Apprentice Edition
+  9. [8.253756] 22827 — StarCraft: The Board Game
+ 10. [8.207960] 188178 — Draconis Invasion
+ 11. [8.143858] 316554 — Dune: Imperium
+ 12. [8.076927] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 13. [8.076927] 198994 — Hero Realms
+ 14. [8.034443] 95064 — Ascension: Return of the Fallen
+ 15. [7.889631] 138233 — Ascension: Rise of Vigil
+ 16. [7.854209] 127839 — Mage Tower, A Tower Defense Card Game
+ 17. [7.854209] 53953 — Thunderstone
+ 18. [7.854209] 85897 — Thunderstone: Dragonspire
+ 19. [7.834755] 344974 — Adventure Realms
+ 20. [7.719519] 308755 — Ascension: Eternal
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.334557] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.326818] 254992 — Battle of the Bards
+  3. [0.324856] 174518 — Ylandyss
+  4. [0.305156] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  5. [0.303872] 325810 — Ascension: Fourth Edition
+  6. [0.299246] 180616 — Ascension: Year Two Collector's Edition
+  7. [0.298546] 175846 — Deck Building: The Deck Building Game
+  8. [0.296965] 188178 — Draconis Invasion
+  9. [0.295791] 448160 — Les Soeurs de l'Alliance
+ 10. [0.295178] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 11. [0.291807] 145633 — Ascension: Apprentice Edition
+ 12. [0.291620] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 13. [0.289746] 185123 — Ascension: Dreamscape
+ 14. [0.288776] 230273 — Ascension: Valley of the Ancients
+ 15. [0.288348] 308755 — Ascension: Eternal
+ 16. [0.284799] 172155 — Ascension: Dawn of Champions
+ 17. [0.283419] 179427 — Ascension: Archival Expert Promo Card
+ 18. [0.281033] 179428 — Ascension: Lunar Matriarch Promo Card
+ 19. [0.280751] 215437 — Codex: Card-Time Strategy – Core Set
+ 20. [0.280289] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [3.382923] 94362 — Rune Age
+  2. [3.332930] 201808 — Clank!: A Deck-Building Adventure
+  3. [3.230526] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  4. [3.202902] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  5. [3.093108] 133632 — Mythotopia
+  6. [3.084637] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  7. [3.000727] 122690 — Star Trek Deck Building Game: The Original Series
+  8. [2.996577] 22827 — StarCraft: The Board Game
+  9. [2.995137] 145633 — Ascension: Apprentice Edition
+ 10. [2.981865] 188178 — Draconis Invasion
+ 11. [2.971542] 316554 — Dune: Imperium
+ 12. [2.965952] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 13. [2.965952] 198994 — Hero Realms
+ 14. [2.912667] 95064 — Ascension: Return of the Fallen
+ 15. [2.877929] 127839 — Mage Tower, A Tower Defense Card Game
+ 16. [2.877929] 53953 — Thunderstone
+ 17. [2.877929] 85897 — Thunderstone: Dragonspire
+ 18. [2.853277] 344974 — Adventure Realms
+ 19. [2.852457] 138233 — Ascension: Rise of Vigil
+ 20. [2.787371] 308755 — Ascension: Eternal
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.213782] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.198225] 174518 — Ylandyss
+  3. [0.183469] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  4. [0.179145] 325810 — Ascension: Fourth Edition
+  5. [0.178923] 254992 — Battle of the Bards
+  6. [0.177426] 308755 — Ascension: Eternal
+  7. [0.176405] 145633 — Ascension: Apprentice Edition
+  8. [0.173836] 172155 — Ascension: Dawn of Champions
+  9. [0.173661] 180616 — Ascension: Year Two Collector's Edition
+ 10. [0.172357] 448160 — Les Soeurs de l'Alliance
+ 11. [0.171099] 215437 — Codex: Card-Time Strategy – Core Set
+ 12. [0.169568] 188178 — Draconis Invasion
+ 13. [0.168416] 200456 — Ascension X: War of Shadows
+ 14. [0.167327] 185123 — Ascension: Dreamscape
+ 15. [0.166533] 230273 — Ascension: Valley of the Ancients
+ 16. [0.166286] 175846 — Deck Building: The Deck Building Game
+ 17. [0.163097] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+ 18. [0.162857] 187377 — Vikings Gone Wild
+ 19. [0.160980] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 20. [0.157921] 156576 — Dragon Line
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [1.616936] 280566 — Adventure Mart
+  2. [1.611299] 127839 — Mage Tower, A Tower Defense Card Game
+  3. [1.595796] 69789 — Ascension: Deckbuilding Game
+  4. [1.555975] 188178 — Draconis Invasion
+  5. [1.549553] 122690 — Star Trek Deck Building Game: The Original Series
+  6. [1.544012] 308755 — Ascension: Eternal
+  7. [1.536530] 94362 — Rune Age
+  8. [1.526990] 185123 — Ascension: Dreamscape
+  9. [1.520191] 425724 — One Deck Dungeon: Relics of the Forge
+ 10. [1.520084] 179428 — Ascension: Lunar Matriarch Promo Card
+ 11. [1.507206] 254992 — Battle of the Bards
+ 12. [1.502777] 145633 — Ascension: Apprentice Edition
+ 13. [1.489098] 135382 — Shadowrun: Crossfire
+ 14. [1.487800] 187377 — Vikings Gone Wild
+ 15. [1.478769] 198994 — Hero Realms
+ 16. [1.477098] 230273 — Ascension: Valley of the Ancients
+ 17. [1.467304] 157026 — Ascension: Realms Unraveled
+ 18. [1.466799] 201808 — Clank!: A Deck-Building Adventure
+ 19. [1.450564] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 20. [1.440269] 215616 — Ascension: Gift of the Elements
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.218002] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.199124] 174518 — Ylandyss
+  3. [0.193305] 448160 — Les Soeurs de l'Alliance
+  4. [0.192113] 254992 — Battle of the Bards
+  5. [0.191177] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  6. [0.189854] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  7. [0.189771] 180616 — Ascension: Year Two Collector's Edition
+  8. [0.185608] 172155 — Ascension: Dawn of Champions
+  9. [0.183627] 325810 — Ascension: Fourth Edition
+ 10. [0.182226] 308755 — Ascension: Eternal
+ 11. [0.182129] 156576 — Dragon Line
+ 12. [0.180049] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.175043] 185123 — Ascension: Dreamscape
+ 14. [0.174996] 175846 — Deck Building: The Deck Building Game
+ 15. [0.174432] 425724 — One Deck Dungeon: Relics of the Forge
+ 16. [0.174415] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 17. [0.173634] 230273 — Ascension: Valley of the Ancients
+ 18. [0.172351] 187377 — Vikings Gone Wild
+ 19. [0.171519] 145633 — Ascension: Apprentice Edition
+ 20. [0.170057] 179427 — Ascension: Archival Expert Promo Card
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [3.866698] 280566 — Adventure Mart
+  2. [3.833282] 127839 — Mage Tower, A Tower Defense Card Game
+  3. [3.817784] 69789 — Ascension: Deckbuilding Game
+  4. [3.727899] 122690 — Star Trek Deck Building Game: The Original Series
+  5. [3.722413] 188178 — Draconis Invasion
+  6. [3.693786] 308755 — Ascension: Eternal
+  7. [3.653949] 94362 — Rune Age
+  8. [3.651766] 185123 — Ascension: Dreamscape
+  9. [3.644861] 179428 — Ascension: Lunar Matriarch Promo Card
+ 10. [3.619966] 425724 — One Deck Dungeon: Relics of the Forge
+ 11. [3.606985] 254992 — Battle of the Bards
+ 12. [3.596307] 145633 — Ascension: Apprentice Edition
+ 13. [3.570916] 187377 — Vikings Gone Wild
+ 14. [3.551378] 135382 — Shadowrun: Crossfire
+ 15. [3.532436] 230273 — Ascension: Valley of the Ancients
+ 16. [3.520217] 198994 — Hero Realms
+ 17. [3.512543] 157026 — Ascension: Realms Unraveled
+ 18. [3.510062] 201808 — Clank!: A Deck-Building Adventure
+ 19. [3.450349] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 20. [3.440057] 215616 — Ascension: Gift of the Elements
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.319736] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  2. [0.308942] 254992 — Battle of the Bards
+  3. [0.308388] 127839 — Mage Tower, A Tower Defense Card Game
+  4. [0.293239] 174518 — Ylandyss
+  5. [0.291949] 448160 — Les Soeurs de l'Alliance
+  6. [0.287124] 180616 — Ascension: Year Two Collector's Edition
+  7. [0.280348] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+  8. [0.275541] 325810 — Ascension: Fourth Edition
+  9. [0.274591] 179427 — Ascension: Archival Expert Promo Card
+ 10. [0.274519] 175846 — Deck Building: The Deck Building Game
+ 11. [0.274127] 179428 — Ascension: Lunar Matriarch Promo Card
+ 12. [0.272478] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 13. [0.267874] 172155 — Ascension: Dawn of Champions
+ 14. [0.267380] 185123 — Ascension: Dreamscape
+ 15. [0.265702] 230273 — Ascension: Valley of the Ancients
+ 16. [0.264623] 308755 — Ascension: Eternal
+ 17. [0.264520] 215437 — Codex: Card-Time Strategy – Core Set
+ 18. [0.263812] 156576 — Dragon Line
+ 19. [0.260845] 425724 — One Deck Dungeon: Relics of the Forge
+ 20. [0.258008] 187377 — Vikings Gone Wild
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [1.406918] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [1.406131] 280566 — Adventure Mart
+  3. [1.387471] 69789 — Ascension: Deckbuilding Game
+  4. [1.352754] 188178 — Draconis Invasion
+  5. [1.342466] 308755 — Ascension: Eternal
+  6. [1.341948] 94362 — Rune Age
+  7. [1.341486] 122690 — Star Trek Deck Building Game: The Original Series
+  8. [1.328009] 185123 — Ascension: Dreamscape
+  9. [1.326388] 425724 — One Deck Dungeon: Relics of the Forge
+ 10. [1.319260] 179428 — Ascension: Lunar Matriarch Promo Card
+ 11. [1.310053] 254992 — Battle of the Bards
+ 12. [1.306292] 145633 — Ascension: Apprentice Edition
+ 13. [1.297703] 135382 — Shadowrun: Crossfire
+ 14. [1.290517] 198994 — Hero Realms
+ 15. [1.290303] 187377 — Vikings Gone Wild
+ 16. [1.284611] 230273 — Ascension: Valley of the Ancients
+ 17. [1.275116] 157026 — Ascension: Realms Unraveled
+ 18. [1.275034] 201808 — Clank!: A Deck-Building Adventure
+ 19. [1.266563] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 20. [1.253781] 215616 — Ascension: Gift of the Elements
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.194222] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.176502] 174518 — Ylandyss
+  3. [0.170697] 448160 — Les Soeurs de l'Alliance
+  4. [0.170275] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  5. [0.168775] 254992 — Battle of the Bards
+  6. [0.166733] 180616 — Ascension: Year Two Collector's Edition
+  7. [0.166576] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  8. [0.163810] 172155 — Ascension: Dawn of Champions
+  9. [0.161822] 325810 — Ascension: Fourth Edition
+ 10. [0.161430] 156576 — Dragon Line
+ 11. [0.161369] 308755 — Ascension: Eternal
+ 12. [0.159758] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.154305] 185123 — Ascension: Dreamscape
+ 14. [0.154218] 425724 — One Deck Dungeon: Relics of the Forge
+ 15. [0.152929] 230273 — Ascension: Valley of the Ancients
+ 16. [0.152668] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 17. [0.151765] 175846 — Deck Building: The Deck Building Game
+ 18. [0.151547] 187377 — Vikings Gone Wild
+ 19. [0.151502] 145633 — Ascension: Apprentice Edition
+ 20. [0.149864] 200456 — Ascension X: War of Shadows
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [2.155914] 108341 — Dynamite Nurse
+  2. [2.155914] 108784 — Ascension: Storm of Souls
+  3. [2.155914] 11177 — Cardmaster: Adventure Design Deck
+  4. [2.155914] 112092 — Shadowrift
+  5. [2.155914] 112335 — Nitroplus Card Masters
+  6. [2.155914] 113927 — Nightfall: The Coldest War
+  7. [2.155914] 1143 — Warrior Knights
+  8. [2.155914] 116998 — Thunderstone Advance: Towers of Ruin
+  9. [2.155914] 119788 — Hyperborea
+ 10. [2.155914] 122294 — Ascension: Immortal Heroes
+ 11. [2.155914] 122690 — Star Trek Deck Building Game: The Original Series
+ 12. [2.155914] 123499 — City of Iron
+ 13. [2.155914] 123607 — Puzzle Strike: Third Edition
+ 14. [2.155914] 123609 — Puzzle Strike Shadows
+ 15. [2.155914] 124361 — Concordia
+ 16. [2.155914] 125046 — Fantastiqa: The Rucksack Edition
+ 17. [2.155914] 125609 — Pixel Lincoln: The Deckbuilding Game
+ 18. [2.155914] 126996 — King's Forge
+ 19. [2.155914] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+ 20. [2.155914] 127839 — Mage Tower, A Tower Defense Card Game
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.207474] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  2. [0.189127] 180616 — Ascension: Year Two Collector's Edition
+  3. [0.188751] 216849 — Dominion (Second Edition) Big Box
+  4. [0.188581] 174518 — Ylandyss
+  5. [0.186590] 156576 — Dragon Line
+  6. [0.184663] 448160 — Les Soeurs de l'Alliance
+  7. [0.178667] 207591 — Mystic Vale: Vale of Magic
+  8. [0.177206] 195779 — City of Spies: Promo Cards
+  9. [0.176822] 172155 — Ascension: Dawn of Champions
+ 10. [0.172583] 254992 — Battle of the Bards
+ 11. [0.172572] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 12. [0.168047] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.167369] 232829 — The Wizard Always Wins
+ 14. [0.167340] 339464 — Iwari: Floating Lands + The Glaciers
+ 15. [0.166615] 325810 — Ascension: Fourth Edition
+ 16. [0.166536] 127839 — Mage Tower, A Tower Defense Card Game
+ 17. [0.165233] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 18. [0.164844] 365307 — Minecraft: Heroes of the Village
+ 19. [0.163152] 179427 — Ascension: Archival Expert Promo Card
+ 20. [0.161977] 179428 — Ascension: Lunar Matriarch Promo Card
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [5.155598] 108341 — Dynamite Nurse
+  2. [5.155598] 108784 — Ascension: Storm of Souls
+  3. [5.155598] 11177 — Cardmaster: Adventure Design Deck
+  4. [5.155598] 112092 — Shadowrift
+  5. [5.155598] 112335 — Nitroplus Card Masters
+  6. [5.155598] 113927 — Nightfall: The Coldest War
+  7. [5.155598] 1143 — Warrior Knights
+  8. [5.155598] 116998 — Thunderstone Advance: Towers of Ruin
+  9. [5.155598] 119788 — Hyperborea
+ 10. [5.155598] 122294 — Ascension: Immortal Heroes
+ 11. [5.155598] 122690 — Star Trek Deck Building Game: The Original Series
+ 12. [5.155598] 123499 — City of Iron
+ 13. [5.155598] 123607 — Puzzle Strike: Third Edition
+ 14. [5.155598] 123609 — Puzzle Strike Shadows
+ 15. [5.155598] 124361 — Concordia
+ 16. [5.155598] 125046 — Fantastiqa: The Rucksack Edition
+ 17. [5.155598] 125609 — Pixel Lincoln: The Deckbuilding Game
+ 18. [5.155598] 126996 — King's Forge
+ 19. [5.155598] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+ 20. [5.155598] 127839 — Mage Tower, A Tower Defense Card Game
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.345316] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  2. [0.284783] 180616 — Ascension: Year Two Collector's Edition
+  3. [0.280530] 174518 — Ylandyss
+  4. [0.280104] 448160 — Les Soeurs de l'Alliance
+  5. [0.278696] 254992 — Battle of the Bards
+  6. [0.274098] 207591 — Mystic Vale: Vale of Magic
+  7. [0.272687] 156576 — Dragon Line
+  8. [0.267731] 195779 — City of Spies: Promo Cards
+  9. [0.266869] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 10. [0.263744] 216849 — Dominion (Second Edition) Big Box
+ 11. [0.262481] 179427 — Ascension: Archival Expert Promo Card
+ 12. [0.260503] 179428 — Ascension: Lunar Matriarch Promo Card
+ 13. [0.256908] 365307 — Minecraft: Heroes of the Village
+ 14. [0.255154] 261142 — Everdell: Rugwort Pack
+ 15. [0.254399] 232829 — The Wizard Always Wins
+ 16. [0.252277] 172155 — Ascension: Dawn of Champions
+ 17. [0.251254] 325810 — Ascension: Fourth Edition
+ 18. [0.248482] 215437 — Codex: Card-Time Strategy – Core Set
+ 19. [0.247688] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 20. [0.247567] 339464 — Iwari: Floating Lands + The Glaciers
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [1.874841] 108341 — Dynamite Nurse
+  2. [1.874841] 108784 — Ascension: Storm of Souls
+  3. [1.874841] 11177 — Cardmaster: Adventure Design Deck
+  4. [1.874841] 112092 — Shadowrift
+  5. [1.874841] 112335 — Nitroplus Card Masters
+  6. [1.874841] 113927 — Nightfall: The Coldest War
+  7. [1.874841] 1143 — Warrior Knights
+  8. [1.874841] 116998 — Thunderstone Advance: Towers of Ruin
+  9. [1.874841] 119788 — Hyperborea
+ 10. [1.874841] 122294 — Ascension: Immortal Heroes
+ 11. [1.874841] 122690 — Star Trek Deck Building Game: The Original Series
+ 12. [1.874841] 123499 — City of Iron
+ 13. [1.874841] 123607 — Puzzle Strike: Third Edition
+ 14. [1.874841] 123609 — Puzzle Strike Shadows
+ 15. [1.874841] 124361 — Concordia
+ 16. [1.874841] 125046 — Fantastiqa: The Rucksack Edition
+ 17. [1.874841] 125609 — Pixel Lincoln: The Deckbuilding Game
+ 18. [1.874841] 126996 — King's Forge
+ 19. [1.874841] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+ 20. [1.874841] 127839 — Mage Tower, A Tower Defense Card Game
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.182214] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  2. [0.167010] 174518 — Ylandyss
+  3. [0.166530] 180616 — Ascension: Year Two Collector's Edition
+  4. [0.165375] 156576 — Dragon Line
+  5. [0.165098] 216849 — Dominion (Second Edition) Big Box
+  6. [0.162766] 448160 — Les Soeurs de l'Alliance
+  7. [0.157048] 207591 — Mystic Vale: Vale of Magic
+  8. [0.156837] 172155 — Ascension: Dawn of Champions
+  9. [0.153845] 195779 — City of Spies: Promo Cards
+ 10. [0.153003] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 11. [0.151626] 254992 — Battle of the Bards
+ 12. [0.148569] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.147566] 232829 — The Wizard Always Wins
+ 14. [0.147551] 127839 — Mage Tower, A Tower Defense Card Game
+ 15. [0.146779] 325810 — Ascension: Fourth Edition
+ 16. [0.146733] 339464 — Iwari: Floating Lands + The Glaciers
+ 17. [0.145041] 365307 — Minecraft: Heroes of the Village
+ 18. [0.144826] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 19. [0.143084] 179427 — Ascension: Archival Expert Promo Card
+ 20. [0.142479] 261142 — Everdell: Rugwort Pack
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [3.098408] 94362 — Rune Age
+  2. [2.980871] 201808 — Clank!: A Deck-Building Adventure
+  3. [2.937771] 188178 — Draconis Invasion
+  4. [2.758475] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  5. [2.740930] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  6. [2.739225] 198994 — Hero Realms
+  7. [2.732504] 145633 — Ascension: Apprentice Edition
+  8. [2.731711] 122690 — Star Trek Deck Building Game: The Original Series
+  9. [2.720073] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+ 10. [2.712129] 135382 — Shadowrun: Crossfire
+ 11. [2.708006] 22827 — StarCraft: The Board Game
+ 12. [2.699995] 95064 — Ascension: Return of the Fallen
+ 13. [2.679275] 133632 — Mythotopia
+ 14. [2.677995] 138104 — Warmachine: High Command
+ 15. [2.675088] 355632 — Behext
+ 16. [2.669917] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 17. [2.640243] 412268 — Aeon's End: The Descent
+ 18. [2.638163] 69789 — Ascension: Deckbuilding Game
+ 19. [2.630936] 127839 — Mage Tower, A Tower Defense Card Game
+ 20. [2.629943] 350948 — Familiar Tales
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.239816] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.223278] 174518 — Ylandyss
+  3. [0.205354] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  4. [0.203800] 254992 — Battle of the Bards
+  5. [0.203168] 325810 — Ascension: Fourth Edition
+  6. [0.200576] 308755 — Ascension: Eternal
+  7. [0.199989] 145633 — Ascension: Apprentice Edition
+  8. [0.197843] 180616 — Ascension: Year Two Collector's Edition
+  9. [0.197269] 172155 — Ascension: Dawn of Champions
+ 10. [0.194886] 448160 — Les Soeurs de l'Alliance
+ 11. [0.192941] 188178 — Draconis Invasion
+ 12. [0.192217] 215437 — Codex: Card-Time Strategy – Core Set
+ 13. [0.191830] 175846 — Deck Building: The Deck Building Game
+ 14. [0.190638] 200456 — Ascension X: War of Shadows
+ 15. [0.190130] 185123 — Ascension: Dreamscape
+ 16. [0.189426] 230273 — Ascension: Valley of the Ancients
+ 17. [0.186059] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+ 18. [0.185412] 187377 — Vikings Gone Wild
+ 19. [0.184137] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 20. [0.180047] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [7.365930] 94362 — Rune Age
+  2. [7.154036] 201808 — Clank!: A Deck-Building Adventure
+  3. [7.029421] 188178 — Draconis Invasion
+  4. [6.649271] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  5. [6.598410] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  6. [6.591211] 122690 — Star Trek Deck Building Game: The Original Series
+  7. [6.570319] 145633 — Ascension: Apprentice Edition
+  8. [6.556922] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+  9. [6.514515] 198994 — Hero Realms
+ 10. [6.482219] 22827 — StarCraft: The Board Game
+ 11. [6.468378] 95064 — Ascension: Return of the Fallen
+ 12. [6.467900] 135382 — Shadowrun: Crossfire
+ 13. [6.426336] 355632 — Behext
+ 14. [6.424283] 133632 — Mythotopia
+ 15. [6.410362] 138104 — Warmachine: High Command
+ 16. [6.349684] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 17. [6.334799] 69789 — Ascension: Deckbuilding Game
+ 18. [6.325734] 412268 — Aeon's End: The Descent
+ 19. [6.296956] 350948 — Familiar Tales
+ 20. [6.280928] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.334557] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.326818] 254992 — Battle of the Bards
+  3. [0.324856] 174518 — Ylandyss
+  4. [0.305156] 426589 — Touhou Shisouroku: Touhou Fuujinroku Hen
+  5. [0.303872] 325810 — Ascension: Fourth Edition
+  6. [0.299246] 180616 — Ascension: Year Two Collector's Edition
+  7. [0.298546] 175846 — Deck Building: The Deck Building Game
+  8. [0.296965] 188178 — Draconis Invasion
+  9. [0.295791] 448160 — Les Soeurs de l'Alliance
+ 10. [0.295178] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 11. [0.291807] 145633 — Ascension: Apprentice Edition
+ 12. [0.291620] 131111 — Codex: Card-Time Strategy – Deluxe Set
+ 13. [0.289746] 185123 — Ascension: Dreamscape
+ 14. [0.288776] 230273 — Ascension: Valley of the Ancients
+ 15. [0.288348] 308755 — Ascension: Eternal
+ 16. [0.284799] 172155 — Ascension: Dawn of Champions
+ 17. [0.283419] 179427 — Ascension: Archival Expert Promo Card
+ 18. [0.281033] 179428 — Ascension: Lunar Matriarch Promo Card
+ 19. [0.280751] 215437 — Codex: Card-Time Strategy – Core Set
+ 20. [0.280289] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [2.706604] 94362 — Rune Age
+  2. [2.585459] 201808 — Clank!: A Deck-Building Adventure
+  3. [2.553714] 188178 — Draconis Invasion
+  4. [2.392214] 198994 — Hero Realms
+  5. [2.384644] 142555 — The Lord of the Rings: The Two Towers Deck-Building Game
+  6. [2.371892] 127127 — The Lord of the Rings: The Fellowship of the Ring Deck-Building Game
+  7. [2.366725] 145633 — Ascension: Apprentice Edition
+  8. [2.363625] 135382 — Shadowrun: Crossfire
+  9. [2.359688] 122690 — Star Trek Deck Building Game: The Original Series
+ 10. [2.353410] 22827 — StarCraft: The Board Game
+ 11. [2.351419] 152510 — The Lord of the Rings: The Return of the King Deck-Building Game
+ 12. [2.344932] 95064 — Ascension: Return of the Fallen
+ 13. [2.331686] 169255 — A Game of Thrones: The Card Game (Second Edition)
+ 14. [2.327238] 138104 — Warmachine: High Command
+ 15. [2.325230] 133632 — Mythotopia
+ 16. [2.318579] 355632 — Behext
+ 17. [2.295556] 127839 — Mage Tower, A Tower Defense Card Game
+ 18. [2.292798] 412268 — Aeon's End: The Descent
+ 19. [2.287375] 69789 — Ascension: Deckbuilding Game
+ 20. [2.284848] 350948 — Familiar Tales
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.213782] 127839 — Mage Tower, A Tower Defense Card Game
+  2. [0.198225] 174518 — Ylandyss
+  3. [0.183469] 131111 — Codex: Card-Time Strategy – Deluxe Set
+  4. [0.179145] 325810 — Ascension: Fourth Edition
+  5. [0.178923] 254992 — Battle of the Bards
+  6. [0.177426] 308755 — Ascension: Eternal
+  7. [0.176405] 145633 — Ascension: Apprentice Edition
+  8. [0.173836] 172155 — Ascension: Dawn of Champions
+  9. [0.173661] 180616 — Ascension: Year Two Collector's Edition
+ 10. [0.172357] 448160 — Les Soeurs de l'Alliance
+ 11. [0.171099] 215437 — Codex: Card-Time Strategy – Core Set
+ 12. [0.169568] 188178 — Draconis Invasion
+ 13. [0.168416] 200456 — Ascension X: War of Shadows
+ 14. [0.167327] 185123 — Ascension: Dreamscape
+ 15. [0.166533] 230273 — Ascension: Valley of the Ancients
+ 16. [0.166286] 175846 — Deck Building: The Deck Building Game
+ 17. [0.163097] 304531 — Ascension Tactics: Miniatures Deckbuilding Game
+ 18. [0.162857] 187377 — Vikings Gone Wild
+ 19. [0.160980] 254375 — Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card
+ 20. [0.157921] 156576 — Dragon Line
+
+Report saved to: data/experiment_results/formal_evaluation/deck_building_fantasy_20261121_024737_825539.json

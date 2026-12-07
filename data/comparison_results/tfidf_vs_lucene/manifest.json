@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-11-23T17:22:54.610912+01:00",
+  "comparison": {
+    "tfidf_configuration_count": 30,
+    "lucene_system": "bgg_only",
+    "lucene_model": "BM25",
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "top_k": 20,
+    "query_count": 9,
+    "spearman_and_kendall_scope": "Documents shared by the two top-20 rankings; correlation measures ordering agreement only."
+  },
+  "dataset": {
+    "document_count": 17648,
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465"
+  },
+  "enriched_validation": {
+    "validated": true,
+    "result": "Identical top-20 rankings and scores for all queries.",
+    "note": "The enriched index is not included as a separate ranking system because its current results are identical."
+  },
+  "inputs": [
+    {
+      "path": "data/experiment_results/formal_evaluation/civilization_development_20261121_024921_790072.json",
+      "sha256": "017e8d14763498dca49470d34596acbf12ae3c78a7b0774412f52fac54966146"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/cooperative_disease_20261121_024032_461323.json",
+      "sha256": "b318437f79b4ce64932c5bd278b382dfbaa14f58558f7bc1cd9c5b98c09642d8"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/deck_building_fantasy_20261121_024737_825539.json",
+      "sha256": "4670d8b669eed5d2807d7568a98ae4bc9404e7780775c73362a1d253dbad30c2"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/hidden_role_deduction_20261121_024856_782423.json",
+      "sha256": "8bac6803df7b6f2c13324d52c82b33e1b183fc01826df2c01ceff1fcb126ee82"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/medieval_economic_strategy_20261121_024250_759462.json",
+      "sha256": "808a779fda8dab1bb1f09bb2e7ae680c54a5346e7cf2d92240c6e0479cf7f9e0"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/negotiation_trading_20261121_025128_662129.json",
+      "sha256": "d795c14b2dea892f9d0a7bc9a6d25df6b332c612346616c57c9dd8204cd6a743"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/solo_adventure_campaign_20261121_025322_977394.json",
+      "sha256": "5de6318a887ce0a3013ffa6cef67865798afb0dd78d56bdd7e6a73e9c06bb288"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/space_exploration_20261121_024401_885964.json",
+      "sha256": "d7ac381c9eb4e8d329fb18947fcc2afb155accf322410b77fd3548eb67279d90"
+    },
+    {
+      "path": "data/experiment_results/formal_evaluation/train_route_building_20261121_025102_091585.json",
+      "sha256": "9f81514de151b8ad429aa9875ba424c50bd476878e122035e45face6502a531e"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/civilization_development_20261123_050243_922577.json",
+      "sha256": "037285a48623848c16c7a1c3a606da5b6f88b0e1a2258240bcf26ae992883fe9"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/cooperative_disease_20261123_050243_806693.json",
+      "sha256": "773c9285a3c10466ff707ed3427e1dc6e63eaa4ca830191147adba798426096a"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/deck_building_fantasy_20261123_050243_884491.json",
+      "sha256": "ee4a140e8c871784cdd7de3a1fbc4d69eb257174adff4c33727a1a6e138bf6a1"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/hidden_role_deduction_20261123_050243_908534.json",
+      "sha256": "09fa51b91acf6c1e9ac8d6ee5762eaf39286f0e3ac5d64666bdfd6f1f3b2dc94"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/medieval_economic_strategy_20261123_050243_842434.json",
+      "sha256": "0e407c7b9ba55b92596bddeade96ec10df25c205bb9b4561e19b1ec1185fba3a"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/negotiation_trading_20261123_050243_953390.json",
+      "sha256": "8ef56874754fd111fd1f2233ba4ef2e969c0bbba04e951322b3736ea973439bb"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/solo_adventure_campaign_20261123_050243_975570.json",
+      "sha256": "b9778db738fa1ab0dcd6fc8dc85512f7e1cbb104ba7ee05bd0eedccf98b7e447"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/space_exploration_20261123_050243_861523.json",
+      "sha256": "6de8c56ab93741260848c281d1b405d4999c9e60252a6722bc369333ec0d736d"
+    },
+    {
+      "path": "data/lucene_experiment_results/bgg_only/train_route_building_20261123_050243_939409.json",
+      "sha256": "c3e97fa71806dbc0e2da9288e3c24fd438800901bf0329e113a07d12456cfe38"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/civilization_development_20261123_050257_165173.json",
+      "sha256": "9fa3da446ea336625bab440f06be1330dc0605f8a542cf2e41b3ca24d64277f4"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/cooperative_disease_20261123_050257_033035.json",
+      "sha256": "9c7fc52056379f7d99337c76aaa3c74b373efddbbc111b4051b3cd81935b8cf5"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/deck_building_fantasy_20261123_050257_119674.json",
+      "sha256": "a5247c733aaf046af1d27f8c72adcf488fed8769ad8fad147015aa8ef6c0fdcf"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/hidden_role_deduction_20261123_050257_149068.json",
+      "sha256": "3c02601fa4f8b288e4f3737307eb78616e0d9f597da223d042a863d214318b95"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/medieval_economic_strategy_20261123_050257_070782.json",
+      "sha256": "0434b70c855930a272b6cd091378843871706b9dbb31f75906cf099c1e4302f3"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/negotiation_trading_20261123_050257_204494.json",
+      "sha256": "d4cb4d56bc75ee6f58d43d219574124c10b199a4fe38cc187221ce02cf8cf2a0"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/solo_adventure_campaign_20261123_050257_228086.json",
+      "sha256": "dd6c55a95608e28aec2ad80df2d5cceb5475a59531d2295c23c7ef59c9324eeb"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/space_exploration_20261123_050257_092947.json",
+      "sha256": "ce855f5b8c847ccdc6344c3e540531b26b1b859fbe1e3c44d8c9123756b03371"
+    },
+    {
+      "path": "data/lucene_experiment_results/enriched/train_route_building_20261123_050257_186307.json",
+      "sha256": "db1dc48e9777ac13c5a41259aaf1e6752bf42be49d41a37cac38001d0d949f44"
+    }
+  ],
+  "outputs": [
+    "rankings_long.tsv",
+    "configuration_comparison.tsv",
+    "configuration_summary.tsv"
+  ]
+}

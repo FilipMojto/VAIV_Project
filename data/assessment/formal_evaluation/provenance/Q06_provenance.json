@@ -1,0 +1,3378 @@
+{
+  "query_id": "Q06",
+  "query": "civilization development",
+  "documents": [
+    {
+      "assessment_id": "Q06-001",
+      "app_id": "385680",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 8,
+          "score": 0.2111342121018086
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 6,
+          "score": 3.7301882812104443
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 8,
+          "score": 0.21192318619348802
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 6,
+          "score": 3.701485313878959
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 8,
+          "score": 0.22223543764510928
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 5,
+          "score": 6.105763065380085
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 8,
+          "score": 0.2111342121018086
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 6,
+          "score": 4.463419622029146
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 8,
+          "score": 0.2119231861934881
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 6,
+          "score": 4.429074602973905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 8,
+          "score": 0.22223543764510925
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 6,
+          "score": 7.305953646027447
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 12,
+          "score": 0.1788447360987018
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 8,
+          "score": 1.9533625307145845
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 12,
+          "score": 0.17933359485353184
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 8,
+          "score": 1.93885710616106
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 13,
+          "score": 0.19051913683476007
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 8,
+          "score": 3.1875090564306854
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 4,
+          "score": 0.4802959148462871
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 12,
+          "score": 12.257093551446514
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 4,
+          "score": 0.48792005246122405
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 12,
+          "score": 12.152784055586887
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 9,
+          "score": 0.4129491737388078
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 12,
+          "score": 20.25053725924189
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-002",
+      "app_id": "3870",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 14,
+          "score": 0.3740023477604519
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 14,
+          "score": 0.3807538669106558
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 18,
+          "score": 0.323453083894616
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-003",
+      "app_id": "420523",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 1,
+          "score": 0.21569419497444137
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 1,
+          "score": 0.21685238087198175
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 1,
+          "score": 0.220667582612261
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 1,
+          "score": 0.24754893648457793
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 17,
+          "score": 3.4109228940032255
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 1,
+          "score": 0.24880449151573159
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 17,
+          "score": 3.3852994113065566
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 2,
+          "score": 0.2531381159775801
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 17,
+          "score": 5.571488387728365
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 1,
+          "score": 0.24754893648457793
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 1,
+          "score": 0.24880449151573159
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 2,
+          "score": 0.25313811597758007
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 1,
+          "score": 0.2325992581055868
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 6,
+          "score": 1.9809542097900419
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 1,
+          "score": 0.23384799767388031
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 6,
+          "score": 1.9663904722378618
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 1,
+          "score": 0.2373364683606622
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 6,
+          "score": 3.2297832972445457
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-004",
+      "app_id": "207330",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 16,
+          "score": 0.16773739890107556
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 16,
+          "score": 0.16855788326529458
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 20,
+          "score": 0.17424904497242608
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 20,
+          "score": 0.16489620283069917
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 20,
+          "score": 0.1657465123004232
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-005",
+      "app_id": "3633",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 9,
+          "score": 0.42803174280795425
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 4,
+          "score": 19.65464365159449
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 9,
+          "score": 0.42659499963010605
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 4,
+          "score": 19.47820223611905
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 4,
+          "score": 0.46599837705765407
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 4,
+          "score": 32.64457564431608
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-006",
+      "app_id": "182028",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 20,
+          "score": 10.58326965855088
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 20,
+          "score": 10.488262742525642
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 20,
+          "score": 17.577848423862502
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-007",
+      "app_id": "25420",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 9,
+          "score": 3.6454392748858044
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 9,
+          "score": 3.6178077869630405
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 15,
+          "score": 0.18806655131735067
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 9,
+          "score": 5.959173879251095
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 17,
+          "score": 4.095971449666994
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 17,
+          "score": 4.064925044252106
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 15,
+          "score": 0.1880665513173507
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 17,
+          "score": 6.695655648736162
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 19,
+          "score": 1.819959971993355
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 19,
+          "score": 1.8066521136082159
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 17,
+          "score": 2.9659395384828393
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-008",
+      "app_id": "31745",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 15,
+          "score": 0.1773741113547442
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 2,
+          "score": 3.8961604604047992
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 15,
+          "score": 0.178196395369079
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 2,
+          "score": 3.8668587335792717
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 19,
+          "score": 0.18452320228925362
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 2,
+          "score": 6.364707858019718
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 15,
+          "score": 0.17737411135474418
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 1,
+          "score": 5.804840296889199
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 15,
+          "score": 0.17819639536907905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 1,
+          "score": 5.761184023906132
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 19,
+          "score": 0.18452320228925354
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 1,
+          "score": 9.482697909295451
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 2,
+          "score": 29.211802326803202
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 2,
+          "score": 28.966735922099488
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 2,
+          "score": 48.19600576068103
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-009",
+      "app_id": "29256",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 9,
+          "score": 0.18494752490398103
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 10,
+          "score": 1.911431735041742
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 10,
+          "score": 1.8977067371960878
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 16,
+          "score": 0.18180301878329885
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 10,
+          "score": 3.110286023272991
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-010",
+      "app_id": "77130",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 3,
+          "score": 0.49180275314148925
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 1,
+          "score": 37.79739163768171
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 3,
+          "score": 0.4925924501093053
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 1,
+          "score": 37.45808122330586
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 2,
+          "score": 0.4991118865401477
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 1,
+          "score": 62.77803008522322
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-011",
+      "app_id": "152846",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 5,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 5,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 5,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-012",
+      "app_id": "37919",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 20,
+          "score": 0.16150714709207734
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 20,
+          "score": 0.16192704873278319
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-013",
+      "app_id": "197269",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 7,
+          "score": 0.18962197182599178
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 18,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 7,
+          "score": 0.19079751981511112
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 18,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 7,
+          "score": 0.1933823811070795
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 18,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 3,
+          "score": 0.23234985563661117
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 16,
+          "score": 3.4572888056816575
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 3,
+          "score": 0.23427162933869794
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 16,
+          "score": 3.432463811652379
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 4,
+          "score": 0.2322155545121964
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 16,
+          "score": 5.625708129458781
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 3,
+          "score": 0.2323498556366112
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 12,
+          "score": 4.1447167032555905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 3,
+          "score": 0.23427162933869797
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 12,
+          "score": 4.114955646776224
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 4,
+          "score": 0.23221555451219641
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 12,
+          "score": 6.744292352287669
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 5,
+          "score": 0.20243834649571718
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 9,
+          "score": 1.911431735041742
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 5,
+          "score": 0.2038638443757962
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 9,
+          "score": 1.8977067371960878
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 8,
+          "score": 0.20453405564373492
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 9,
+          "score": 3.110286023272991
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-014",
+      "app_id": "131240",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 13,
+          "score": 0.19175168673772292
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 13,
+          "score": 0.19278694760084794
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 13,
+          "score": 0.2009986341005657
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 13,
+          "score": 0.19175168673772294
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 13,
+          "score": 0.1927869476008479
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 13,
+          "score": 0.2009986341005658
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 15,
+          "score": 0.17259054791800638
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 15,
+          "score": 0.17341123404002012
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 14,
+          "score": 0.1825240198229265
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 2,
+          "score": 0.5313902253190886
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 19,
+          "score": 10.58326965855088
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 2,
+          "score": 0.5418331128784388
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 19,
+          "score": 10.488262742525642
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 3,
+          "score": 0.49069306674761043
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 19,
+          "score": 17.577848423862502
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-015",
+      "app_id": "71",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 1,
+          "score": 4.295801786279918
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 1,
+          "score": 4.263566105693415
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 17,
+          "score": 0.1861039626039715
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 1,
+          "score": 7.016212176747416
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 3,
+          "score": 5.05496859451968
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 3,
+          "score": 5.0170361290348495
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 17,
+          "score": 0.18610396260397155
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 3,
+          "score": 8.25613796223551
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 7,
+          "score": 1.9789301069476872
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 7,
+          "score": 1.9643129964362491
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 7,
+          "score": 3.227763701844915
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 8,
+          "score": 0.4303535704520699
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 7,
+          "score": 15.442813109849418
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 8,
+          "score": 0.4324330419861522
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 7,
+          "score": 15.315628617580366
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 11,
+          "score": 0.40288601985031
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 7,
+          "score": 25.43434729803021
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-016",
+      "app_id": "255507",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 14,
+          "score": 0.16881083771808497
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 14,
+          "score": 0.1695361155168686
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 15,
+          "score": 0.17861949632824126
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 18,
+          "score": 0.16615706091180837
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 18,
+          "score": 0.16689031529081286
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 19,
+          "score": 0.17552585716198285
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-017",
+      "app_id": "248125",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 11,
+          "score": 0.39838801548308084
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 11,
+          "score": 0.4098866961454758
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 16,
+          "score": 0.3289629518062018
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-018",
+      "app_id": "157096",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 12,
+          "score": 0.17039127039699517
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 8,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 12,
+          "score": 0.17098326910535308
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 8,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 17,
+          "score": 0.17823591513433235
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 8,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 5,
+          "score": 0.21757072834627406
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 10,
+          "score": 3.640120832079593
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 6,
+          "score": 0.21843619316262292
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 10,
+          "score": 3.6122192200551746
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 5,
+          "score": 0.2257055943867805
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 10,
+          "score": 5.956304078009325
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 5,
+          "score": 0.2175707283462741
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 9,
+          "score": 4.362203060966996
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 6,
+          "score": 0.2184361931626229
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 9,
+          "score": 4.328766671628982
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 5,
+          "score": 0.2257055943867805
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 9,
+          "score": 7.137842143085857
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 7,
+          "score": 0.19705664893458263
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 2,
+          "score": 2.0405763577822538
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 7,
+          "score": 0.19774097417300385
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 2,
+          "score": 2.025358147940684
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 6,
+          "score": 0.20565768891023734
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 2,
+          "score": 3.331047355053866
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 13,
+          "score": 0.3806243081134585
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 17,
+          "score": 10.745197885939247
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 13,
+          "score": 0.3825749561893498
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 17,
+          "score": 10.654460806654653
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 13,
+          "score": 0.3699736113938965
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 17,
+          "score": 17.739416055832965
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-019",
+      "app_id": "400817",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 17,
+          "score": 0.16447955948900994
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 17,
+          "score": 0.16480303622984419
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 16,
+          "score": 0.17857403884137601
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 9,
+          "score": 0.20327224828613516
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 7,
+          "score": 3.6877444207032872
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 9,
+          "score": 0.20360947305381943
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 7,
+          "score": 3.659792270704548
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 9,
+          "score": 0.22037647524555187
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 7,
+          "score": 6.028329802832172
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 9,
+          "score": 0.2032722482861351
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 19,
+          "score": 4.095971449666994
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 9,
+          "score": 0.20360947305381943
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 19,
+          "score": 4.064925044252106
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 9,
+          "score": 0.22037647524555187
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 19,
+          "score": 6.695655648736162
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 9,
+          "score": 0.18942109802382953
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 1,
+          "score": 2.144388818838931
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 9,
+          "score": 0.18973996905664026
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 1,
+          "score": 2.128409017338896
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 7,
+          "score": 0.20565310731302672
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 1,
+          "score": 3.500274565752381
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 19,
+          "score": 0.317707440314651
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-020",
+      "app_id": "60",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 6,
+          "score": 0.4470267844585547
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 6,
+          "score": 0.45069778302664193
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 7,
+          "score": 0.42045468510500256
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-021",
+      "app_id": "111341",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 1,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 1,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 1,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 18,
+          "score": 3.3505796463463504
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 18,
+          "score": 3.325183118232416
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 18,
+          "score": 5.4771689234853635
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 16,
+          "score": 4.095971449666994
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 16,
+          "score": 4.064925044252106
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 16,
+          "score": 6.695655648736162
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-022",
+      "app_id": "154182",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 4,
+          "score": 0.20010301867941166
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 7,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 4,
+          "score": 0.20062676095657372
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 7,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 3,
+          "score": 0.2135443827313916
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 7,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 12,
+          "score": 0.19445596261831338
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 12,
+          "score": 0.19506874718962167
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 11,
+          "score": 0.2061399842921458
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 12,
+          "score": 0.19445596261831335
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 12,
+          "score": 0.19506874718962158
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 11,
+          "score": 0.20613998429214586
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 6,
+          "score": 0.19854380759073775
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 6,
+          "score": 0.1990960593249885
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 4,
+          "score": 0.21109073466912676
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-023",
+      "app_id": "267304",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 14,
+          "score": 3.526242784178035
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 14,
+          "score": 3.499873559193729
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 14,
+          "score": 5.757592924673442
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 4,
+          "score": 4.967290821249788
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 4,
+          "score": 4.930145446627336
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 4,
+          "score": 8.110513154552876
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 9,
+          "score": 13.93091744434215
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 9,
+          "score": 13.817305368648132
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 9,
+          "score": 22.92322609462128
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-024",
+      "app_id": "115944",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 16,
+          "score": 0.17643590391344263
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 17,
+          "score": 0.17782852290435774
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 16,
+          "score": 0.1764359039134426
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 17,
+          "score": 0.1778285229043577
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 7,
+          "score": 0.43758807465716143
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 13,
+          "score": 12.095165324058147
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 7,
+          "score": 0.44309740886002863
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 13,
+          "score": 11.986585991457876
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 12,
+          "score": 0.38291410478453786
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 13,
+          "score": 20.08896962727143
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-025",
+      "app_id": "233247",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 16,
+          "score": 0.3684889762036971
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 5,
+          "score": 18.142747986087223
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 16,
+          "score": 0.3678873326071509
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 5,
+          "score": 17.979878987186815
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 10,
+          "score": 0.40877765519462733
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 5,
+          "score": 30.133454440907148
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-026",
+      "app_id": "92319",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 15,
+          "score": 3.4769099361718125
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 15,
+          "score": 3.4519440530023306
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 15,
+          "score": 5.657635677173695
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 15,
+          "score": 4.1447167032555905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 15,
+          "score": 4.114955646776224
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 15,
+          "score": 6.744292352287669
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 18,
+          "score": 1.8204111762302306
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 18,
+          "score": 1.8073397497105599
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 19,
+          "score": 2.962177165021896
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-027",
+      "app_id": "178944",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 14,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 14,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 14,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-028",
+      "app_id": "64159",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 13,
+          "score": 0.17029480281909584
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 13,
+          "score": 0.17050254974372195
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 13,
+          "score": 0.18188855477682586
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 19,
+          "score": 0.16564961426473868
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 19,
+          "score": 0.16586232260972966
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 18,
+          "score": 0.17629278085463573
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-029",
+      "app_id": "167590",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 10,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 10,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 10,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 20,
+          "score": 0.17364586297885454
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 20,
+          "score": 0.17417693523733394
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 20,
+          "score": 0.17364586297885454
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 20,
+          "score": 0.1741769352373339
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 20,
+          "score": 1.81374811789684
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 20,
+          "score": 1.8008480025901366
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 20,
+          "score": 2.9490186045836007
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-030",
+      "app_id": "193322",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 19,
+          "score": 0.16303223038014325
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 16,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 19,
+          "score": 0.16331754218471917
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 16,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 19,
+          "score": 0.17501150507528573
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 16,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-031",
+      "app_id": "164027",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 9,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 9,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 9,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 8,
+          "score": 3.66290774056475
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 8,
+          "score": 3.6349670800891807
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 8,
+          "score": 5.991045834031018
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 11,
+          "score": 4.242489278278127
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 11,
+          "score": 4.210127569796402
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 11,
+          "score": 6.939008437223327
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 11,
+          "score": 1.9006365198825177
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 11,
+          "score": 1.8866268662541539
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 11,
+          "score": 3.099514847808294
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-032",
+      "app_id": "380109",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 9,
+          "score": 0.17963838967137546
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 9,
+          "score": 0.1801527454883363
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 8,
+          "score": 0.19191963324656403
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 4,
+          "score": 0.22273488053751608
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 11,
+          "score": 3.6123353597443
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 4,
+          "score": 0.22321200735888264
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 11,
+          "score": 3.5860053436533743
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 3,
+          "score": 0.2384020509682002
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 11,
+          "score": 5.885349316857295
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 4,
+          "score": 0.22273488053751608
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 8,
+          "score": 4.410948314555592
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 4,
+          "score": 0.2232120073588827
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 8,
+          "score": 4.3787972741531
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 3,
+          "score": 0.23840205096820027
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 8,
+          "score": 7.186478846637364
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 8,
+          "score": 0.1900979969523715
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 15,
+          "score": 1.8556376052785541
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 8,
+          "score": 0.1905993385410436
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 15,
+          "score": 1.8422226934273798
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 9,
+          "score": 0.20283470079013635
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 15,
+          "score": 3.021196395427012
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-033",
+      "app_id": "352596",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 15,
+          "score": 0.3703477580234292
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 14,
+          "score": 12.095165324058147
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 15,
+          "score": 0.37458958260748365
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 14,
+          "score": 11.986585991457876
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 15,
+          "score": 0.3407505768220473
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 14,
+          "score": 20.08896962727143
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-034",
+      "app_id": "143347",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 10,
+          "score": 0.41691929182688126
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 10,
+          "score": 13.607060989565415
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 10,
+          "score": 0.41618073489841273
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 10,
+          "score": 13.48490924039011
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 5,
+          "score": 0.44386839617584345
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 10,
+          "score": 22.60009083068036
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-035",
+      "app_id": "250754",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 3,
+          "score": 0.2004686100797668
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 3,
+          "score": 0.20132359315264092
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 4,
+          "score": 0.2106459829545763
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 7,
+          "score": 0.21586279536223657
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 7,
+          "score": 0.21682011130498557
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 6,
+          "score": 0.2253643148238616
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 7,
+          "score": 0.21586279536223663
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 7,
+          "score": 0.21682011130498557
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 6,
+          "score": 0.22536431482386166
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 4,
+          "score": 0.20356786402211935
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 3,
+          "score": 0.20443452733517642
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 3,
+          "score": 0.21327653718892303
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-036",
+      "app_id": "173346",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 11,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 11,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 11,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-037",
+      "app_id": "28143",
+      "appearances": [
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 13,
+          "score": 4.1447167032555905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 13,
+          "score": 4.114955646776224
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 13,
+          "score": 6.744292352287669
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-038",
+      "app_id": "202583",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 20,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 20,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 20,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-039",
+      "app_id": "6778",
+      "appearances": [
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 20,
+          "score": 3.984336514361019
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 20,
+          "score": 3.9570230593888813
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 20,
+          "score": 6.459006689399766
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-040",
+      "app_id": "210663",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 5,
+          "score": 0.4667188637312834
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 11,
+          "score": 13.607060989565415
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 5,
+          "score": 0.4686623671546842
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 11,
+          "score": 13.48490924039011
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 6,
+          "score": 0.43937525423567003
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 11,
+          "score": 22.60009083068036
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-041",
+      "app_id": "272756",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 5,
+          "score": 0.19463457314043228
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 5,
+          "score": 0.1980389741974823
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 11,
+          "score": 0.1841584621389704
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 18,
+          "score": 0.17567038464583012
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 16,
+          "score": 0.17818816859898057
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 18,
+          "score": 0.17567038464583015
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 16,
+          "score": 0.17818816859898054
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 14,
+          "score": 0.17628784658706867
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 13,
+          "score": 0.17882719164057878
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-042",
+      "app_id": "334537",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 17,
+          "score": 0.17571590362307465
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 4,
+          "score": 3.861244650814829
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 18,
+          "score": 0.17621702897306962
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 4,
+          "score": 3.832639716072892
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 16,
+          "score": 0.18660342979373484
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 4,
+          "score": 6.299523698313813
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 17,
+          "score": 0.17571590362307465
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 5,
+          "score": 4.746360477498769
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 18,
+          "score": 0.17621702897306962
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 5,
+          "score": 4.711198413449832
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 16,
+          "score": 0.18660342979373473
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 5,
+          "score": 7.743567945748755
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 12,
+          "score": 1.8798894137627045
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 12,
+          "score": 1.8661764618068362
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 12,
+          "score": 3.062983537494249
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 16,
+          "score": 10.907126113327612
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 16,
+          "score": 10.820658870783664
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 16,
+          "score": 17.900983687803425
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-043",
+      "app_id": "152959",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 15,
+          "score": 0.16867126829438403
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 6,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 15,
+          "score": 0.16888170024335863
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 6,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 14,
+          "score": 0.1794474903538293
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 6,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 14,
+          "score": 0.18432853269781577
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 14,
+          "score": 0.18467680224533198
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 14,
+          "score": 0.19396634444791266
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 14,
+          "score": 0.1843285326978158
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 14,
+          "score": 0.18467680224533195
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 14,
+          "score": 0.1939663444479126
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 16,
+          "score": 0.17199957012435863
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 16,
+          "score": 0.17222930860147526
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 15,
+          "score": 0.18236673068289525
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-044",
+      "app_id": "264647",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 1,
+          "score": 0.5886200874029017
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 8,
+          "score": 15.118956655072683
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 1,
+          "score": 0.5909835982883931
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 8,
+          "score": 14.983232489322344
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 1,
+          "score": 0.5807502116089419
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 8,
+          "score": 25.11121203408929
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-045",
+      "app_id": "176334",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 18,
+          "score": 0.1634982900134424
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 13,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 18,
+          "score": 0.16413970452983714
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 13,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 13,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 6,
+          "score": 0.21748443663369663
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 5,
+          "score": 3.744301151738547
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 5,
+          "score": 0.2188533751559923
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 5,
+          "score": 3.717009247815893
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 7,
+          "score": 0.22227912859980764
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 6,
+          "score": 6.1003528274441
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 6,
+          "score": 0.21748443663369676
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 7,
+          "score": 4.410948314555592
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 5,
+          "score": 0.2188533751559923
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 7,
+          "score": 4.3787972741531
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 7,
+          "score": 0.22227912859980764
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 7,
+          "score": 7.186478846637364
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 11,
+          "score": 0.18483250830806275
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 3,
+          "score": 2.030822822663289
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 10,
+          "score": 0.1857592464630566
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 3,
+          "score": 2.0160896350478064
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 12,
+          "score": 0.19094724566061103
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 3,
+          "score": 3.30739064611558
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-046",
+      "app_id": "199792",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 19,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 19,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 19,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-047",
+      "app_id": "217576",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 20,
+          "score": 3.3066497630336915
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 20,
+          "score": 3.2818095993536507
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 18,
+          "score": 0.18589211530133246
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 20,
+          "score": 5.40116599804016
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 18,
+          "score": 0.18589211530133243
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 5,
+          "score": 1.9809542097900419
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 5,
+          "score": 1.9663904722378618
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 5,
+          "score": 3.2297832972445457
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-048",
+      "app_id": "146115",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 4,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 4,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 18,
+          "score": 0.17738149148700078
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 4,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 13,
+          "score": 1.8583364090683605
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 13,
+          "score": 1.8449926611628635
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 20,
+          "score": 0.17405001208084192
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 13,
+          "score": 3.023889189293186
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-049",
+      "app_id": "462479",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 17,
+          "score": 0.35386304302047117
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 15,
+          "score": 12.095165324058147
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 17,
+          "score": 0.3568626932113576
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 15,
+          "score": 11.986585991457876
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 20,
+          "score": 0.31068312658588587
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 15,
+          "score": 20.08896962727143
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-050",
+      "app_id": "40",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 10,
+          "score": 0.17872930775707227
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 10,
+          "score": 0.17856194375474177
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 6,
+          "score": 0.20010423058935162
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 20,
+          "score": 0.18426978922748682
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 20,
+          "score": 0.18426978922748685
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 17,
+          "score": 0.17034245834247774
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 17,
+          "score": 1.8204111762302306
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 17,
+          "score": 0.17011631148632045
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 17,
+          "score": 1.8073397497105599
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 11,
+          "score": 0.19142562247902586
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 18,
+          "score": 2.962177165021896
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-051",
+      "app_id": "420517",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 19,
+          "score": 0.17443014201232218
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 19,
+          "score": 0.1760278032723817
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 19,
+          "score": 0.17443014201232218
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 19,
+          "score": 0.1760278032723817
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 18,
+          "score": 0.34676911085870027
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 18,
+          "score": 0.35092191998295713
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 17,
+          "score": 0.32763659723632604
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-052",
+      "app_id": "174785",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 12,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 12,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 12,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-053",
+      "app_id": "30658",
+      "appearances": [
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 13,
+          "score": 3.5293584791045998
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 13,
+          "score": 3.5023058631278916
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 13,
+          "score": 5.775064420001062
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 10,
+          "score": 4.362203060966996
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 10,
+          "score": 4.328766671628982
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 10,
+          "score": 7.137842143085857
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 16,
+          "score": 1.8264510375914353
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 16,
+          "score": 1.8130409941848846
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 16,
+          "score": 2.977544498868789
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 18,
+          "score": 10.745197885939247
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 18,
+          "score": 10.654460806654653
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 18,
+          "score": 17.739416055832965
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-054",
+      "app_id": "194097",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 8,
+          "score": 0.18076629864115307
+        },
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 17,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 8,
+          "score": 0.18172610138375853
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 17,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 10,
+          "score": 0.18467490681479207
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 17,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 13,
+          "score": 0.17722676783645241
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 14,
+          "score": 0.17817182184658809
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 17,
+          "score": 0.18033424601941928
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-055",
+      "app_id": "184424",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 15,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 15,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 15,
+          "score": 5.1838100387883195
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 3,
+          "score": 3.8750504158036367
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 3,
+          "score": 3.8455411417290497
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 3,
+          "score": 6.337095276001479
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 2,
+          "score": 5.467718034430815
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 2,
+          "score": 5.426080281956022
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 2,
+          "score": 8.941677245072373
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 20,
+          "score": 0.32949681680945586
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 3,
+          "score": 26.026082768400297
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 20,
+          "score": 0.33342010393954497
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 3,
+          "score": 25.803891360106007
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 3,
+          "score": 43.01219572189272
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-056",
+      "app_id": "421310",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 6,
+          "score": 0.19105868597513304
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 6,
+          "score": 0.19147833661825384
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 5,
+          "score": 0.20611149237930448
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 2,
+          "score": 0.23907354420743343
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 12,
+          "score": 3.6018345573074715
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 2,
+          "score": 0.23977336186139447
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 12,
+          "score": 3.575971655361686
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 1,
+          "score": 0.25435544439173235
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 12,
+          "score": 5.860913301981168
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 2,
+          "score": 0.23907354420743337
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 14,
+          "score": 4.1447167032555905
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 2,
+          "score": 0.23977336186139442
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 14,
+          "score": 4.114955646776224
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 1,
+          "score": 0.25435544439173235
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 14,
+          "score": 6.744292352287669
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 3,
+          "score": 0.20385378867686108
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 14,
+          "score": 1.8583364090683605
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 4,
+          "score": 0.2043411700171123
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 14,
+          "score": 1.8449926611628635
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 2,
+          "score": 0.21873554341602958
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 14,
+          "score": 3.023889189293186
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-057",
+      "app_id": "145371",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 3,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 3,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 3,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-058",
+      "app_id": "329551",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 12,
+          "score": 0.38814951176684753
+        },
+        {
+          "configuration": "tf_natural__idf_classic__norm_none",
+          "rank": 6,
+          "score": 18.142747986087223
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 12,
+          "score": 0.3877159317594136
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_none",
+          "rank": 6,
+          "score": 17.979878987186815
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 8,
+          "score": 0.4172403300093876
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_none",
+          "rank": 6,
+          "score": 30.133454440907148
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-059",
+      "app_id": "299659",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 11,
+          "score": 0.17135772010831363
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 11,
+          "score": 0.17174448226881223
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 12,
+          "score": 0.18242546859139447
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 11,
+          "score": 0.1977991041866648
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_none",
+          "rank": 19,
+          "score": 3.3294052694669265
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 11,
+          "score": 0.198237268209155
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_none",
+          "rank": 19,
+          "score": 3.3041692376594445
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 10,
+          "score": 0.20906060215302874
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_none",
+          "rank": 19,
+          "score": 5.442555318897687
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 11,
+          "score": 0.19779910418666485
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_none",
+          "rank": 18,
+          "score": 4.095971449666994
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 11,
+          "score": 0.198237268209155
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_none",
+          "rank": 18,
+          "score": 4.064925044252106
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 10,
+          "score": 0.20906060215302866
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_none",
+          "rank": 18,
+          "score": 6.695655648736162
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 10,
+          "score": 0.18531412043244777
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_none",
+          "rank": 4,
+          "score": 2.0218268100306025
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 11,
+          "score": 0.18567242329195635
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_none",
+          "rank": 4,
+          "score": 2.0068564092628614
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 10,
+          "score": 0.19686076697197424
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_none",
+          "rank": 4,
+          "score": 3.2984146665616656
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-060",
+      "app_id": "119881",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_none",
+          "rank": 2,
+          "score": 3.1857195584029037
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_none",
+          "rank": 2,
+          "score": 3.16284456199348
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_none",
+          "rank": 2,
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-061",
+      "app_id": "24511",
+      "appearances": [
+        {
+          "configuration": "tf_boolean__idf_classic__norm_euclidean",
+          "rank": 2,
+          "score": 0.21205205513628755
+        },
+        {
+          "configuration": "tf_boolean__idf_probabilistic__norm_euclidean",
+          "rank": 2,
+          "score": 0.2134155620242445
+        },
+        {
+          "configuration": "tf_boolean__idf_smoothed__norm_euclidean",
+          "rank": 2,
+          "score": 0.21649301567609913
+        },
+        {
+          "configuration": "tf_log_average__idf_classic__norm_euclidean",
+          "rank": 10,
+          "score": 0.19882556910235538
+        },
+        {
+          "configuration": "tf_log_average__idf_probabilistic__norm_euclidean",
+          "rank": 10,
+          "score": 0.2000104797879663
+        },
+        {
+          "configuration": "tf_log_average__idf_smoothed__norm_euclidean",
+          "rank": 12,
+          "score": 0.20249041535427514
+        },
+        {
+          "configuration": "tf_logarithmic__idf_classic__norm_euclidean",
+          "rank": 10,
+          "score": 0.1988255691023554
+        },
+        {
+          "configuration": "tf_logarithmic__idf_probabilistic__norm_euclidean",
+          "rank": 10,
+          "score": 0.20001047978796627
+        },
+        {
+          "configuration": "tf_logarithmic__idf_smoothed__norm_euclidean",
+          "rank": 12,
+          "score": 0.20249041535427514
+        },
+        {
+          "configuration": "tf_maximum__idf_classic__norm_euclidean",
+          "rank": 2,
+          "score": 0.20456696436599836
+        },
+        {
+          "configuration": "tf_maximum__idf_probabilistic__norm_euclidean",
+          "rank": 2,
+          "score": 0.20578366494153227
+        },
+        {
+          "configuration": "tf_maximum__idf_smoothed__norm_euclidean",
+          "rank": 5,
+          "score": 0.20867865842435984
+        }
+      ]
+    },
+    {
+      "assessment_id": "Q06-062",
+      "app_id": "249106",
+      "appearances": [
+        {
+          "configuration": "tf_natural__idf_classic__norm_euclidean",
+          "rank": 19,
+          "score": 0.33341088684622044
+        },
+        {
+          "configuration": "tf_natural__idf_probabilistic__norm_euclidean",
+          "rank": 19,
+          "score": 0.3340347718492014
+        },
+        {
+          "configuration": "tf_natural__idf_smoothed__norm_euclidean",
+          "rank": 14,
+          "score": 0.36255991127497766
+        }
+      ]
+    }
+  ]
+}

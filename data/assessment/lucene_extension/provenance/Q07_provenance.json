@@ -1,0 +1,28 @@
+{
+  "query_id": "Q07",
+  "query": "train route building",
+  "documents": [
+    {
+      "assessment_id": "LX-Q07-001",
+      "app_id": "2612",
+      "appearances": [
+        {
+          "system": "bgg_only",
+          "rank": 14,
+          "score": 5.4715,
+          "game_title": "18AL",
+          "report_filename": "train_route_building_20261123_050243_939409.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_bgg"
+        },
+        {
+          "system": "enriched",
+          "rank": 14,
+          "score": 5.4715,
+          "game_title": "18AL",
+          "report_filename": "train_route_building_20261123_050257_186307.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_enriched"
+        }
+      ]
+    }
+  ]
+}

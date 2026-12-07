@@ -1,0 +1,50 @@
+{
+  "query_id": "Q03",
+  "query": "space exploration",
+  "documents": [
+    {
+      "assessment_id": "LX-Q03-001",
+      "app_id": "2678",
+      "appearances": [
+        {
+          "system": "bgg_only",
+          "rank": 20,
+          "score": 3.4928,
+          "game_title": "Voyage of the B.S.M. Pandora",
+          "report_filename": "space_exploration_20261123_050243_861523.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_bgg"
+        },
+        {
+          "system": "enriched",
+          "rank": 20,
+          "score": 3.4928,
+          "game_title": "Voyage of the B.S.M. Pandora",
+          "report_filename": "space_exploration_20261123_050257_092947.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_enriched"
+        }
+      ]
+    },
+    {
+      "assessment_id": "LX-Q03-002",
+      "app_id": "265017",
+      "appearances": [
+        {
+          "system": "bgg_only",
+          "rank": 15,
+          "score": 3.5323,
+          "game_title": "Tortuga 2199",
+          "report_filename": "space_exploration_20261123_050243_861523.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_bgg"
+        },
+        {
+          "system": "enriched",
+          "rank": 15,
+          "score": 3.5323,
+          "game_title": "Tortuga 2199",
+          "report_filename": "space_exploration_20261123_050257_092947.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_enriched"
+        }
+      ]
+    }
+  ]
+}

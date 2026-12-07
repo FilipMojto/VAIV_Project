@@ -1,0 +1,4066 @@
+{
+  "created_at": "2026-11-21T02:47:37.823046+01:00",
+  "query": "deck building fantasy",
+  "processed_terms": {
+    "deck": 1,
+    "building": 1,
+    "fantasy": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 7783,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 3.687900607474148e-05,
+    "candidate_retrieval_seconds": 1.9970808779908111,
+    "document_enrichment_seconds": 22.908961595458095,
+    "ranking_wall_seconds": 213.54890854901168,
+    "total_experiment_seconds": 215.615328993008
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.400868250391795,
+        "sorting_seconds": 0.020040967006934807,
+        "total_seconds": 6.42090921739873,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 20.49972827983236
+        },
+        {
+          "rank": 2,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 20.003955950784214
+        },
+        {
+          "rank": 3,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 17.88672836605005
+        },
+        {
+          "rank": 4,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 16.207242979568058
+        },
+        {
+          "rank": 5,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 15.591460172872406
+        },
+        {
+          "rank": 6,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 15.47111243764322
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 13.59424306578575
+        },
+        {
+          "rank": 8,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 13.204690681072723
+        },
+        {
+          "rank": 9,
+          "app_id": "58099",
+          "game_title": "Granada",
+          "score": 13.13808560300228
+        },
+        {
+          "rank": 10,
+          "app_id": "257501",
+          "game_title": "KeyForge: Call of the Archons",
+          "score": 12.901086751362126
+        },
+        {
+          "rank": 11,
+          "app_id": "79073",
+          "game_title": "Resident Evil Deck Building Game",
+          "score": 12.819425769996926
+        },
+        {
+          "rank": 12,
+          "app_id": "174570",
+          "game_title": "Legendary Encounters: A Predator Deck Building Game",
+          "score": 11.438328727187603
+        },
+        {
+          "rank": 13,
+          "app_id": "19643",
+          "game_title": "World of Warcraft Trading Card Game",
+          "score": 11.370795536716471
+        },
+        {
+          "rank": 14,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 11.178627137378918
+        },
+        {
+          "rank": 15,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 10.832048980167107
+        },
+        {
+          "rank": 16,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 10.68285480833077
+        },
+        {
+          "rank": 17,
+          "app_id": "260837",
+          "game_title": "Summoner Wars: Alliances Master Set Big Box",
+          "score": 10.595978240927646
+        },
+        {
+          "rank": 18,
+          "app_id": "159469",
+          "game_title": "Ortus Regni",
+          "score": 10.446784069091311
+        },
+        {
+          "rank": 19,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 10.423153218522085
+        },
+        {
+          "rank": 20,
+          "app_id": "252985",
+          "game_title": "Legendary: A Marvel Deck Building Game – Marvel Studios, Phase 1",
+          "score": 10.187082479282624
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.911911738701747,
+        "sorting_seconds": 0.029158363991882652,
+        "total_seconds": 5.9410701026936295,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.6726445641248533
+        },
+        {
+          "rank": 2,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.4884766759474821
+        },
+        {
+          "rank": 3,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.4866555268103502
+        },
+        {
+          "rank": 4,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 0.4697455274901523
+        },
+        {
+          "rank": 5,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 0.45542549544445177
+        },
+        {
+          "rank": 6,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 0.41734935622448377
+        },
+        {
+          "rank": 7,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 0.41223878304944067
+        },
+        {
+          "rank": 8,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 0.411845523061624
+        },
+        {
+          "rank": 9,
+          "app_id": "221368",
+          "game_title": "DC Deck-Building Game: Confrontations",
+          "score": 0.38708071574845226
+        },
+        {
+          "rank": 10,
+          "app_id": "5460",
+          "game_title": "The Deck of Dice",
+          "score": 0.38326611388962145
+        },
+        {
+          "rank": 11,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 0.37934378500645166
+        },
+        {
+          "rank": 12,
+          "app_id": "6711",
+          "game_title": "Hit the Deck",
+          "score": 0.3780489544431764
+        },
+        {
+          "rank": 13,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 0.3727850982662509
+        },
+        {
+          "rank": 14,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 0.36626072810582744
+        },
+        {
+          "rank": 15,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 0.36601536624438114
+        },
+        {
+          "rank": 16,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.3653936278162025
+        },
+        {
+          "rank": 17,
+          "app_id": "142852",
+          "game_title": "DC Deck-Building Game: Heroes Unite",
+          "score": 0.36444004280466163
+        },
+        {
+          "rank": 18,
+          "app_id": "264566",
+          "game_title": "Card Capture",
+          "score": 0.356960107985153
+        },
+        {
+          "rank": 19,
+          "app_id": "467046",
+          "game_title": "Fantasy Ink",
+          "score": 0.35484332349442754
+        },
+        {
+          "rank": 20,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.34743083859092827
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.71813437739911,
+        "sorting_seconds": 0.014252750988816842,
+        "total_seconds": 5.732387128387927,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 49.49677039769786
+        },
+        {
+          "rank": 2,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 48.00104116430654
+        },
+        {
+          "rank": 3,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 42.88411752056279
+        },
+        {
+          "rank": 4,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 39.20491212180837
+        },
+        {
+          "rank": 5,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 37.468890708669534
+        },
+        {
+          "rank": 6,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 36.58910480771122
+        },
+        {
+          "rank": 7,
+          "app_id": "58099",
+          "game_title": "Granada",
+          "score": 34.136420247973554
+        },
+        {
+          "rank": 8,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 32.5922592446733
+        },
+        {
+          "rank": 9,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 32.202815480851015
+        },
+        {
+          "rank": 10,
+          "app_id": "79073",
+          "game_title": "Resident Evil Deck Building Game",
+          "score": 30.817563839266477
+        },
+        {
+          "rank": 11,
+          "app_id": "257501",
+          "game_title": "KeyForge: Call of the Archons",
+          "score": 29.89910394604019
+        },
+        {
+          "rank": 12,
+          "app_id": "174570",
+          "game_title": "Legendary Encounters: A Predator Deck Building Game",
+          "score": 27.436661608661566
+        },
+        {
+          "rank": 13,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 27.177032432780045
+        },
+        {
+          "rank": 14,
+          "app_id": "19643",
+          "game_title": "World of Warcraft Trading Card Game",
+          "score": 26.369050131360527
+        },
+        {
+          "rank": 15,
+          "app_id": "140709",
+          "game_title": "Alhambra: Family Box",
+          "score": 26.008701141313182
+        },
+        {
+          "rank": 16,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 25.830454783463487
+        },
+        {
+          "rank": 17,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 25.681303199388733
+        },
+        {
+          "rank": 18,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 25.421674023507208
+        },
+        {
+          "rank": 19,
+          "app_id": "260837",
+          "game_title": "Summoner Wars: Alliances Master Set Big Box",
+          "score": 24.5943547259537
+        },
+        {
+          "rank": 20,
+          "app_id": "159469",
+          "game_title": "Ortus Regni",
+          "score": 24.445203141878945
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.819444331471459,
+        "sorting_seconds": 0.013876160999643616,
+        "total_seconds": 5.833320492471103,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.8709860726457601
+        },
+        {
+          "rank": 2,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.616484036324565
+        },
+        {
+          "rank": 3,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.5738531424334924
+        },
+        {
+          "rank": 4,
+          "app_id": "221368",
+          "game_title": "DC Deck-Building Game: Confrontations",
+          "score": 0.5546531384448453
+        },
+        {
+          "rank": 5,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 0.5535825185385226
+        },
+        {
+          "rank": 6,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 0.5424718320255759
+        },
+        {
+          "rank": 7,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 0.5327417899392863
+        },
+        {
+          "rank": 8,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 0.5184078647171637
+        },
+        {
+          "rank": 9,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.5170742298847438
+        },
+        {
+          "rank": 10,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 0.5088354300698663
+        },
+        {
+          "rank": 11,
+          "app_id": "142852",
+          "game_title": "DC Deck-Building Game: Heroes Unite",
+          "score": 0.4947612748306821
+        },
+        {
+          "rank": 12,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 0.49247964167840225
+        },
+        {
+          "rank": 13,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.49082534434310965
+        },
+        {
+          "rank": 14,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 0.4817420845908733
+        },
+        {
+          "rank": 15,
+          "app_id": "160958",
+          "game_title": "DC Deck-Building Game: Rivals – Batman vs The Joker",
+          "score": 0.4726510602746158
+        },
+        {
+          "rank": 16,
+          "app_id": "5460",
+          "game_title": "The Deck of Dice",
+          "score": 0.47011502854066106
+        },
+        {
+          "rank": 17,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 0.4651070645868212
+        },
+        {
+          "rank": 18,
+          "app_id": "337961",
+          "game_title": "Transformers Deck-Building Game",
+          "score": 0.4562506122832659
+        },
+        {
+          "rank": 19,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 0.45446195893167596
+        },
+        {
+          "rank": 20,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.44462967786663815
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.801606003951747,
+        "sorting_seconds": 0.01764593100233469,
+        "total_seconds": 5.819251934954082,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 17.703255625887067
+        },
+        {
+          "rank": 2,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 17.358341229980216
+        },
+        {
+          "rank": 3,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 15.530209721815382
+        },
+        {
+          "rank": 4,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 13.97692878290005
+        },
+        {
+          "rank": 5,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 13.753924816133066
+        },
+        {
+          "rank": 6,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 13.328671824146953
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 11.803882878828365
+        },
+        {
+          "rank": 8,
+          "app_id": "257501",
+          "game_title": "KeyForge: Call of the Archons",
+          "score": 11.487460476518255
+        },
+        {
+          "rank": 9,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 11.313837121230321
+        },
+        {
+          "rank": 10,
+          "app_id": "79073",
+          "game_title": "Resident Evil Deck Building Game",
+          "score": 11.108916702303706
+        },
+        {
+          "rank": 11,
+          "app_id": "58099",
+          "game_title": "Granada",
+          "score": 10.67352261723013
+        },
+        {
+          "rank": 12,
+          "app_id": "19643",
+          "game_title": "World of Warcraft Trading Card Game",
+          "score": 10.120882732354719
+        },
+        {
+          "rank": 13,
+          "app_id": "174570",
+          "game_title": "Legendary Encounters: A Predator Deck Building Game",
+          "score": 9.929042152891965
+        },
+        {
+          "rank": 14,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 9.602344981159938
+        },
+        {
+          "rank": 15,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 9.444133780004883
+        },
+        {
+          "rank": 16,
+          "app_id": "260837",
+          "game_title": "Summoner Wars: Alliances Master Set Big Box",
+          "score": 9.42591655583006
+        },
+        {
+          "rank": 17,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 9.257430585253088
+        },
+        {
+          "rank": 18,
+          "app_id": "159469",
+          "game_title": "Ortus Regni",
+          "score": 9.239213361078265
+        },
+        {
+          "rank": 19,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 8.930733413521061
+        },
+        {
+          "rank": 20,
+          "app_id": "252985",
+          "game_title": "Legendary: A Marvel Deck Building Game – Marvel Studios, Phase 1",
+          "score": 8.912516189346238
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.937754771890468,
+        "sorting_seconds": 0.015535514001385309,
+        "total_seconds": 5.953290285891853,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.6022587725612214
+        },
+        {
+          "rank": 2,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.44621746774533544
+        },
+        {
+          "rank": 3,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.43752588546311744
+        },
+        {
+          "rank": 4,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 0.4127332368212758
+        },
+        {
+          "rank": 5,
+          "app_id": "155460",
+          "game_title": "The Hobbit: An Unexpected Journey Deck-Building Game",
+          "score": 0.4038109078608487
+        },
+        {
+          "rank": 6,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 0.3731535425469096
+        },
+        {
+          "rank": 7,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 0.36777376278046514
+        },
+        {
+          "rank": 8,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 0.3666288651250017
+        },
+        {
+          "rank": 9,
+          "app_id": "5460",
+          "game_title": "The Deck of Dice",
+          "score": 0.35624822942888634
+        },
+        {
+          "rank": 10,
+          "app_id": "6711",
+          "game_title": "Hit the Deck",
+          "score": 0.35094904122026516
+        },
+        {
+          "rank": 11,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 0.3388239927240849
+        },
+        {
+          "rank": 12,
+          "app_id": "221368",
+          "game_title": "DC Deck-Building Game: Confrontations",
+          "score": 0.3370642443956288
+        },
+        {
+          "rank": 13,
+          "app_id": "467046",
+          "game_title": "Fantasy Ink",
+          "score": 0.3291295184439774
+        },
+        {
+          "rank": 14,
+          "app_id": "264566",
+          "game_title": "Card Capture",
+          "score": 0.32663133892989105
+        },
+        {
+          "rank": 15,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.3258179471470798
+        },
+        {
+          "rank": 16,
+          "app_id": "146652",
+          "game_title": "Legendary Encounters: An Alien Deck Building Game",
+          "score": 0.3257120043821454
+        },
+        {
+          "rank": 17,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 0.325651498856011
+        },
+        {
+          "rank": 18,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 0.3255641287199902
+        },
+        {
+          "rank": 19,
+          "app_id": "142852",
+          "game_title": "DC Deck-Building Game: Heroes Unite",
+          "score": 0.3215726054712644
+        },
+        {
+          "rank": 20,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 0.31485350094610093
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.642093479327741,
+        "sorting_seconds": 0.011631893998128362,
+        "total_seconds": 5.653725373325869,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 3.8726307611253397
+        },
+        {
+          "rank": 2,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 3.842657837074009
+        },
+        {
+          "rank": 3,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 3.7370057521349143
+        },
+        {
+          "rank": 4,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 3.701236157025468
+        },
+        {
+          "rank": 5,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 3.5682038034702392
+        },
+        {
+          "rank": 6,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 3.5640708701895196
+        },
+        {
+          "rank": 7,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 3.473815846507745
+        },
+        {
+          "rank": 8,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 3.4580370398790965
+        },
+        {
+          "rank": 9,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 3.4480811699244125
+        },
+        {
+          "rank": 10,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 3.4303123998639244
+        },
+        {
+          "rank": 11,
+          "app_id": "316554",
+          "game_title": "Dune: Imperium",
+          "score": 3.4119672034159287
+        },
+        {
+          "rank": 12,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 3.3961883967872804
+        },
+        {
+          "rank": 13,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 3.3961883967872804
+        },
+        {
+          "rank": 14,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 3.353693212961918
+        },
+        {
+          "rank": 15,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 3.2983942402264432
+        },
+        {
+          "rank": 16,
+          "app_id": "53953",
+          "game_title": "Thunderstone",
+          "score": 3.2983942402264432
+        },
+        {
+          "rank": 17,
+          "app_id": "85897",
+          "game_title": "Thunderstone: Dragonspire",
+          "score": 3.2983942402264432
+        },
+        {
+          "rank": 18,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 3.2880509100363877
+        },
+        {
+          "rank": 19,
+          "app_id": "344974",
+          "game_title": "Adventure Realms",
+          "score": 3.2789348498607
+        },
+        {
+          "rank": 20,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 3.214837922732725
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.772843318845844,
+        "sorting_seconds": 0.017254471007618122,
+        "total_seconds": 5.790097789853462,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.23981630766439455
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.22327790603262274
+        },
+        {
+          "rank": 3,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.20535428986448787
+        },
+        {
+          "rank": 4,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.2037997557564694
+        },
+        {
+          "rank": 5,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.2031681593031613
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.20057586107657738
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.19998905206974318
+        },
+        {
+          "rank": 8,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.1978426460165903
+        },
+        {
+          "rank": 9,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.19726865317314124
+        },
+        {
+          "rank": 10,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.19488605373420062
+        },
+        {
+          "rank": 11,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.1929413398984965
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.19221741073958837
+        },
+        {
+          "rank": 13,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.19182969034699232
+        },
+        {
+          "rank": 14,
+          "app_id": "200456",
+          "game_title": "Ascension X: War of Shadows",
+          "score": 0.1906383759337677
+        },
+        {
+          "rank": 15,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.19013023083045127
+        },
+        {
+          "rank": 16,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.18942648936136372
+        },
+        {
+          "rank": 17,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.18605893753572678
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.18541195914154898
+        },
+        {
+          "rank": 19,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.18413686045552086
+        },
+        {
+          "rank": 20,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.1800470004401658
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.734933585525141,
+        "sorting_seconds": 0.0369638690026477,
+        "total_seconds": 5.771897454527789,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 9.222308216323528
+        },
+        {
+          "rank": 2,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 9.206510467794159
+        },
+        {
+          "rank": 3,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 9.008305942273152
+        },
+        {
+          "rank": 4,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 8.910213799045312
+        },
+        {
+          "rank": 5,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 8.601110526662481
+        },
+        {
+          "rank": 6,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 8.545820762187976
+        },
+        {
+          "rank": 7,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 8.381798264713177
+        },
+        {
+          "rank": 8,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 8.314866468513934
+        },
+        {
+          "rank": 9,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 8.253755688177058
+        },
+        {
+          "rank": 10,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 8.207960308499777
+        },
+        {
+          "rank": 11,
+          "app_id": "316554",
+          "game_title": "Dune: Imperium",
+          "score": 8.143858383267517
+        },
+        {
+          "rank": 12,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 8.076926587068273
+        },
+        {
+          "rank": 13,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 8.076926587068273
+        },
+        {
+          "rank": 14,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 8.034443426227755
+        },
+        {
+          "rank": 15,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 7.889630944258986
+        },
+        {
+          "rank": 16,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 7.854209249123381
+        },
+        {
+          "rank": 17,
+          "app_id": "53953",
+          "game_title": "Thunderstone",
+          "score": 7.854209249123381
+        },
+        {
+          "rank": 18,
+          "app_id": "85897",
+          "game_title": "Thunderstone: Dragonspire",
+          "score": 7.854209249123381
+        },
+        {
+          "rank": 19,
+          "app_id": "344974",
+          "game_title": "Adventure Realms",
+          "score": 7.834755110884687
+        },
+        {
+          "rank": 20,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 7.719519137982553
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.836896918146522,
+        "sorting_seconds": 0.01252617199497763,
+        "total_seconds": 5.849423090141499,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.3345573288923829
+        },
+        {
+          "rank": 2,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.32681774585037837
+        },
+        {
+          "rank": 3,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.32485584405438833
+        },
+        {
+          "rank": 4,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.30515557905601287
+        },
+        {
+          "rank": 5,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.30387211999304503
+        },
+        {
+          "rank": 6,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.29924626059559556
+        },
+        {
+          "rank": 7,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.298546099275255
+        },
+        {
+          "rank": 8,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.29696466072331684
+        },
+        {
+          "rank": 9,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.2957911469466431
+        },
+        {
+          "rank": 10,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.29517800932268157
+        },
+        {
+          "rank": 11,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.2918069521015768
+        },
+        {
+          "rank": 12,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.2916203597751079
+        },
+        {
+          "rank": 13,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.28974604614843785
+        },
+        {
+          "rank": 14,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.28877605125622047
+        },
+        {
+          "rank": 15,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.2883475904037349
+        },
+        {
+          "rank": 16,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.28479862922138816
+        },
+        {
+          "rank": 17,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.28341913167188715
+        },
+        {
+          "rank": 18,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 0.2810327239343974
+        },
+        {
+          "rank": 19,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.28075085994670257
+        },
+        {
+          "rank": 20,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.28028945983076464
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.898744319027173,
+        "sorting_seconds": 0.009934770001564175,
+        "total_seconds": 5.9086790890287375,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 3.3829232051889497
+        },
+        {
+          "rank": 2,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 3.332930094820739
+        },
+        {
+          "rank": 3,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 3.2305258062777957
+        },
+        {
+          "rank": 4,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 3.2029024040848615
+        },
+        {
+          "rank": 5,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 3.093107985526757
+        },
+        {
+          "rank": 6,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 3.084637477542972
+        },
+        {
+          "rank": 7,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 3.000727176790651
+        },
+        {
+          "rank": 8,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 2.9965768793233574
+        },
+        {
+          "rank": 9,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 2.9951368091511936
+        },
+        {
+          "rank": 10,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 2.9818650068107315
+        },
+        {
+          "rank": 11,
+          "app_id": "316554",
+          "game_title": "Dune: Imperium",
+          "score": 2.971542312788907
+        },
+        {
+          "rank": 12,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 2.96595194514945
+        },
+        {
+          "rank": 13,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 2.96595194514945
+        },
+        {
+          "rank": 14,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 2.912666578571036
+        },
+        {
+          "rank": 15,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 2.8779291019136783
+        },
+        {
+          "rank": 16,
+          "app_id": "53953",
+          "game_title": "Thunderstone",
+          "score": 2.8779291019136783
+        },
+        {
+          "rank": 17,
+          "app_id": "85897",
+          "game_title": "Thunderstone: Dragonspire",
+          "score": 2.8779291019136783
+        },
+        {
+          "rank": 18,
+          "app_id": "344974",
+          "game_title": "Adventure Realms",
+          "score": 2.8532773862470178
+        },
+        {
+          "rank": 19,
+          "app_id": "138233",
+          "game_title": "Ascension: Rise of Vigil",
+          "score": 2.852457099973771
+        },
+        {
+          "rank": 20,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 2.7873712142175258
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.99897925730329,
+        "sorting_seconds": 0.009358855997561477,
+        "total_seconds": 6.0083381133008515,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.21378202603466756
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.19822519211477413
+        },
+        {
+          "rank": 3,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.1834694279947137
+        },
+        {
+          "rank": 4,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.1791454869815265
+        },
+        {
+          "rank": 5,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.17892285945135514
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.17742564648207665
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.17640495536347456
+        },
+        {
+          "rank": 8,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.17383618487186148
+        },
+        {
+          "rank": 9,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.17366096006566353
+        },
+        {
+          "rank": 10,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.17235671456326818
+        },
+        {
+          "rank": 11,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.17109852326614478
+        },
+        {
+          "rank": 12,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.16956827683267775
+        },
+        {
+          "rank": 13,
+          "app_id": "200456",
+          "game_title": "Ascension X: War of Shadows",
+          "score": 0.16841551562242113
+        },
+        {
+          "rank": 14,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.16732683574173593
+        },
+        {
+          "rank": 15,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.16653334131915798
+        },
+        {
+          "rank": 16,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.16628610359957854
+        },
+        {
+          "rank": 17,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.16309685879796554
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.16285715794314803
+        },
+        {
+          "rank": 19,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.16097970506809348
+        },
+        {
+          "rank": 20,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.15792088533685333
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.856577789600124,
+        "sorting_seconds": 0.011294996002106927,
+        "total_seconds": 6.867872785602231,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "280566",
+          "game_title": "Adventure Mart",
+          "score": 1.61693575394861
+        },
+        {
+          "rank": 2,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 1.6112986198098578
+        },
+        {
+          "rank": 3,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 1.5957961216575978
+        },
+        {
+          "rank": 4,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 1.5559746124913285
+        },
+        {
+          "rank": 5,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 1.5495532650516708
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 1.5440122264217453
+        },
+        {
+          "rank": 7,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 1.5365295273247326
+        },
+        {
+          "rank": 8,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 1.5269903055982788
+        },
+        {
+          "rank": 9,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 1.5201907788159377
+        },
+        {
+          "rank": 10,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 1.5200835919750069
+        },
+        {
+          "rank": 11,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 1.5072056993255034
+        },
+        {
+          "rank": 12,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 1.502777265104878
+        },
+        {
+          "rank": 13,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 1.4890978214094979
+        },
+        {
+          "rank": 14,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 1.4877995379838058
+        },
+        {
+          "rank": 15,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 1.4787692312209946
+        },
+        {
+          "rank": 16,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 1.4770977348983672
+        },
+        {
+          "rank": 17,
+          "app_id": "157026",
+          "game_title": "Ascension: Realms Unraveled",
+          "score": 1.4673038612807374
+        },
+        {
+          "rank": 18,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 1.4667990903001615
+        },
+        {
+          "rank": 19,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 1.4505640812911778
+        },
+        {
+          "rank": 20,
+          "app_id": "215616",
+          "game_title": "Ascension: Gift of the Elements",
+          "score": 1.4402687534032796
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.9548407701950055,
+        "sorting_seconds": 0.00994378600444179,
+        "total_seconds": 6.964784556199447,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.2180018935185043
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.19912354214002095
+        },
+        {
+          "rank": 3,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.1933045120382127
+        },
+        {
+          "rank": 4,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.19211274854952892
+        },
+        {
+          "rank": 5,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.19117705526977247
+        },
+        {
+          "rank": 6,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.1898537512706282
+        },
+        {
+          "rank": 7,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.18977091143966368
+        },
+        {
+          "rank": 8,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.18560845764064354
+        },
+        {
+          "rank": 9,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.18362650747067197
+        },
+        {
+          "rank": 10,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.18222637186477014
+        },
+        {
+          "rank": 11,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.18212924619152387
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.18004946900403662
+        },
+        {
+          "rank": 13,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.17504328860405582
+        },
+        {
+          "rank": 14,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.17499622683757865
+        },
+        {
+          "rank": 15,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 0.17443176489756457
+        },
+        {
+          "rank": 16,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.1744145143576649
+        },
+        {
+          "rank": 17,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.17363413314726625
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.17235065391048243
+        },
+        {
+          "rank": 19,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.1715185506459741
+        },
+        {
+          "rank": 20,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.17005687074250417
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.864309832235449,
+        "sorting_seconds": 0.010029594006482512,
+        "total_seconds": 6.8743394262419315,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "280566",
+          "game_title": "Adventure Mart",
+          "score": 3.8666982270088033
+        },
+        {
+          "rank": 2,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 3.8332823811688312
+        },
+        {
+          "rank": 3,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 3.817784260501303
+        },
+        {
+          "rank": 4,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 3.727899370893405
+        },
+        {
+          "rank": 5,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 3.7224129040010334
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 3.6937857162517593
+        },
+        {
+          "rank": 7,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 3.6539489594091403
+        },
+        {
+          "rank": 8,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 3.6517661508208734
+        },
+        {
+          "rank": 9,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 3.64486130133295
+        },
+        {
+          "rank": 10,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 3.6199661043888938
+        },
+        {
+          "rank": 11,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 3.6069846455948174
+        },
+        {
+          "rank": 12,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 3.59630691940191
+        },
+        {
+          "rank": 13,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 3.570915659440999
+        },
+        {
+          "rank": 14,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 3.5513782242459926
+        },
+        {
+          "rank": 15,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 3.532436447174761
+        },
+        {
+          "rank": 16,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 3.5202171985503403
+        },
+        {
+          "rank": 17,
+          "app_id": "157026",
+          "game_title": "Ascension: Realms Unraveled",
+          "score": 3.5125433432624584
+        },
+        {
+          "rank": 18,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 3.510062242365929
+        },
+        {
+          "rank": 19,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 3.450349194103802
+        },
+        {
+          "rank": 20,
+          "app_id": "215616",
+          "game_title": "Ascension: Gift of the Elements",
+          "score": 3.4400569073219414
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.986974140658276,
+        "sorting_seconds": 0.048363110996433534,
+        "total_seconds": 7.03533725165471,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.3197362154590444
+        },
+        {
+          "rank": 2,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.3089421253189423
+        },
+        {
+          "rank": 3,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.3083878004668143
+        },
+        {
+          "rank": 4,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.2932393590853816
+        },
+        {
+          "rank": 5,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.2919494120538574
+        },
+        {
+          "rank": 6,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.2871241309236539
+        },
+        {
+          "rank": 7,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.280348018878783
+        },
+        {
+          "rank": 8,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.2755408404499645
+        },
+        {
+          "rank": 9,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.274590529491762
+        },
+        {
+          "rank": 10,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.2745190826744964
+        },
+        {
+          "rank": 11,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 0.2741273746428481
+        },
+        {
+          "rank": 12,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.27247772940084125
+        },
+        {
+          "rank": 13,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.2678735952312523
+        },
+        {
+          "rank": 14,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.26737987929621787
+        },
+        {
+          "rank": 15,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.2657015998826656
+        },
+        {
+          "rank": 16,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.2646226733287549
+        },
+        {
+          "rank": 17,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.2645198991051847
+        },
+        {
+          "rank": 18,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.26381219887893287
+        },
+        {
+          "rank": 19,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 0.2608446525338956
+        },
+        {
+          "rank": 20,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.25800753923737174
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.9850806161121,
+        "sorting_seconds": 0.00969064400123898,
+        "total_seconds": 6.994771260113339,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 1.4069182754873628
+        },
+        {
+          "rank": 2,
+          "app_id": "280566",
+          "game_title": "Adventure Mart",
+          "score": 1.4061305444522993
+        },
+        {
+          "rank": 3,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 1.3874709543419288
+        },
+        {
+          "rank": 4,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 1.352754157127078
+        },
+        {
+          "rank": 5,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 1.342465895204556
+        },
+        {
+          "rank": 6,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 1.3419475634427016
+        },
+        {
+          "rank": 7,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 1.341485974440711
+        },
+        {
+          "rank": 8,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 1.3280093959479815
+        },
+        {
+          "rank": 9,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 1.3263879058535024
+        },
+        {
+          "rank": 10,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 1.319259772386717
+        },
+        {
+          "rank": 11,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 1.3100530472669012
+        },
+        {
+          "rank": 12,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 1.306291702931586
+        },
+        {
+          "rank": 13,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 1.297702622642539
+        },
+        {
+          "rank": 14,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 1.2905169060611463
+        },
+        {
+          "rank": 15,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 1.2903028483648562
+        },
+        {
+          "rank": 16,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 1.2846106145057834
+        },
+        {
+          "rank": 17,
+          "app_id": "157026",
+          "game_title": "Ascension: Realms Unraveled",
+          "score": 1.27511577556312
+        },
+        {
+          "rank": 18,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 1.275033617790273
+        },
+        {
+          "rank": 19,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 1.2665629497013047
+        },
+        {
+          "rank": 20,
+          "app_id": "215616",
+          "game_title": "Ascension: Gift of the Elements",
+          "score": 1.2537806822579605
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 7.141888012207346,
+        "sorting_seconds": 0.012026629992760718,
+        "total_seconds": 7.153914642200107,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.19422167168894783
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.17650205767791932
+        },
+        {
+          "rank": 3,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.17069744474961238
+        },
+        {
+          "rank": 4,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.17027488884664876
+        },
+        {
+          "rank": 5,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.16877545245046413
+        },
+        {
+          "rank": 6,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.16673314102805592
+        },
+        {
+          "rank": 7,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.1665760188466157
+        },
+        {
+          "rank": 8,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.1638097384985522
+        },
+        {
+          "rank": 9,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.1618219820487486
+        },
+        {
+          "rank": 10,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.16142977870028377
+        },
+        {
+          "rank": 11,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.16136930528579163
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.15975775818735122
+        },
+        {
+          "rank": 13,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.1543047387200193
+        },
+        {
+          "rank": 14,
+          "app_id": "425724",
+          "game_title": "One Deck Dungeon: Relics of the Forge",
+          "score": 0.15421791805184534
+        },
+        {
+          "rank": 15,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.1529293933058884
+        },
+        {
+          "rank": 16,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.15266822237479688
+        },
+        {
+          "rank": 17,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.1517646140769548
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.15154692020573712
+        },
+        {
+          "rank": 19,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.15150152924448312
+        },
+        {
+          "rank": 20,
+          "app_id": "200456",
+          "game_title": "Ascension X: War of Shadows",
+          "score": 0.1498644091641022
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.7607126091606915,
+        "sorting_seconds": 0.011084634010330774,
+        "total_seconds": 5.771797243171022,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "108341",
+          "game_title": "Dynamite Nurse",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 2,
+          "app_id": "108784",
+          "game_title": "Ascension: Storm of Souls",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 3,
+          "app_id": "11177",
+          "game_title": "Cardmaster: Adventure Design Deck",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 4,
+          "app_id": "112092",
+          "game_title": "Shadowrift",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 5,
+          "app_id": "112335",
+          "game_title": "Nitroplus Card Masters",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 6,
+          "app_id": "113927",
+          "game_title": "Nightfall: The Coldest War",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 7,
+          "app_id": "1143",
+          "game_title": "Warrior Knights",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 8,
+          "app_id": "116998",
+          "game_title": "Thunderstone Advance: Towers of Ruin",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 9,
+          "app_id": "119788",
+          "game_title": "Hyperborea",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 10,
+          "app_id": "122294",
+          "game_title": "Ascension: Immortal Heroes",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 12,
+          "app_id": "123499",
+          "game_title": "City of Iron",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 13,
+          "app_id": "123607",
+          "game_title": "Puzzle Strike: Third Edition",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 14,
+          "app_id": "123609",
+          "game_title": "Puzzle Strike Shadows",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 15,
+          "app_id": "124361",
+          "game_title": "Concordia",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 16,
+          "app_id": "125046",
+          "game_title": "Fantastiqa: The Rucksack Edition",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 17,
+          "app_id": "125609",
+          "game_title": "Pixel Lincoln: The Deckbuilding Game",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 18,
+          "app_id": "126996",
+          "game_title": "King's Forge",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 19,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 2.155914338598147
+        },
+        {
+          "rank": 20,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 2.155914338598147
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.868590371566825,
+        "sorting_seconds": 0.012211155000841245,
+        "total_seconds": 5.880801526567666,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.20747385718247685
+        },
+        {
+          "rank": 2,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.18912659916025526
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.18875116588547983
+        },
+        {
+          "rank": 4,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.18858146970094922
+        },
+        {
+          "rank": 5,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.18659040130883028
+        },
+        {
+          "rank": 6,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.18466298966068728
+        },
+        {
+          "rank": 7,
+          "app_id": "207591",
+          "game_title": "Mystic Vale: Vale of Magic",
+          "score": 0.178667343445114
+        },
+        {
+          "rank": 8,
+          "app_id": "195779",
+          "game_title": "City of Spies: Promo Cards",
+          "score": 0.17720569288758226
+        },
+        {
+          "rank": 9,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.17682151393030948
+        },
+        {
+          "rank": 10,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.1725833083075417
+        },
+        {
+          "rank": 11,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.1725719166230269
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.16804742760776717
+        },
+        {
+          "rank": 13,
+          "app_id": "232829",
+          "game_title": "The Wizard Always Wins",
+          "score": 0.16736887822426652
+        },
+        {
+          "rank": 14,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.16733980269711773
+        },
+        {
+          "rank": 15,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.16661466318599286
+        },
+        {
+          "rank": 16,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.16653576247378313
+        },
+        {
+          "rank": 17,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.16523348151354184
+        },
+        {
+          "rank": 18,
+          "app_id": "365307",
+          "game_title": "Minecraft: Heroes of the Village",
+          "score": 0.16484426702470986
+        },
+        {
+          "rank": 19,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.16315214698903993
+        },
+        {
+          "rank": 20,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 0.16197702683742793
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.846976995366276,
+        "sorting_seconds": 0.00984058300673496,
+        "total_seconds": 5.856817578373011,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "108341",
+          "game_title": "Dynamite Nurse",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 2,
+          "app_id": "108784",
+          "game_title": "Ascension: Storm of Souls",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 3,
+          "app_id": "11177",
+          "game_title": "Cardmaster: Adventure Design Deck",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 4,
+          "app_id": "112092",
+          "game_title": "Shadowrift",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 5,
+          "app_id": "112335",
+          "game_title": "Nitroplus Card Masters",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 6,
+          "app_id": "113927",
+          "game_title": "Nightfall: The Coldest War",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 7,
+          "app_id": "1143",
+          "game_title": "Warrior Knights",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 8,
+          "app_id": "116998",
+          "game_title": "Thunderstone Advance: Towers of Ruin",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 9,
+          "app_id": "119788",
+          "game_title": "Hyperborea",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 10,
+          "app_id": "122294",
+          "game_title": "Ascension: Immortal Heroes",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 12,
+          "app_id": "123499",
+          "game_title": "City of Iron",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 13,
+          "app_id": "123607",
+          "game_title": "Puzzle Strike: Third Edition",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 14,
+          "app_id": "123609",
+          "game_title": "Puzzle Strike Shadows",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 15,
+          "app_id": "124361",
+          "game_title": "Concordia",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 16,
+          "app_id": "125046",
+          "game_title": "Fantastiqa: The Rucksack Edition",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 17,
+          "app_id": "125609",
+          "game_title": "Pixel Lincoln: The Deckbuilding Game",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 18,
+          "app_id": "126996",
+          "game_title": "King's Forge",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 19,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 5.155597636011738
+        },
+        {
+          "rank": 20,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 5.155597636011738
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.967642779345624,
+        "sorting_seconds": 0.01036176500201691,
+        "total_seconds": 5.978004544347641,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.345315780626129
+        },
+        {
+          "rank": 2,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.2847832047804721
+        },
+        {
+          "rank": 3,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.2805301571693267
+        },
+        {
+          "rank": 4,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.2801043608305859
+        },
+        {
+          "rank": 5,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.27869617003861746
+        },
+        {
+          "rank": 6,
+          "app_id": "207591",
+          "game_title": "Mystic Vale: Vale of Magic",
+          "score": 0.27409793236947844
+        },
+        {
+          "rank": 7,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.27268701518343963
+        },
+        {
+          "rank": 8,
+          "app_id": "195779",
+          "game_title": "City of Spies: Promo Cards",
+          "score": 0.2677310139016742
+        },
+        {
+          "rank": 9,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.26686905164332203
+        },
+        {
+          "rank": 10,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.26374427915312526
+        },
+        {
+          "rank": 11,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.2624812343653489
+        },
+        {
+          "rank": 12,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 0.26050347980333594
+        },
+        {
+          "rank": 13,
+          "app_id": "365307",
+          "game_title": "Minecraft: Heroes of the Village",
+          "score": 0.25690762033379955
+        },
+        {
+          "rank": 14,
+          "app_id": "261142",
+          "game_title": "Everdell: Rugwort Pack",
+          "score": 0.25515434913853724
+        },
+        {
+          "rank": 15,
+          "app_id": "232829",
+          "game_title": "The Wizard Always Wins",
+          "score": 0.2543985165690061
+        },
+        {
+          "rank": 16,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.2522770920185896
+        },
+        {
+          "rank": 17,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.25125421982537177
+        },
+        {
+          "rank": 18,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.2484821790732185
+        },
+        {
+          "rank": 19,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.24768752442679215
+        },
+        {
+          "rank": 20,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.24756696629354957
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 5.9954826318862615,
+        "sorting_seconds": 0.06589344500389416,
+        "total_seconds": 6.061376076890156,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "108341",
+          "game_title": "Dynamite Nurse",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 2,
+          "app_id": "108784",
+          "game_title": "Ascension: Storm of Souls",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 3,
+          "app_id": "11177",
+          "game_title": "Cardmaster: Adventure Design Deck",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 4,
+          "app_id": "112092",
+          "game_title": "Shadowrift",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 5,
+          "app_id": "112335",
+          "game_title": "Nitroplus Card Masters",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 6,
+          "app_id": "113927",
+          "game_title": "Nightfall: The Coldest War",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 7,
+          "app_id": "1143",
+          "game_title": "Warrior Knights",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 8,
+          "app_id": "116998",
+          "game_title": "Thunderstone Advance: Towers of Ruin",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 9,
+          "app_id": "119788",
+          "game_title": "Hyperborea",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 10,
+          "app_id": "122294",
+          "game_title": "Ascension: Immortal Heroes",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 12,
+          "app_id": "123499",
+          "game_title": "City of Iron",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 13,
+          "app_id": "123607",
+          "game_title": "Puzzle Strike: Third Edition",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 14,
+          "app_id": "123609",
+          "game_title": "Puzzle Strike Shadows",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 15,
+          "app_id": "124361",
+          "game_title": "Concordia",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 16,
+          "app_id": "125046",
+          "game_title": "Fantastiqa: The Rucksack Edition",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 17,
+          "app_id": "125609",
+          "game_title": "Pixel Lincoln: The Deckbuilding Game",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 18,
+          "app_id": "126996",
+          "game_title": "King's Forge",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 19,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 1.874840725936399
+        },
+        {
+          "rank": 20,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 1.874840725936399
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.110598327024491,
+        "sorting_seconds": 0.010789053005282767,
+        "total_seconds": 6.121387380029773,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.1822139220160522
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.16701012404906507
+        },
+        {
+          "rank": 3,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.1665304725155482
+        },
+        {
+          "rank": 4,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.16537548351863918
+        },
+        {
+          "rank": 5,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.1650979843476436
+        },
+        {
+          "rank": 6,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.16276634440285823
+        },
+        {
+          "rank": 7,
+          "app_id": "207591",
+          "game_title": "Mystic Vale: Vale of Magic",
+          "score": 0.15704785199351248
+        },
+        {
+          "rank": 8,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.15683719713456432
+        },
+        {
+          "rank": 9,
+          "app_id": "195779",
+          "game_title": "City of Spies: Promo Cards",
+          "score": 0.153844677888892
+        },
+        {
+          "rank": 10,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.1530026341001987
+        },
+        {
+          "rank": 11,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.15162554655624916
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.1485691332051135
+        },
+        {
+          "rank": 13,
+          "app_id": "232829",
+          "game_title": "The Wizard Always Wins",
+          "score": 0.14756619180703082
+        },
+        {
+          "rank": 14,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.14755085514811178
+        },
+        {
+          "rank": 15,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.14677873727139196
+        },
+        {
+          "rank": 16,
+          "app_id": "339464",
+          "game_title": "Iwari: Floating Lands + The Glaciers",
+          "score": 0.14673345584998318
+        },
+        {
+          "rank": 17,
+          "app_id": "365307",
+          "game_title": "Minecraft: Heroes of the Village",
+          "score": 0.1450413674886468
+        },
+        {
+          "rank": 18,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.14482631502849688
+        },
+        {
+          "rank": 19,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.143083595740858
+        },
+        {
+          "rank": 20,
+          "app_id": "261142",
+          "game_title": "Everdell: Rugwort Pack",
+          "score": 0.14247883459353733
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.525487948019872,
+        "sorting_seconds": 0.010595672007184476,
+        "total_seconds": 6.536083620027057,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 3.0984083193042915
+        },
+        {
+          "rank": 2,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 2.980871172426628
+        },
+        {
+          "rank": 3,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 2.9377712746391227
+        },
+        {
+          "rank": 4,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 2.758475468474827
+        },
+        {
+          "rank": 5,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 2.7409300687905302
+        },
+        {
+          "rank": 6,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 2.739224922279455
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 2.7325039714834314
+        },
+        {
+          "rank": 8,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 2.731711201408473
+        },
+        {
+          "rank": 9,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 2.7200734118384684
+        },
+        {
+          "rank": 10,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 2.7121291357200272
+        },
+        {
+          "rank": 11,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 2.7080057485848985
+        },
+        {
+          "rank": 12,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 2.6999946490610176
+        },
+        {
+          "rank": 13,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 2.679274561971779
+        },
+        {
+          "rank": 14,
+          "app_id": "138104",
+          "game_title": "Warmachine: High Command",
+          "score": 2.6779949571732784
+        },
+        {
+          "rank": 15,
+          "app_id": "355632",
+          "game_title": "Behext",
+          "score": 2.6750884430157686
+        },
+        {
+          "rank": 16,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 2.6699169934126763
+        },
+        {
+          "rank": 17,
+          "app_id": "412268",
+          "game_title": "Aeon's End: The Descent",
+          "score": 2.6402432690079802
+        },
+        {
+          "rank": 18,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 2.6381631817816493
+        },
+        {
+          "rank": 19,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 2.6309359946536417
+        },
+        {
+          "rank": 20,
+          "app_id": "350948",
+          "game_title": "Familiar Tales",
+          "score": 2.62994264461424
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.621197155822301,
+        "sorting_seconds": 0.011218193001695909,
+        "total_seconds": 6.632415348823997,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.23981630766439446
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.2232779060326227
+        },
+        {
+          "rank": 3,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.20535428986448787
+        },
+        {
+          "rank": 4,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.20379975575646941
+        },
+        {
+          "rank": 5,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.20316815930316132
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.20057586107657738
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.19998905206974318
+        },
+        {
+          "rank": 8,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.19784264601659024
+        },
+        {
+          "rank": 9,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.1972686531731412
+        },
+        {
+          "rank": 10,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.19488605373420062
+        },
+        {
+          "rank": 11,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.19294133989849643
+        },
+        {
+          "rank": 12,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.19221741073958837
+        },
+        {
+          "rank": 13,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.19182969034699227
+        },
+        {
+          "rank": 14,
+          "app_id": "200456",
+          "game_title": "Ascension X: War of Shadows",
+          "score": 0.1906383759337677
+        },
+        {
+          "rank": 15,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.19013023083045127
+        },
+        {
+          "rank": 16,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.1894264893613637
+        },
+        {
+          "rank": 17,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.18605893753572678
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.185411959141549
+        },
+        {
+          "rank": 19,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.1841368604555208
+        },
+        {
+          "rank": 20,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.1800470004401658
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.5643251386791235,
+        "sorting_seconds": 0.011309011999401264,
+        "total_seconds": 6.575634150678525,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 7.365930393241593
+        },
+        {
+          "rank": 2,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 7.154036052870293
+        },
+        {
+          "rank": 3,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 7.029420999278446
+        },
+        {
+          "rank": 4,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 6.6492705283158156
+        },
+        {
+          "rank": 5,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 6.598409797439885
+        },
+        {
+          "rank": 6,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 6.591210708731517
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 6.570318763376552
+        },
+        {
+          "rank": 8,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 6.5569215314386975
+        },
+        {
+          "rank": 9,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 6.514514513873337
+        },
+        {
+          "rank": 10,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 6.482219167563493
+        },
+        {
+          "rank": 11,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 6.468377660531328
+        },
+        {
+          "rank": 12,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 6.467900154223457
+        },
+        {
+          "rank": 13,
+          "app_id": "355632",
+          "game_title": "Behext",
+          "score": 6.4263358445438
+        },
+        {
+          "rank": 14,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 6.4242830777613005
+        },
+        {
+          "rank": 15,
+          "app_id": "138104",
+          "game_title": "Warmachine: High Command",
+          "score": 6.410362016245908
+        },
+        {
+          "rank": 16,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 6.349684125226972
+        },
+        {
+          "rank": 17,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 6.334798724028093
+        },
+        {
+          "rank": 18,
+          "app_id": "412268",
+          "game_title": "Aeon's End: The Descent",
+          "score": 6.32573436045159
+        },
+        {
+          "rank": 19,
+          "app_id": "350948",
+          "game_title": "Familiar Tales",
+          "score": 6.296956406619499
+        },
+        {
+          "rank": 20,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 6.280928236512491
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.701567918236833,
+        "sorting_seconds": 0.010803818993736058,
+        "total_seconds": 6.712371737230569,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.3345573288923828
+        },
+        {
+          "rank": 2,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.3268177458503784
+        },
+        {
+          "rank": 3,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.3248558440543884
+        },
+        {
+          "rank": 4,
+          "app_id": "426589",
+          "game_title": "Touhou Shisouroku: Touhou Fuujinroku Hen",
+          "score": 0.30515557905601287
+        },
+        {
+          "rank": 5,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.30387211999304503
+        },
+        {
+          "rank": 6,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.29924626059559556
+        },
+        {
+          "rank": 7,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.298546099275255
+        },
+        {
+          "rank": 8,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.29696466072331684
+        },
+        {
+          "rank": 9,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.2957911469466431
+        },
+        {
+          "rank": 10,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.2951780093226815
+        },
+        {
+          "rank": 11,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.2918069521015767
+        },
+        {
+          "rank": 12,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.2916203597751079
+        },
+        {
+          "rank": 13,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.28974604614843785
+        },
+        {
+          "rank": 14,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.28877605125622047
+        },
+        {
+          "rank": 15,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.28834759040373503
+        },
+        {
+          "rank": 16,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.2847986292213881
+        },
+        {
+          "rank": 17,
+          "app_id": "179427",
+          "game_title": "Ascension: Archival Expert Promo Card",
+          "score": 0.28341913167188715
+        },
+        {
+          "rank": 18,
+          "app_id": "179428",
+          "game_title": "Ascension: Lunar Matriarch Promo Card",
+          "score": 0.2810327239343974
+        },
+        {
+          "rank": 19,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.28075085994670257
+        },
+        {
+          "rank": 20,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.2802894598307644
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.714624939442729,
+        "sorting_seconds": 0.01294404199870769,
+        "total_seconds": 6.727568981441436,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "94362",
+          "game_title": "Rune Age",
+          "score": 2.706603869323997
+        },
+        {
+          "rank": 2,
+          "app_id": "201808",
+          "game_title": "Clank!: A Deck-Building Adventure",
+          "score": 2.5854592473758524
+        },
+        {
+          "rank": 3,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 2.5537141638200813
+        },
+        {
+          "rank": 4,
+          "app_id": "198994",
+          "game_title": "Hero Realms",
+          "score": 2.392214016784851
+        },
+        {
+          "rank": 5,
+          "app_id": "142555",
+          "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+          "score": 2.3846442859191717
+        },
+        {
+          "rank": 6,
+          "app_id": "127127",
+          "game_title": "The Lord of the Rings: The Fellowship of the Ring Deck-Building Game",
+          "score": 2.3718917502991603
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 2.366725148330972
+        },
+        {
+          "rank": 8,
+          "app_id": "135382",
+          "game_title": "Shadowrun: Crossfire",
+          "score": 2.3636247581991983
+        },
+        {
+          "rank": 9,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 2.359687560712372
+        },
+        {
+          "rank": 10,
+          "app_id": "22827",
+          "game_title": "StarCraft: The Board Game",
+          "score": 2.35340962563887
+        },
+        {
+          "rank": 11,
+          "app_id": "152510",
+          "game_title": "The Lord of the Rings: The Return of the King Deck-Building Game",
+          "score": 2.351419273811442
+        },
+        {
+          "rank": 12,
+          "app_id": "95064",
+          "game_title": "Ascension: Return of the Fallen",
+          "score": 2.3449324900219963
+        },
+        {
+          "rank": 13,
+          "app_id": "169255",
+          "game_title": "A Game of Thrones: The Card Game (Second Edition)",
+          "score": 2.3316861654350367
+        },
+        {
+          "rank": 14,
+          "app_id": "138104",
+          "game_title": "Warmachine: High Command",
+          "score": 2.3272378123493334
+        },
+        {
+          "rank": 15,
+          "app_id": "133632",
+          "game_title": "Mythotopia",
+          "score": 2.3252302899950292
+        },
+        {
+          "rank": 16,
+          "app_id": "355632",
+          "game_title": "Behext",
+          "score": 2.31857884668292
+        },
+        {
+          "rank": 17,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 2.2955555682046405
+        },
+        {
+          "rank": 18,
+          "app_id": "412268",
+          "game_title": "Aeon's End: The Descent",
+          "score": 2.292797938606978
+        },
+        {
+          "rank": 19,
+          "app_id": "69789",
+          "game_title": "Ascension: Deckbuilding Game",
+          "score": 2.2873750677470923
+        },
+        {
+          "rank": 20,
+          "app_id": "350948",
+          "game_title": "Familiar Tales",
+          "score": 2.2848479118044986
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 6.8436971757764695,
+        "sorting_seconds": 0.08479177299886942,
+        "total_seconds": 6.928488948775339,
+        "documents_ranked": 7783
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "127839",
+          "game_title": "Mage Tower, A Tower Defense Card Game",
+          "score": 0.2137820260346675
+        },
+        {
+          "rank": 2,
+          "app_id": "174518",
+          "game_title": "Ylandyss",
+          "score": 0.19822519211477418
+        },
+        {
+          "rank": 3,
+          "app_id": "131111",
+          "game_title": "Codex: Card-Time Strategy – Deluxe Set",
+          "score": 0.18346942799471377
+        },
+        {
+          "rank": 4,
+          "app_id": "325810",
+          "game_title": "Ascension: Fourth Edition",
+          "score": 0.17914548698152655
+        },
+        {
+          "rank": 5,
+          "app_id": "254992",
+          "game_title": "Battle of the Bards",
+          "score": 0.17892285945135514
+        },
+        {
+          "rank": 6,
+          "app_id": "308755",
+          "game_title": "Ascension: Eternal",
+          "score": 0.17742564648207668
+        },
+        {
+          "rank": 7,
+          "app_id": "145633",
+          "game_title": "Ascension: Apprentice Edition",
+          "score": 0.1764049553634745
+        },
+        {
+          "rank": 8,
+          "app_id": "172155",
+          "game_title": "Ascension: Dawn of Champions",
+          "score": 0.17383618487186153
+        },
+        {
+          "rank": 9,
+          "app_id": "180616",
+          "game_title": "Ascension: Year Two Collector's Edition",
+          "score": 0.17366096006566353
+        },
+        {
+          "rank": 10,
+          "app_id": "448160",
+          "game_title": "Les Soeurs de l'Alliance",
+          "score": 0.17235671456326812
+        },
+        {
+          "rank": 11,
+          "app_id": "215437",
+          "game_title": "Codex: Card-Time Strategy – Core Set",
+          "score": 0.1710985232661448
+        },
+        {
+          "rank": 12,
+          "app_id": "188178",
+          "game_title": "Draconis Invasion",
+          "score": 0.16956827683267772
+        },
+        {
+          "rank": 13,
+          "app_id": "200456",
+          "game_title": "Ascension X: War of Shadows",
+          "score": 0.16841551562242107
+        },
+        {
+          "rank": 14,
+          "app_id": "185123",
+          "game_title": "Ascension: Dreamscape",
+          "score": 0.16732683574173596
+        },
+        {
+          "rank": 15,
+          "app_id": "230273",
+          "game_title": "Ascension: Valley of the Ancients",
+          "score": 0.16653334131915795
+        },
+        {
+          "rank": 16,
+          "app_id": "175846",
+          "game_title": "Deck Building: The Deck Building Game",
+          "score": 0.16628610359957854
+        },
+        {
+          "rank": 17,
+          "app_id": "304531",
+          "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+          "score": 0.16309685879796554
+        },
+        {
+          "rank": 18,
+          "app_id": "187377",
+          "game_title": "Vikings Gone Wild",
+          "score": 0.162857157943148
+        },
+        {
+          "rank": 19,
+          "app_id": "254375",
+          "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+          "score": 0.16097970506809348
+        },
+        {
+          "rank": 20,
+          "app_id": "156576",
+          "game_title": "Dragon Line",
+          "score": 0.1579208853368533
+        }
+      ]
+    }
+  }
+}

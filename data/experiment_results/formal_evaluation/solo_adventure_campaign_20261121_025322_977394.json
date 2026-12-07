@@ -1,0 +1,4066 @@
+{
+  "created_at": "2026-11-21T02:53:22.975159+01:00",
+  "query": "solo adventure campaign",
+  "processed_terms": {
+    "solo": 1,
+    "adventure": 1,
+    "campaign": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 4288,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 2.1149011445231736e-05,
+    "candidate_retrieval_seconds": 1.2314469029952306,
+    "document_enrichment_seconds": 13.279030940626399,
+    "ranking_wall_seconds": 112.72719072000473,
+    "total_experiment_seconds": 113.99851875100285
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.159038165133097,
+        "sorting_seconds": 0.006315247999737039,
+        "total_seconds": 3.1653534131328342,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 20.419933985313328
+        },
+        {
+          "rank": 2,
+          "app_id": "29294",
+          "game_title": "World of Warcraft: The Adventure Game",
+          "score": 16.354598919840473
+        },
+        {
+          "rank": 3,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 14.1550428047195
+        },
+        {
+          "rank": 4,
+          "app_id": "133038",
+          "game_title": "Pathfinder Adventure Card Game: Rise of the Runelords – Base Set",
+          "score": 13.330755250709945
+        },
+        {
+          "rank": 5,
+          "app_id": "169416",
+          "game_title": "Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set",
+          "score": 13.316540707930091
+        },
+        {
+          "rank": 6,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 12.35123644655948
+        },
+        {
+          "rank": 7,
+          "app_id": "290636",
+          "game_title": "Sanctorvm: The Board Game",
+          "score": 12.322807360999771
+        },
+        {
+          "rank": 8,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 12.256849068172945
+        },
+        {
+          "rank": 9,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 12.214205439833382
+        },
+        {
+          "rank": 10,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 11.681424676146333
+        },
+        {
+          "rank": 11,
+          "app_id": "129294",
+          "game_title": "Campaign Trail",
+          "score": 11.400146727968718
+        },
+        {
+          "rank": 12,
+          "app_id": "158237",
+          "game_title": "1914: Glory's End / When Eagles Fight",
+          "score": 11.400146727968718
+        },
+        {
+          "rank": 13,
+          "app_id": "65936",
+          "game_title": "The Blitzkrieg Legend: The Battle for France, 1940",
+          "score": 11.400146727968718
+        },
+        {
+          "rank": 14,
+          "app_id": "191612",
+          "game_title": "Skies Above the Reich",
+          "score": 11.305759349582184
+        },
+        {
+          "rank": 15,
+          "app_id": "363625",
+          "game_title": "Fateforge: Chronicles of Kaan",
+          "score": 11.286430385729886
+        },
+        {
+          "rank": 16,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 11.243786757390325
+        },
+        {
+          "rank": 17,
+          "app_id": "142889",
+          "game_title": "Enemy Coast Ahead: Operation Chastise – The Dambuster Raid",
+          "score": 11.211371971195652
+        },
+        {
+          "rank": 18,
+          "app_id": "306735",
+          "game_title": "Under Falling Skies",
+          "score": 10.64504770087645
+        },
+        {
+          "rank": 19,
+          "app_id": "298773",
+          "game_title": "Warmachine: Oblivion Campaign Set",
+          "score": 10.363769752698834
+        },
+        {
+          "rank": 20,
+          "app_id": "626",
+          "game_title": "War and Peace",
+          "score": 10.363769752698834
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9524347001424758,
+        "sorting_seconds": 0.01265874900855124,
+        "total_seconds": 2.965093449151027,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.46682800255494644
+        },
+        {
+          "rank": 2,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.44976947500984277
+        },
+        {
+          "rank": 3,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.40636301823641663
+        },
+        {
+          "rank": 4,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 0.4031174181158324
+        },
+        {
+          "rank": 5,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.37841505842856027
+        },
+        {
+          "rank": 6,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 0.37033749598581234
+        },
+        {
+          "rank": 7,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.36413739417725693
+        },
+        {
+          "rank": 8,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.3590325623261804
+        },
+        {
+          "rank": 9,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.35561158472215915
+        },
+        {
+          "rank": 10,
+          "app_id": "339789",
+          "game_title": "Welcome to the Moon",
+          "score": 0.34290169208616805
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.33735284449917274
+        },
+        {
+          "rank": 12,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.32805578172386063
+        },
+        {
+          "rank": 13,
+          "app_id": "155068",
+          "game_title": "Arcadia Quest",
+          "score": 0.3262127861445734
+        },
+        {
+          "rank": 14,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 0.3241200052227912
+        },
+        {
+          "rank": 15,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 0.3208912951447585
+        },
+        {
+          "rank": 16,
+          "app_id": "296605",
+          "game_title": "Adventure of D (Second Edition)",
+          "score": 0.3145047539453164
+        },
+        {
+          "rank": 17,
+          "app_id": "252297",
+          "game_title": "OrcQuest WarPath",
+          "score": 0.31295090091347333
+        },
+        {
+          "rank": 18,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.30671684655439246
+        },
+        {
+          "rank": 19,
+          "app_id": "169416",
+          "game_title": "Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set",
+          "score": 0.3027855607547134
+        },
+        {
+          "rank": 20,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 0.30195078696384414
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.8554862094897544,
+        "sorting_seconds": 0.0044108459987910464,
+        "total_seconds": 2.8598970554885454,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 40.41525745323043
+        },
+        {
+          "rank": 2,
+          "app_id": "29294",
+          "game_title": "World of Warcraft: The Adventure Game",
+          "score": 32.350850345830835
+        },
+        {
+          "rank": 3,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 28.151842025902504
+        },
+        {
+          "rank": 4,
+          "app_id": "133038",
+          "game_title": "Pathfinder Adventure Card Game: Rise of the Runelords – Base Set",
+          "score": 26.32768370075013
+        },
+        {
+          "rank": 5,
+          "app_id": "169416",
+          "game_title": "Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set",
+          "score": 26.313477769162603
+        },
+        {
+          "rank": 6,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 24.348373348898278
+        },
+        {
+          "rank": 7,
+          "app_id": "290636",
+          "game_title": "Sanctorvm: The Board Game",
+          "score": 24.319961485723226
+        },
+        {
+          "rank": 8,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 24.25403821190254
+        },
+        {
+          "rank": 9,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 24.211420417139966
+        },
+        {
+          "rank": 10,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 23.678927842457547
+        },
+        {
+          "rank": 11,
+          "app_id": "129294",
+          "game_title": "Campaign Trail",
+          "score": 22.39747486022147
+        },
+        {
+          "rank": 12,
+          "app_id": "158237",
+          "game_title": "1914: Glory's End / When Eagles Fight",
+          "score": 22.39747486022147
+        },
+        {
+          "rank": 13,
+          "app_id": "65936",
+          "game_title": "The Blitzkrieg Legend: The Battle for France, 1940",
+          "score": 22.39747486022147
+        },
+        {
+          "rank": 14,
+          "app_id": "191612",
+          "game_title": "Skies Above the Reich",
+          "score": 22.30313972322574
+        },
+        {
+          "rank": 15,
+          "app_id": "363625",
+          "game_title": "Fateforge: Chronicles of Kaan",
+          "score": 22.283827407521272
+        },
+        {
+          "rank": 16,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 22.2412096127587
+        },
+        {
+          "rank": 17,
+          "app_id": "142889",
+          "game_title": "Enemy Coast Ahead: Operation Chastise – The Dambuster Raid",
+          "score": 22.208804586230006
+        },
+        {
+          "rank": 18,
+          "app_id": "306735",
+          "game_title": "Under Falling Skies",
+          "score": 21.642793764255593
+        },
+        {
+          "rank": 19,
+          "app_id": "298773",
+          "game_title": "Warmachine: Oblivion Campaign Set",
+          "score": 20.36134078201952
+        },
+        {
+          "rank": 20,
+          "app_id": "626",
+          "game_title": "War and Peace",
+          "score": 20.36134078201952
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.906394075631397,
+        "sorting_seconds": 0.004938269004924223,
+        "total_seconds": 2.911332344636321,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.5035717782300717
+        },
+        {
+          "rank": 2,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.479845249022203
+        },
+        {
+          "rank": 3,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.45386322316632133
+        },
+        {
+          "rank": 4,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 0.44142509591444323
+        },
+        {
+          "rank": 5,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 0.43689632637116527
+        },
+        {
+          "rank": 6,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.41976953195594524
+        },
+        {
+          "rank": 7,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.4119071889067575
+        },
+        {
+          "rank": 8,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 0.4100914028305015
+        },
+        {
+          "rank": 9,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 0.40925753614123345
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.4043490052439449
+        },
+        {
+          "rank": 11,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.40259062445065086
+        },
+        {
+          "rank": 12,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.395707026141319
+        },
+        {
+          "rank": 13,
+          "app_id": "155068",
+          "game_title": "Arcadia Quest",
+          "score": 0.38972104485570064
+        },
+        {
+          "rank": 14,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.389106775467418
+        },
+        {
+          "rank": 15,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 0.3797625328026365
+        },
+        {
+          "rank": 16,
+          "app_id": "339789",
+          "game_title": "Welcome to the Moon",
+          "score": 0.37545782562917474
+        },
+        {
+          "rank": 17,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.37453826630655673
+        },
+        {
+          "rank": 18,
+          "app_id": "296605",
+          "game_title": "Adventure of D (Second Edition)",
+          "score": 0.3648782840018605
+        },
+        {
+          "rank": 19,
+          "app_id": "169416",
+          "game_title": "Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set",
+          "score": 0.3526428668157889
+        },
+        {
+          "rank": 20,
+          "app_id": "267814",
+          "game_title": "Adventure Games: Monochrome Inc.",
+          "score": 0.34788252895016025
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.948869106025086,
+        "sorting_seconds": 0.005495670993695967,
+        "total_seconds": 2.9543647770187818,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 19.54918464446573
+        },
+        {
+          "rank": 2,
+          "app_id": "29294",
+          "game_title": "World of Warcraft: The Adventure Game",
+          "score": 15.660784753209926
+        },
+        {
+          "rank": 3,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 13.528714940184628
+        },
+        {
+          "rank": 4,
+          "app_id": "133038",
+          "game_title": "Pathfinder Adventure Card Game: Rise of the Runelords – Base Set",
+          "score": 12.771429025850074
+        },
+        {
+          "rank": 5,
+          "app_id": "169416",
+          "game_title": "Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set",
+          "score": 12.755748554561071
+        },
+        {
+          "rank": 6,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 11.83967139264146
+        },
+        {
+          "rank": 7,
+          "app_id": "290636",
+          "game_title": "Sanctorvm: The Board Game",
+          "score": 11.808310450063455
+        },
+        {
+          "rank": 8,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 11.734472739149767
+        },
+        {
+          "rank": 9,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 11.68743132528276
+        },
+        {
+          "rank": 10,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 11.092164992441926
+        },
+        {
+          "rank": 11,
+          "app_id": "129294",
+          "game_title": "Campaign Trail",
+          "score": 10.939274702010854
+        },
+        {
+          "rank": 12,
+          "app_id": "158237",
+          "game_title": "1914: Glory's End / When Eagles Fight",
+          "score": 10.939274702010854
+        },
+        {
+          "rank": 13,
+          "app_id": "65936",
+          "game_title": "The Blitzkrieg Legend: The Battle for France, 1940",
+          "score": 10.939274702010854
+        },
+        {
+          "rank": 14,
+          "app_id": "191612",
+          "game_title": "Skies Above the Reich",
+          "score": 10.834076048519162
+        },
+        {
+          "rank": 15,
+          "app_id": "363625",
+          "game_title": "Fateforge: Chronicles of Kaan",
+          "score": 10.813830931698831
+        },
+        {
+          "rank": 16,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 10.766789517831825
+        },
+        {
+          "rank": 17,
+          "app_id": "142889",
+          "game_title": "Enemy Coast Ahead: Operation Chastise – The Dambuster Raid",
+          "score": 10.728877395027466
+        },
+        {
+          "rank": 18,
+          "app_id": "306735",
+          "game_title": "Under Falling Skies",
+          "score": 10.097685474077304
+        },
+        {
+          "rank": 19,
+          "app_id": "298773",
+          "game_title": "Warmachine: Oblivion Campaign Set",
+          "score": 9.944795183646232
+        },
+        {
+          "rank": 20,
+          "app_id": "626",
+          "game_title": "War and Peace",
+          "score": 9.944795183646232
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.008991642098408,
+        "sorting_seconds": 0.004668125999160111,
+        "total_seconds": 3.0136597680975683,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.45515702627112853
+        },
+        {
+          "rank": 2,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.44072014382927954
+        },
+        {
+          "rank": 3,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.396570500929249
+        },
+        {
+          "rank": 4,
+          "app_id": "267813",
+          "game_title": "Adventure Games: The Dungeon",
+          "score": 0.39516226272416916
+        },
+        {
+          "rank": 5,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.3704977534027718
+        },
+        {
+          "rank": 6,
+          "app_id": "354934",
+          "game_title": "Legacy of Yu",
+          "score": 0.3573318413215161
+        },
+        {
+          "rank": 7,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.35427728119432295
+        },
+        {
+          "rank": 8,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.34846281763657994
+        },
+        {
+          "rank": 9,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.34584353048658795
+        },
+        {
+          "rank": 10,
+          "app_id": "339789",
+          "game_title": "Welcome to the Moon",
+          "score": 0.33462642345631644
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.32699426273394216
+        },
+        {
+          "rank": 12,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.3171858776589528
+        },
+        {
+          "rank": 13,
+          "app_id": "155068",
+          "game_title": "Arcadia Quest",
+          "score": 0.31691938726450575
+        },
+        {
+          "rank": 14,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 0.31478587609884934
+        },
+        {
+          "rank": 15,
+          "app_id": "268504",
+          "game_title": "Adventure Tactics: Domianne's Tower",
+          "score": 0.3097147559641954
+        },
+        {
+          "rank": 16,
+          "app_id": "252297",
+          "game_title": "OrcQuest WarPath",
+          "score": 0.30568535305570654
+        },
+        {
+          "rank": 17,
+          "app_id": "296605",
+          "game_title": "Adventure of D (Second Edition)",
+          "score": 0.30530595085293677
+        },
+        {
+          "rank": 18,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 0.2987909192707441
+        },
+        {
+          "rank": 19,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.2976142803345638
+        },
+        {
+          "rank": 20,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.294301784763828
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.8650410975387786,
+        "sorting_seconds": 0.005578352996963076,
+        "total_seconds": 2.8706194505357416,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 4.9708911820858654
+        },
+        {
+          "rank": 2,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 4.826646419573366
+        },
+        {
+          "rank": 3,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 4.561628798101547
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 4.520322398478706
+        },
+        {
+          "rank": 5,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 4.395752663969004
+        },
+        {
+          "rank": 6,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 4.367339231862572
+        },
+        {
+          "rank": 7,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 4.353221496298527
+        },
+        {
+          "rank": 8,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 4.287900405648896
+        },
+        {
+          "rank": 9,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 4.266269034028854
+        },
+        {
+          "rank": 10,
+          "app_id": "420033",
+          "game_title": "Vantage",
+          "score": 4.25215129846481
+        },
+        {
+          "rank": 11,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 4.215758794272418
+        },
+        {
+          "rank": 12,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 4.212620845858348
+        },
+        {
+          "rank": 13,
+          "app_id": "325555",
+          "game_title": "Cantaloop: Book 1 – Breaking into Prison",
+          "score": 4.211479790521032
+        },
+        {
+          "rank": 14,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 4.187345362165985
+        },
+        {
+          "rank": 15,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 4.164433142910787
+        },
+        {
+          "rank": 16,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 4.114688596438699
+        },
+        {
+          "rank": 17,
+          "app_id": "340216",
+          "game_title": "Heredity: The Book of Swan",
+          "score": 4.112185539703694
+        },
+        {
+          "rank": 18,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 4.107906535952309
+        },
+        {
+          "rank": 19,
+          "app_id": "226501",
+          "game_title": "Dragonfire",
+          "score": 4.086275164332267
+        },
+        {
+          "rank": 20,
+          "app_id": "264220",
+          "game_title": "Tainted Grail: The Fall of Avalon",
+          "score": 4.0837721075972615
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.923102268250659,
+        "sorting_seconds": 0.00643091399979312,
+        "total_seconds": 2.9295331822504522,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.38378173358243717
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.27811462906707807
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.2491291508107203
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.24533475982583575
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.23170332459438595
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.2233888208033524
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.21737367856983938
+        },
+        {
+          "rank": 8,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.21128042416545623
+        },
+        {
+          "rank": 9,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20826893694260856
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.20769124740870454
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.2074243558614018
+        },
+        {
+          "rank": 12,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.20694151957615595
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.20249167228393755
+        },
+        {
+          "rank": 14,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.2015022792594905
+        },
+        {
+          "rank": 15,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.20148591605511199
+        },
+        {
+          "rank": 16,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.1999756768402145
+        },
+        {
+          "rank": 17,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.1994607373676843
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.19674392085207615
+        },
+        {
+          "rank": 19,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.1932042410743595
+        },
+        {
+          "rank": 20,
+          "app_id": "351077",
+          "game_title": "Call to Adventure: Epic Origins",
+          "score": 0.1929159566290506
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.910635108099086,
+        "sorting_seconds": 0.005196451995288953,
+        "total_seconds": 2.915831560094375,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 9.92402211757202
+        },
+        {
+          "rank": 2,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 9.603708051159314
+        },
+        {
+          "rank": 3,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 9.116914472994733
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 8.99642372696603
+        },
+        {
+          "rank": 5,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 8.774980652604741
+        },
+        {
+          "rank": 6,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 8.746582946723953
+        },
+        {
+          "rank": 7,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 8.73247289405649
+        },
+        {
+          "rank": 8,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 8.542208387286369
+        },
+        {
+          "rank": 9,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 8.520588633309083
+        },
+        {
+          "rank": 10,
+          "app_id": "420033",
+          "game_title": "Vantage",
+          "score": 8.506478580641621
+        },
+        {
+          "rank": 11,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 8.418936779547288
+        },
+        {
+          "rank": 12,
+          "app_id": "325555",
+          "game_title": "Cantaloop: Book 1 – Breaking into Prison",
+          "score": 8.41466036802309
+        },
+        {
+          "rank": 13,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 8.390539073666499
+        },
+        {
+          "rank": 14,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 8.387762705757808
+        },
+        {
+          "rank": 15,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 8.339601838670424
+        },
+        {
+          "rank": 16,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 8.192942466132417
+        },
+        {
+          "rank": 17,
+          "app_id": "340216",
+          "game_title": "Heredity: The Book of Swan",
+          "score": 8.19044092575311
+        },
+        {
+          "rank": 18,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 8.186164514228913
+        },
+        {
+          "rank": 19,
+          "app_id": "226501",
+          "game_title": "Dragonfire",
+          "score": 8.16454476025163
+        },
+        {
+          "rank": 20,
+          "app_id": "264220",
+          "game_title": "Tainted Grail: The Fall of Avalon",
+          "score": 8.162043219872322
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9857182749547064,
+        "sorting_seconds": 0.013174770996556617,
+        "total_seconds": 2.998893045951263,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.4411803080046068
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.32992158710782793
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.3075037915657731
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.30418927004231644
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.28863869974184264
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.28145231722774144
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.2720509069529412
+        },
+        {
+          "rank": 8,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.26891969182273157
+        },
+        {
+          "rank": 9,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.2660366547532853
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.26497457006200775
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.26451077626091735
+        },
+        {
+          "rank": 12,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.26337042199506033
+        },
+        {
+          "rank": 13,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 0.2630258037687352
+        },
+        {
+          "rank": 14,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.26250496814069213
+        },
+        {
+          "rank": 15,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.25796163512259407
+        },
+        {
+          "rank": 16,
+          "app_id": "327077",
+          "game_title": "Cartaventura: Vinland",
+          "score": 0.25227134226526066
+        },
+        {
+          "rank": 17,
+          "app_id": "458896",
+          "game_title": "Al-Kahuf",
+          "score": 0.2514380138277615
+        },
+        {
+          "rank": 18,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.24983269221650886
+        },
+        {
+          "rank": 19,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.24958144361809276
+        },
+        {
+          "rank": 20,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.24883018849758654
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9935828966117697,
+        "sorting_seconds": 0.008279813002445735,
+        "total_seconds": 3.0018627096142154,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 4.744860887234424
+        },
+        {
+          "rank": 2,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 4.612452764153281
+        },
+        {
+          "rank": 3,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 4.352596392021103
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 4.319324485932788
+        },
+        {
+          "rank": 5,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 4.1960018048715035
+        },
+        {
+          "rank": 6,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 4.164333854667042
+        },
+        {
+          "rank": 7,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 4.148570485254594
+        },
+        {
+          "rank": 8,
+          "app_id": "234669",
+          "game_title": "Legacy of Dragonholt",
+          "score": 4.095939254332653
+        },
+        {
+          "rank": 9,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 4.071752790264197
+        },
+        {
+          "rank": 10,
+          "app_id": "420033",
+          "game_title": "Vantage",
+          "score": 4.055989420851748
+        },
+        {
+          "rank": 11,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 4.024676613035705
+        },
+        {
+          "rank": 12,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 4.023643848309456
+        },
+        {
+          "rank": 13,
+          "app_id": "325555",
+          "game_title": "Cantaloop: Book 1 – Breaking into Prison",
+          "score": 4.018923556105318
+        },
+        {
+          "rank": 14,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 3.991975898104995
+        },
+        {
+          "rank": 15,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 3.971005406538069
+        },
+        {
+          "rank": 16,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 3.931062783906611
+        },
+        {
+          "rank": 17,
+          "app_id": "340216",
+          "game_title": "Heredity: The Book of Swan",
+          "score": 3.928301589974744
+        },
+        {
+          "rank": 18,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 3.923581297770606
+        },
+        {
+          "rank": 19,
+          "app_id": "226501",
+          "game_title": "Dragonfire",
+          "score": 3.8993948337021496
+        },
+        {
+          "rank": 20,
+          "app_id": "264220",
+          "game_title": "Tainted Grail: The Fall of Avalon",
+          "score": 3.8966336397702825
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.061128630695748,
+        "sorting_seconds": 0.008123218998662196,
+        "total_seconds": 3.0692518496944103,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.3735690034231029
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.270559692886277
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.24126519692202042
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.2377898016171913
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.22428784782768205
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.21589938629370797
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.21057359267208567
+        },
+        {
+          "rank": 8,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.20514170703981885
+        },
+        {
+          "rank": 9,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20147154902614373
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.20061034022408783
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.20029719229761578
+        },
+        {
+          "rank": 12,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.19956243208591012
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.19733519059340293
+        },
+        {
+          "rank": 14,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.19514673033505503
+        },
+        {
+          "rank": 15,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.19404005989197004
+        },
+        {
+          "rank": 16,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.1937756000687555
+        },
+        {
+          "rank": 17,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.19182904547911014
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.18934203056237536
+        },
+        {
+          "rank": 19,
+          "app_id": "351077",
+          "game_title": "Call to Adventure: Epic Origins",
+          "score": 0.18642577735544946
+        },
+        {
+          "rank": 20,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.18626032639734819
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.693068443230004,
+        "sorting_seconds": 0.007444513001246378,
+        "total_seconds": 3.7005129562312504,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 2.0674848908025574
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 2.05792916838828
+        },
+        {
+          "rank": 3,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 2.006634411936159
+        },
+        {
+          "rank": 4,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 2.006634411936159
+        },
+        {
+          "rank": 5,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 1.9972017208141348
+        },
+        {
+          "rank": 6,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 1.971681774174437
+        },
+        {
+          "rank": 7,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 1.9456244840987944
+        },
+        {
+          "rank": 8,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 1.9383273710089253
+        },
+        {
+          "rank": 9,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 1.9383221247134774
+        },
+        {
+          "rank": 10,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 1.9151724670546728
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 1.9081353172475444
+        },
+        {
+          "rank": 12,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 1.901822918895968
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 1.8920228093958684
+        },
+        {
+          "rank": 14,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 1.885199672509966
+        },
+        {
+          "rank": 15,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 1.8672559550410084
+        },
+        {
+          "rank": 16,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 1.8666098394601058
+        },
+        {
+          "rank": 17,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 1.8520998154894506
+        },
+        {
+          "rank": 18,
+          "app_id": "420539",
+          "game_title": "Keystone: North America – Second Edition",
+          "score": 1.8366733339810604
+        },
+        {
+          "rank": 19,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 1.815567869173089
+        },
+        {
+          "rank": 20,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 1.807083712771055
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.752388358465396,
+        "sorting_seconds": 0.008718580997083336,
+        "total_seconds": 3.761106939462479,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.376052357889605
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.23955913461501743
+        },
+        {
+          "rank": 3,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.2204111554957779
+        },
+        {
+          "rank": 4,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.2153339114497414
+        },
+        {
+          "rank": 5,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.2129358231878979
+        },
+        {
+          "rank": 6,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.20999275762079062
+        },
+        {
+          "rank": 7,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.20881725882801122
+        },
+        {
+          "rank": 8,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.20083827639551755
+        },
+        {
+          "rank": 9,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.19946397797230536
+        },
+        {
+          "rank": 10,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.19776940975583182
+        },
+        {
+          "rank": 11,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.19441179299786873
+        },
+        {
+          "rank": 12,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.19313724603195126
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.1906513897513073
+        },
+        {
+          "rank": 14,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.1900576858213035
+        },
+        {
+          "rank": 15,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.19004632522428413
+        },
+        {
+          "rank": 16,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.18871309852018114
+        },
+        {
+          "rank": 17,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.18380432270892688
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.1836284068593361
+        },
+        {
+          "rank": 19,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.1811881981435417
+        },
+        {
+          "rank": 20,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.1801613813621555
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.693578677426558,
+        "sorting_seconds": 0.007783145003486425,
+        "total_seconds": 3.7013618224300444,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 4.12257662337881
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 4.113026003915173
+        },
+        {
+          "rank": 3,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 4.006185851045606
+        },
+        {
+          "rank": 4,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 4.006185851045606
+        },
+        {
+          "rank": 5,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 3.9967583010286933
+        },
+        {
+          "rank": 6,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 3.9327782065460113
+        },
+        {
+          "rank": 7,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 3.895193001064901
+        },
+        {
+          "rank": 8,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 3.882337261592278
+        },
+        {
+          "rank": 9,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 3.8753958672033044
+        },
+        {
+          "rank": 10,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 3.8314134317971953
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 3.816802020960968
+        },
+        {
+          "rank": 12,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 3.8013992176956246
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 3.7804896020021137
+        },
+        {
+          "rank": 14,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 3.7736703242148475
+        },
+        {
+          "rank": 15,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 3.73047560521353
+        },
+        {
+          "rank": 16,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 3.7298298810504606
+        },
+        {
+          "rank": 17,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 3.697839659061171
+        },
+        {
+          "rank": 18,
+          "app_id": "420539",
+          "game_title": "Keystone: North America – Second Edition",
+          "score": 3.6695968533633443
+        },
+        {
+          "rank": 19,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 3.6276629242145138
+        },
+        {
+          "rank": 20,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 3.6066792397995244
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.7945073239970952,
+        "sorting_seconds": 0.007696253000176512,
+        "total_seconds": 3.8022035769972717,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.4338575466984558
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.28576924820511085
+        },
+        {
+          "rank": 3,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.2829660794939298
+        },
+        {
+          "rank": 4,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.2690225657094474
+        },
+        {
+          "rank": 5,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.2648085906401425
+        },
+        {
+          "rank": 6,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.2605318258994165
+        },
+        {
+          "rank": 7,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.2556285015455181
+        },
+        {
+          "rank": 8,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.25423870859340286
+        },
+        {
+          "rank": 9,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.24952807674516914
+        },
+        {
+          "rank": 10,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.24917323211876485
+        },
+        {
+          "rank": 11,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.2471645478571394
+        },
+        {
+          "rank": 12,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.24681748317608315
+        },
+        {
+          "rank": 13,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.24624800048843276
+        },
+        {
+          "rank": 14,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.24595497642124609
+        },
+        {
+          "rank": 15,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.24291813010754432
+        },
+        {
+          "rank": 16,
+          "app_id": "458896",
+          "game_title": "Al-Kahuf",
+          "score": 0.23937126607526782
+        },
+        {
+          "rank": 17,
+          "app_id": "33950",
+          "game_title": "Solo Tower Hack",
+          "score": 0.2375203289098225
+        },
+        {
+          "rank": 18,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.23747652174554354
+        },
+        {
+          "rank": 19,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.23679861360685794
+        },
+        {
+          "rank": 20,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.23620480800689148
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.797833196760621,
+        "sorting_seconds": 0.037533131006057374,
+        "total_seconds": 3.8353663277666783,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 1.9743126219473013
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 1.9636218156734833
+        },
+        {
+          "rank": 3,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 1.915405116486276
+        },
+        {
+          "rank": 4,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 1.915405116486276
+        },
+        {
+          "rank": 5,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 1.9048746089869546
+        },
+        {
+          "rank": 6,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 1.8826055897392697
+        },
+        {
+          "rank": 7,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 1.8554036970289776
+        },
+        {
+          "rank": 8,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 1.8492945549323965
+        },
+        {
+          "rank": 9,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 1.8481508590661535
+        },
+        {
+          "rank": 10,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 1.8268063662858134
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 1.8202032309912006
+        },
+        {
+          "rank": 12,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 1.8146315393310155
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 1.805461873505474
+        },
+        {
+          "rank": 14,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 1.7978752292793794
+        },
+        {
+          "rank": 15,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 1.7819196195818408
+        },
+        {
+          "rank": 16,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 1.7812068708868858
+        },
+        {
+          "rank": 17,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 1.7678579530048903
+        },
+        {
+          "rank": 18,
+          "app_id": "420539",
+          "game_title": "Keystone: North America – Second Edition",
+          "score": 1.7526996275464028
+        },
+        {
+          "rank": 19,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 1.7325395604356122
+        },
+        {
+          "rank": 20,
+          "app_id": "55690",
+          "game_title": "Kingdom Death: Monster",
+          "score": 1.7250715841303168
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.8594100570626324,
+        "sorting_seconds": 0.007377818998065777,
+        "total_seconds": 3.866787876060698,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.3658703903716599
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.23294857242957379
+        },
+        {
+          "rank": 3,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.21257917582114355
+        },
+        {
+          "rank": 4,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.20827989233878277
+        },
+        {
+          "rank": 5,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20594015584618164
+        },
+        {
+          "rank": 6,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.20381395941309083
+        },
+        {
+          "rank": 7,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.20218848094814879
+        },
+        {
+          "rank": 8,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.19398991197222876
+        },
+        {
+          "rank": 9,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.1932278700898678
+        },
+        {
+          "rank": 10,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.19138926219598096
+        },
+        {
+          "rank": 11,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.1884223056493987
+        },
+        {
+          "rank": 12,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.18574412087966063
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.18553978212809885
+        },
+        {
+          "rank": 14,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.18379801685399394
+        },
+        {
+          "rank": 15,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.18313705640682518
+        },
+        {
+          "rank": 16,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.182064324571524
+        },
+        {
+          "rank": 17,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.17742171610979268
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.17666076560370583
+        },
+        {
+          "rank": 19,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.17488397745229414
+        },
+        {
+          "rank": 20,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.17377350194671398
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9332522546174005,
+        "sorting_seconds": 0.007983098999829963,
+        "total_seconds": 2.9412353536172304,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "145599",
+          "game_title": "Journey: Wrath of Demons",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 2,
+          "app_id": "146791",
+          "game_title": "Shadows of Brimstone: City of the Ancients",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 3,
+          "app_id": "149241",
+          "game_title": "Assault on Doomrock",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 4,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 5,
+          "app_id": "160081",
+          "game_title": "Dungeon Saga: Dwarf King's Quest",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 6,
+          "app_id": "164153",
+          "game_title": "Star Wars: Imperial Assault",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 7,
+          "app_id": "171356",
+          "game_title": "Argonauts",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 8,
+          "app_id": "174430",
+          "game_title": "Gloomhaven",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 9,
+          "app_id": "1758",
+          "game_title": "Advanced Heroquest",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 10,
+          "app_id": "176189",
+          "game_title": "Zombicide: Black Plague",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 11,
+          "app_id": "177079",
+          "game_title": "Die Legenden von Andor: Chada &amp; Thorn",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 12,
+          "app_id": "177515",
+          "game_title": "SEAL Team Flix",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 13,
+          "app_id": "180263",
+          "game_title": "The 7th Continent",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 14,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 15,
+          "app_id": "1827",
+          "game_title": "Chainsaw Warrior",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 16,
+          "app_id": "188920",
+          "game_title": "This War of Mine: The Board Game",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 17,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 18,
+          "app_id": "192455",
+          "game_title": "First Martians: Adventures on the Red Planet",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 19,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 3.000529004643263
+        },
+        {
+          "rank": 20,
+          "app_id": "198832",
+          "game_title": "Legends Untold: Weeping Caves Novice Set",
+          "score": 3.000529004643263
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.9759693367086584,
+        "sorting_seconds": 0.008401037004659884,
+        "total_seconds": 2.9843703737133183,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.3386421044740636
+        },
+        {
+          "rank": 2,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.24687466328778013
+        },
+        {
+          "rank": 3,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.21969260063548604
+        },
+        {
+          "rank": 4,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.21695542564011597
+        },
+        {
+          "rank": 5,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.19261423413640666
+        },
+        {
+          "rank": 6,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.19055093637456963
+        },
+        {
+          "rank": 7,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.1895648582792605
+        },
+        {
+          "rank": 8,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.18876171075029874
+        },
+        {
+          "rank": 9,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.18699040426079364
+        },
+        {
+          "rank": 10,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.1869692326088334
+        },
+        {
+          "rank": 11,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.18549840373319526
+        },
+        {
+          "rank": 12,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.1848979065414193
+        },
+        {
+          "rank": 13,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.18241260172534424
+        },
+        {
+          "rank": 14,
+          "app_id": "349161",
+          "game_title": "Captains' War",
+          "score": 0.18092224771556945
+        },
+        {
+          "rank": 15,
+          "app_id": "359066",
+          "game_title": "Warhammer Quest: Lost Relics",
+          "score": 0.1807374188217261
+        },
+        {
+          "rank": 16,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 0.17367578269302614
+        },
+        {
+          "rank": 17,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.17320814686586458
+        },
+        {
+          "rank": 18,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.1720474971049465
+        },
+        {
+          "rank": 19,
+          "app_id": "311731",
+          "game_title": "Freedom Five: A Sentinel Comics Board Game",
+          "score": 0.17200303756924268
+        },
+        {
+          "rank": 20,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.1718723591305177
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.958606760017574,
+        "sorting_seconds": 0.006710755013045855,
+        "total_seconds": 2.9653175150306197,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "145599",
+          "game_title": "Journey: Wrath of Demons",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 2,
+          "app_id": "146791",
+          "game_title": "Shadows of Brimstone: City of the Ancients",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 3,
+          "app_id": "149241",
+          "game_title": "Assault on Doomrock",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 4,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 5,
+          "app_id": "160081",
+          "game_title": "Dungeon Saga: Dwarf King's Quest",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 6,
+          "app_id": "164153",
+          "game_title": "Star Wars: Imperial Assault",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 7,
+          "app_id": "171356",
+          "game_title": "Argonauts",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 8,
+          "app_id": "174430",
+          "game_title": "Gloomhaven",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 9,
+          "app_id": "1758",
+          "game_title": "Advanced Heroquest",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 10,
+          "app_id": "176189",
+          "game_title": "Zombicide: Black Plague",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 11,
+          "app_id": "177079",
+          "game_title": "Die Legenden von Andor: Chada &amp; Thorn",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 12,
+          "app_id": "177515",
+          "game_title": "SEAL Team Flix",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 13,
+          "app_id": "180263",
+          "game_title": "The 7th Continent",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 14,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 15,
+          "app_id": "1827",
+          "game_title": "Chainsaw Warrior",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 16,
+          "app_id": "188920",
+          "game_title": "This War of Mine: The Board Game",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 17,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 18,
+          "app_id": "192455",
+          "game_title": "First Martians: Adventures on the Red Planet",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 19,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 5.999861166022597
+        },
+        {
+          "rank": 20,
+          "app_id": "198832",
+          "game_title": "Legends Untold: Weeping Caves Novice Set",
+          "score": 5.999861166022597
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.0412292391993105,
+        "sorting_seconds": 0.009379504001117311,
+        "total_seconds": 3.050608743200428,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.39510726770840565
+        },
+        {
+          "rank": 2,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.3130094991888817
+        },
+        {
+          "rank": 3,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.2715865447311028
+        },
+        {
+          "rank": 4,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.2638227552547747
+        },
+        {
+          "rank": 5,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.24979022389512573
+        },
+        {
+          "rank": 6,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.24637494714712743
+        },
+        {
+          "rank": 7,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.24515577256529264
+        },
+        {
+          "rank": 8,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.24284911257053776
+        },
+        {
+          "rank": 9,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.24162238926686658
+        },
+        {
+          "rank": 10,
+          "app_id": "363086",
+          "game_title": "The Legends of Andor: The Eternal Frost",
+          "score": 0.23853990083212234
+        },
+        {
+          "rank": 11,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.23720007336643076
+        },
+        {
+          "rank": 12,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.23576642474597015
+        },
+        {
+          "rank": 13,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.23284047245043213
+        },
+        {
+          "rank": 14,
+          "app_id": "359066",
+          "game_title": "Warhammer Quest: Lost Relics",
+          "score": 0.23165235541295132
+        },
+        {
+          "rank": 15,
+          "app_id": "458896",
+          "game_title": "Al-Kahuf",
+          "score": 0.23137693998231088
+        },
+        {
+          "rank": 16,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.23039133788856364
+        },
+        {
+          "rank": 17,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.22920685546392006
+        },
+        {
+          "rank": 18,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 0.22490912568835292
+        },
+        {
+          "rank": 19,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.22295351292525237
+        },
+        {
+          "rank": 20,
+          "app_id": "456440",
+          "game_title": "Cozy Stickerville",
+          "score": 0.22077792379705619
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.0613104079675395,
+        "sorting_seconds": 0.006737824995070696,
+        "total_seconds": 3.06804823296261,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "145599",
+          "game_title": "Journey: Wrath of Demons",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 2,
+          "app_id": "146791",
+          "game_title": "Shadows of Brimstone: City of the Ancients",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 3,
+          "app_id": "149241",
+          "game_title": "Assault on Doomrock",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 4,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 5,
+          "app_id": "160081",
+          "game_title": "Dungeon Saga: Dwarf King's Quest",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 6,
+          "app_id": "164153",
+          "game_title": "Star Wars: Imperial Assault",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 7,
+          "app_id": "171356",
+          "game_title": "Argonauts",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 8,
+          "app_id": "174430",
+          "game_title": "Gloomhaven",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 9,
+          "app_id": "1758",
+          "game_title": "Advanced Heroquest",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 10,
+          "app_id": "176189",
+          "game_title": "Zombicide: Black Plague",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 11,
+          "app_id": "177079",
+          "game_title": "Die Legenden von Andor: Chada &amp; Thorn",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 12,
+          "app_id": "177515",
+          "game_title": "SEAL Team Flix",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 13,
+          "app_id": "180263",
+          "game_title": "The 7th Continent",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 14,
+          "app_id": "181521",
+          "game_title": "Warhammer Quest: The Adventure Card Game",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 15,
+          "app_id": "1827",
+          "game_title": "Chainsaw Warrior",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 16,
+          "app_id": "188920",
+          "game_title": "This War of Mine: The Board Game",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 17,
+          "app_id": "192135",
+          "game_title": "Too Many Bones",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 18,
+          "app_id": "192455",
+          "game_title": "First Martians: Adventures on the Red Planet",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 19,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 2.8625594303131727
+        },
+        {
+          "rank": 20,
+          "app_id": "198832",
+          "game_title": "Legends Untold: Weeping Caves Novice Set",
+          "score": 2.8625594303131727
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.1205274018575437,
+        "sorting_seconds": 0.007545643995399587,
+        "total_seconds": 3.1280730458529433,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.32923791848991424
+        },
+        {
+          "rank": 2,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.23849731327174653
+        },
+        {
+          "rank": 3,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.21361158792516863
+        },
+        {
+          "rank": 4,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20974140608150646
+        },
+        {
+          "rank": 5,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.186595425844851
+        },
+        {
+          "rank": 6,
+          "app_id": "255360",
+          "game_title": "Bargain Basement Bathysphere",
+          "score": 0.18381182166176135
+        },
+        {
+          "rank": 7,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.1834690187276996
+        },
+        {
+          "rank": 8,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.18191970858997744
+        },
+        {
+          "rank": 9,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.18072984767701916
+        },
+        {
+          "rank": 10,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.18040047996556874
+        },
+        {
+          "rank": 11,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.17980155044332513
+        },
+        {
+          "rank": 12,
+          "app_id": "201861",
+          "game_title": "The Shared Dream",
+          "score": 0.17847279962907148
+        },
+        {
+          "rank": 13,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.17626955880884676
+        },
+        {
+          "rank": 14,
+          "app_id": "349161",
+          "game_title": "Captains' War",
+          "score": 0.17553694879891157
+        },
+        {
+          "rank": 15,
+          "app_id": "359066",
+          "game_title": "Warhammer Quest: Lost Relics",
+          "score": 0.17436951799048053
+        },
+        {
+          "rank": 16,
+          "app_id": "436759",
+          "game_title": "Massive Darkness: Dungeons of Shadowreach",
+          "score": 0.16731529749230234
+        },
+        {
+          "rank": 17,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.1672156206503032
+        },
+        {
+          "rank": 18,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.1664940966892319
+        },
+        {
+          "rank": 19,
+          "app_id": "311731",
+          "game_title": "Freedom Five: A Sentinel Comics Board Game",
+          "score": 0.16590892364740828
+        },
+        {
+          "rank": 20,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.16522567357923656
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.433735894403071,
+        "sorting_seconds": 0.007976295004482381,
+        "total_seconds": 3.4417121894075535,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 3.926154739625333
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 3.8827257154639785
+        },
+        {
+          "rank": 3,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 3.8039675702095357
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 3.774695072295507
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 3.720287495242817
+        },
+        {
+          "rank": 6,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 3.6394875214505005
+        },
+        {
+          "rank": 7,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 3.5948733856295236
+        },
+        {
+          "rank": 8,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 3.5885361170023913
+        },
+        {
+          "rank": 9,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 3.5590257147561895
+        },
+        {
+          "rank": 10,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 3.5401958977730352
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 3.5211786314866638
+        },
+        {
+          "rank": 12,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 3.492846753448937
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 3.466076480357123
+        },
+        {
+          "rank": 14,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 3.442400606608663
+        },
+        {
+          "rank": 15,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 3.4418516524445777
+        },
+        {
+          "rank": 16,
+          "app_id": "415776",
+          "game_title": "Kingdom Legacy: Feudal Kingdom",
+          "score": 3.441767737552816
+        },
+        {
+          "rank": 17,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 3.4140698606466113
+        },
+        {
+          "rank": 18,
+          "app_id": "408724",
+          "game_title": "Fractal: Beyond the Void",
+          "score": 3.413515582192205
+        },
+        {
+          "rank": 19,
+          "app_id": "283317",
+          "game_title": "The 7th Continent: Classic Edition",
+          "score": 3.4127264281407106
+        },
+        {
+          "rank": 20,
+          "app_id": "429033",
+          "game_title": "Bardsung: Tale of the Forsaken Glade",
+          "score": 3.408164010770834
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.527023323069443,
+        "sorting_seconds": 0.007721700007095933,
+        "total_seconds": 3.534745023076539,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.38378173358243717
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.27811462906707807
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.2491291508107204
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.24533475982583566
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.23170332459438583
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.22338882080335232
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.21737367856983938
+        },
+        {
+          "rank": 8,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.21128042416545612
+        },
+        {
+          "rank": 9,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20826893694260856
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.20769124740870454
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.20742435586140184
+        },
+        {
+          "rank": 12,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.20694151957615592
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.2024916722839376
+        },
+        {
+          "rank": 14,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.2015022792594906
+        },
+        {
+          "rank": 15,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.20148591605511199
+        },
+        {
+          "rank": 16,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.19997567684021444
+        },
+        {
+          "rank": 17,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.1994607373676843
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.1967439208520762
+        },
+        {
+          "rank": 19,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.1932042410743595
+        },
+        {
+          "rank": 20,
+          "app_id": "351077",
+          "game_title": "Call to Adventure: Epic Origins",
+          "score": 0.1929159566290506
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.4825180238112807,
+        "sorting_seconds": 0.007188457006122917,
+        "total_seconds": 3.4897064808174036,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 7.838281918837422
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 7.760052349001845
+        },
+        {
+          "rank": 3,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 7.56885646983012
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 7.512463341528408
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 7.45071574138373
+        },
+        {
+          "rank": 6,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 7.300737202631848
+        },
+        {
+          "rank": 7,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 7.203352720685533
+        },
+        {
+          "rank": 8,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 7.16636320398861
+        },
+        {
+          "rank": 9,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 7.086387370563941
+        },
+        {
+          "rank": 10,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 7.067083360722979
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 7.051434560648982
+        },
+        {
+          "rank": 12,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 6.960484104610921
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 6.926974564896252
+        },
+        {
+          "rank": 14,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 6.897430124353596
+        },
+        {
+          "rank": 15,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 6.895729524630803
+        },
+        {
+          "rank": 16,
+          "app_id": "415776",
+          "game_title": "Kingdom Legacy: Feudal Kingdom",
+          "score": 6.890829279099608
+        },
+        {
+          "rank": 17,
+          "app_id": "408724",
+          "game_title": "Fractal: Beyond the Void",
+          "score": 6.8190369938485915
+        },
+        {
+          "rank": 18,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 6.818577219561231
+        },
+        {
+          "rank": 19,
+          "app_id": "283317",
+          "game_title": "The 7th Continent: Classic Edition",
+          "score": 6.801829567147724
+        },
+        {
+          "rank": 20,
+          "app_id": "325555",
+          "game_title": "Cantaloop: Book 1 – Breaking into Prison",
+          "score": 6.792139819691505
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5633651438256493,
+        "sorting_seconds": 0.007823610008927062,
+        "total_seconds": 3.5711887538345763,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.4411803080046069
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.32992158710782804
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.30750379156577323
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.30418927004231644
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.28863869974184264
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.2814523172277414
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.2720509069529412
+        },
+        {
+          "rank": 8,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.26891969182273157
+        },
+        {
+          "rank": 9,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.2660366547532853
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.26497457006200775
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.2645107762609174
+        },
+        {
+          "rank": 12,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.26337042199506033
+        },
+        {
+          "rank": 13,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 0.2630258037687352
+        },
+        {
+          "rank": 14,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.2625049681406921
+        },
+        {
+          "rank": 15,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.25796163512259407
+        },
+        {
+          "rank": 16,
+          "app_id": "327077",
+          "game_title": "Cartaventura: Vinland",
+          "score": 0.2522713422652606
+        },
+        {
+          "rank": 17,
+          "app_id": "458896",
+          "game_title": "Al-Kahuf",
+          "score": 0.25143801382776143
+        },
+        {
+          "rank": 18,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.24983269221650883
+        },
+        {
+          "rank": 19,
+          "app_id": "454698",
+          "game_title": "Chronicles of Crime: Courtroom Justice",
+          "score": 0.24958144361809273
+        },
+        {
+          "rank": 20,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.24883018849758642
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5681766481284285,
+        "sorting_seconds": 0.007363081997027621,
+        "total_seconds": 3.575539730125456,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "341512",
+          "game_title": "In the Ashes",
+          "score": 3.747629424762673
+        },
+        {
+          "rank": 2,
+          "app_id": "425505",
+          "game_title": "Storyfold: Wildwoods",
+          "score": 3.7048034130636545
+        },
+        {
+          "rank": 3,
+          "app_id": "151007",
+          "game_title": "Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set",
+          "score": 3.635157666161364
+        },
+        {
+          "rank": 4,
+          "app_id": "371643",
+          "game_title": "Wander: LaCluck's Revenge",
+          "score": 3.606851771940625
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 3.5473587791179906
+        },
+        {
+          "rank": 6,
+          "app_id": "337864",
+          "game_title": "Five Parsecs From Home: Solo Adventure Wargaming",
+          "score": 3.468390139527726
+        },
+        {
+          "rank": 7,
+          "app_id": "313889",
+          "game_title": "Hoplomachus: Victorum",
+          "score": 3.427146956120432
+        },
+        {
+          "rank": 8,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 3.4250041276626098
+        },
+        {
+          "rank": 9,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 3.400241342264289
+        },
+        {
+          "rank": 10,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 3.3793230675635426
+        },
+        {
+          "rank": 11,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 3.3576284942460424
+        },
+        {
+          "rank": 12,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 3.3361197675433507
+        },
+        {
+          "rank": 13,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 3.3072661034666417
+        },
+        {
+          "rank": 14,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 3.282171958881565
+        },
+        {
+          "rank": 15,
+          "app_id": "415776",
+          "game_title": "Kingdom Legacy: Feudal Kingdom",
+          "score": 3.282110191453981
+        },
+        {
+          "rank": 16,
+          "app_id": "293207",
+          "game_title": "Eila and Something Shiny",
+          "score": 3.2811883808426052
+        },
+        {
+          "rank": 17,
+          "app_id": "283317",
+          "game_title": "The 7th Continent: Classic Edition",
+          "score": 3.2594266221673984
+        },
+        {
+          "rank": 18,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 3.2584087806851416
+        },
+        {
+          "rank": 19,
+          "app_id": "408724",
+          "game_title": "Fractal: Beyond the Void",
+          "score": 3.2575746007310595
+        },
+        {
+          "rank": 20,
+          "app_id": "429033",
+          "game_title": "Bardsung: Tale of the Forsaken Glade",
+          "score": 3.2557769118310618
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.6417888544965535,
+        "sorting_seconds": 0.006997280986979604,
+        "total_seconds": 3.648786135483533,
+        "documents_ranked": 4288
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.3735690034231029
+        },
+        {
+          "rank": 2,
+          "app_id": "378136",
+          "game_title": "Hero Realms Dungeons",
+          "score": 0.27055969288627696
+        },
+        {
+          "rank": 3,
+          "app_id": "389031",
+          "game_title": "Fighting Fantasy Adventures",
+          "score": 0.24126519692202045
+        },
+        {
+          "rank": 4,
+          "app_id": "451233",
+          "game_title": "The Witcher: Legacy",
+          "score": 0.23778980161719132
+        },
+        {
+          "rank": 5,
+          "app_id": "308493",
+          "game_title": "Relics of Rajavihara",
+          "score": 0.22428784782768207
+        },
+        {
+          "rank": 6,
+          "app_id": "329613",
+          "game_title": "Paper App Dungeon",
+          "score": 0.2158993862937079
+        },
+        {
+          "rank": 7,
+          "app_id": "438685",
+          "game_title": "Mundo Abierto: Elria",
+          "score": 0.21057359267208564
+        },
+        {
+          "rank": 8,
+          "app_id": "251420",
+          "game_title": "Choose Your Own Adventure: House of Danger",
+          "score": 0.20514170703981882
+        },
+        {
+          "rank": 9,
+          "app_id": "440058",
+          "game_title": "Tiny Epic Dungeons Adventures: Deluxe Edition",
+          "score": 0.20147154902614373
+        },
+        {
+          "rank": 10,
+          "app_id": "379005",
+          "game_title": "The Lord of the Rings Adventure Book Game",
+          "score": 0.20061034022408789
+        },
+        {
+          "rank": 11,
+          "app_id": "382894",
+          "game_title": "The Hunters A.D. 1492",
+          "score": 0.20029719229761583
+        },
+        {
+          "rank": 12,
+          "app_id": "319223",
+          "game_title": "Sleeping Gods: Primeval Peril",
+          "score": 0.19956243208591018
+        },
+        {
+          "rank": 13,
+          "app_id": "199357",
+          "game_title": "By Order of the Queen",
+          "score": 0.197335190593403
+        },
+        {
+          "rank": 14,
+          "app_id": "193715",
+          "game_title": "Dungeons of Infinity",
+          "score": 0.19514673033505509
+        },
+        {
+          "rank": 15,
+          "app_id": "371356",
+          "game_title": "Aventura Z: Vol 2 Heroes",
+          "score": 0.19404005989197004
+        },
+        {
+          "rank": 16,
+          "app_id": "297510",
+          "game_title": "Kingdoms Forlorn: Dragons, Devils and Kings",
+          "score": 0.19377560006875547
+        },
+        {
+          "rank": 17,
+          "app_id": "446319",
+          "game_title": "Quietbell",
+          "score": 0.19182904547911006
+        },
+        {
+          "rank": 18,
+          "app_id": "359758",
+          "game_title": "Five Leagues From The Borderlands: 3rd Edition",
+          "score": 0.1893420305623754
+        },
+        {
+          "rank": 19,
+          "app_id": "351077",
+          "game_title": "Call to Adventure: Epic Origins",
+          "score": 0.18642577735544946
+        },
+        {
+          "rank": 20,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.18626032639734824
+        }
+      ]
+    }
+  }
+}

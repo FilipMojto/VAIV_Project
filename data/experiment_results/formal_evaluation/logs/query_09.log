@@ -1,0 +1,688 @@
+
+Query: solo adventure campaign
+Processed terms: {'solo': 1, 'adventure': 1, 'campaign': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 4288
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 1.2314 seconds
+Document enrichment: 13.2790 seconds
+Complete ranking stage: 112.7272 seconds
+Total experiment: 113.9985 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_natural__idf_smoothed__norm_none: 2.8599 seconds (4288 documents)
+tf_logarithmic__idf_classic__norm_none: 2.8706 seconds (4288 documents)
+tf_natural__idf_smoothed__norm_euclidean: 2.9113 seconds (4288 documents)
+tf_logarithmic__idf_smoothed__norm_none: 2.9158 seconds (4288 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 2.9295 seconds (4288 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 3.8668 seconds (4288 documents)
+tf_maximum__idf_probabilistic__norm_none: 3.8354 seconds (4288 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 3.8022 seconds (4288 documents)
+tf_maximum__idf_classic__norm_euclidean: 3.7611 seconds (4288 documents)
+tf_maximum__idf_smoothed__norm_none: 3.7014 seconds (4288 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [20.419934] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [16.354599] 29294 — World of Warcraft: The Adventure Game
+  3. [14.155043] 341512 — In the Ashes
+  4. [13.330755] 133038 — Pathfinder Adventure Card Game: Rise of the Runelords – Base Set
+  5. [13.316541] 169416 — Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set
+  6. [12.351236] 268504 — Adventure Tactics: Domianne's Tower
+  7. [12.322807] 290636 — Sanctorvm: The Board Game
+  8. [12.256849] 371643 — Wander: LaCluck's Revenge
+  9. [12.214205] 234669 — Legacy of Dragonholt
+ 10. [11.681425] 354934 — Legacy of Yu
+ 11. [11.400147] 129294 — Campaign Trail
+ 12. [11.400147] 158237 — 1914: Glory's End / When Eagles Fight
+ 13. [11.400147] 65936 — The Blitzkrieg Legend: The Battle for France, 1940
+ 14. [11.305759] 191612 — Skies Above the Reich
+ 15. [11.286430] 363625 — Fateforge: Chronicles of Kaan
+ 16. [11.243787] 267813 — Adventure Games: The Dungeon
+ 17. [11.211372] 142889 — Enemy Coast Ahead: Operation Chastise – The Dambuster Raid
+ 18. [10.645048] 306735 — Under Falling Skies
+ 19. [10.363770] 298773 — Warmachine: Oblivion Campaign Set
+ 20. [10.363770] 626 — War and Peace
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.466828] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.449769] 389031 — Fighting Fantasy Adventures
+  3. [0.406363] 436055 — Чёрная книга (Black Book: The Board Game)
+  4. [0.403117] 267813 — Adventure Games: The Dungeon
+  5. [0.378415] 251420 — Choose Your Own Adventure: House of Danger
+  6. [0.370337] 354934 — Legacy of Yu
+  7. [0.364137] 308493 — Relics of Rajavihara
+  8. [0.359033] 379005 — The Lord of the Rings Adventure Book Game
+  9. [0.355612] 329613 — Paper App Dungeon
+ 10. [0.342902] 339789 — Welcome to the Moon
+ 11. [0.337353] 382894 — The Hunters A.D. 1492
+ 12. [0.328056] 451233 — The Witcher: Legacy
+ 13. [0.326213] 155068 — Arcadia Quest
+ 14. [0.324120] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+ 15. [0.320891] 268504 — Adventure Tactics: Domianne's Tower
+ 16. [0.314505] 296605 — Adventure of D (Second Edition)
+ 17. [0.312951] 252297 — OrcQuest WarPath
+ 18. [0.306717] 378136 — Hero Realms Dungeons
+ 19. [0.302786] 169416 — Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set
+ 20. [0.301951] 192135 — Too Many Bones
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [40.415257] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [32.350850] 29294 — World of Warcraft: The Adventure Game
+  3. [28.151842] 341512 — In the Ashes
+  4. [26.327684] 133038 — Pathfinder Adventure Card Game: Rise of the Runelords – Base Set
+  5. [26.313478] 169416 — Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set
+  6. [24.348373] 268504 — Adventure Tactics: Domianne's Tower
+  7. [24.319961] 290636 — Sanctorvm: The Board Game
+  8. [24.254038] 371643 — Wander: LaCluck's Revenge
+  9. [24.211420] 234669 — Legacy of Dragonholt
+ 10. [23.678928] 354934 — Legacy of Yu
+ 11. [22.397475] 129294 — Campaign Trail
+ 12. [22.397475] 158237 — 1914: Glory's End / When Eagles Fight
+ 13. [22.397475] 65936 — The Blitzkrieg Legend: The Battle for France, 1940
+ 14. [22.303140] 191612 — Skies Above the Reich
+ 15. [22.283827] 363625 — Fateforge: Chronicles of Kaan
+ 16. [22.241210] 267813 — Adventure Games: The Dungeon
+ 17. [22.208805] 142889 — Enemy Coast Ahead: Operation Chastise – The Dambuster Raid
+ 18. [21.642794] 306735 — Under Falling Skies
+ 19. [20.361341] 298773 — Warmachine: Oblivion Campaign Set
+ 20. [20.361341] 626 — War and Peace
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.503572] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.479845] 389031 — Fighting Fantasy Adventures
+  3. [0.453863] 436055 — Чёрная книга (Black Book: The Board Game)
+  4. [0.441425] 268504 — Adventure Tactics: Domianne's Tower
+  5. [0.436896] 354934 — Legacy of Yu
+  6. [0.419770] 308493 — Relics of Rajavihara
+  7. [0.411907] 251420 — Choose Your Own Adventure: House of Danger
+  8. [0.410091] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  9. [0.409258] 267813 — Adventure Games: The Dungeon
+ 10. [0.404349] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.402591] 329613 — Paper App Dungeon
+ 12. [0.395707] 451233 — The Witcher: Legacy
+ 13. [0.389721] 155068 — Arcadia Quest
+ 14. [0.389107] 382894 — The Hunters A.D. 1492
+ 15. [0.379763] 371643 — Wander: LaCluck's Revenge
+ 16. [0.375458] 339789 — Welcome to the Moon
+ 17. [0.374538] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 18. [0.364878] 296605 — Adventure of D (Second Edition)
+ 19. [0.352643] 169416 — Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set
+ 20. [0.347883] 267814 — Adventure Games: Monochrome Inc.
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [19.549185] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [15.660785] 29294 — World of Warcraft: The Adventure Game
+  3. [13.528715] 341512 — In the Ashes
+  4. [12.771429] 133038 — Pathfinder Adventure Card Game: Rise of the Runelords – Base Set
+  5. [12.755749] 169416 — Pathfinder Adventure Card Game: Wrath of the Righteous – Base Set
+  6. [11.839671] 268504 — Adventure Tactics: Domianne's Tower
+  7. [11.808310] 290636 — Sanctorvm: The Board Game
+  8. [11.734473] 371643 — Wander: LaCluck's Revenge
+  9. [11.687431] 234669 — Legacy of Dragonholt
+ 10. [11.092165] 354934 — Legacy of Yu
+ 11. [10.939275] 129294 — Campaign Trail
+ 12. [10.939275] 158237 — 1914: Glory's End / When Eagles Fight
+ 13. [10.939275] 65936 — The Blitzkrieg Legend: The Battle for France, 1940
+ 14. [10.834076] 191612 — Skies Above the Reich
+ 15. [10.813831] 363625 — Fateforge: Chronicles of Kaan
+ 16. [10.766790] 267813 — Adventure Games: The Dungeon
+ 17. [10.728877] 142889 — Enemy Coast Ahead: Operation Chastise – The Dambuster Raid
+ 18. [10.097685] 306735 — Under Falling Skies
+ 19. [9.944795] 298773 — Warmachine: Oblivion Campaign Set
+ 20. [9.944795] 626 — War and Peace
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.455157] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.440720] 389031 — Fighting Fantasy Adventures
+  3. [0.396571] 436055 — Чёрная книга (Black Book: The Board Game)
+  4. [0.395162] 267813 — Adventure Games: The Dungeon
+  5. [0.370498] 251420 — Choose Your Own Adventure: House of Danger
+  6. [0.357332] 354934 — Legacy of Yu
+  7. [0.354277] 308493 — Relics of Rajavihara
+  8. [0.348463] 379005 — The Lord of the Rings Adventure Book Game
+  9. [0.345844] 329613 — Paper App Dungeon
+ 10. [0.334626] 339789 — Welcome to the Moon
+ 11. [0.326994] 382894 — The Hunters A.D. 1492
+ 12. [0.317186] 451233 — The Witcher: Legacy
+ 13. [0.316919] 155068 — Arcadia Quest
+ 14. [0.314786] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+ 15. [0.309715] 268504 — Adventure Tactics: Domianne's Tower
+ 16. [0.305685] 252297 — OrcQuest WarPath
+ 17. [0.305306] 296605 — Adventure of D (Second Edition)
+ 18. [0.298791] 192135 — Too Many Bones
+ 19. [0.297614] 378136 — Hero Realms Dungeons
+ 20. [0.294302] 371356 — Aventura Z: Vol 2 Heroes
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [4.970891] 341512 — In the Ashes
+  2. [4.826646] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  3. [4.561629] 425505 — Storyfold: Wildwoods
+  4. [4.520322] 371643 — Wander: LaCluck's Revenge
+  5. [4.395753] 325494 — ISS Vanguard
+  6. [4.367339] 308493 — Relics of Rajavihara
+  7. [4.353221] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  8. [4.287900] 234669 — Legacy of Dragonholt
+  9. [4.266269] 378136 — Hero Realms Dungeons
+ 10. [4.252151] 420033 — Vantage
+ 11. [4.215759] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 12. [4.212621] 451233 — The Witcher: Legacy
+ 13. [4.211480] 325555 — Cantaloop: Book 1 – Breaking into Prison
+ 14. [4.187345] 313889 — Hoplomachus: Victorum
+ 15. [4.164433] 389031 — Fighting Fantasy Adventures
+ 16. [4.114689] 55690 — Kingdom Death: Monster
+ 17. [4.112186] 340216 — Heredity: The Book of Swan
+ 18. [4.107907] 379005 — The Lord of the Rings Adventure Book Game
+ 19. [4.086275] 226501 — Dragonfire
+ 20. [4.083772] 264220 — Tainted Grail: The Fall of Avalon
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.383782] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.278115] 378136 — Hero Realms Dungeons
+  3. [0.249129] 389031 — Fighting Fantasy Adventures
+  4. [0.245335] 451233 — The Witcher: Legacy
+  5. [0.231703] 308493 — Relics of Rajavihara
+  6. [0.223389] 329613 — Paper App Dungeon
+  7. [0.217374] 438685 — Mundo Abierto: Elria
+  8. [0.211280] 251420 — Choose Your Own Adventure: House of Danger
+  9. [0.208269] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 10. [0.207691] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.207424] 382894 — The Hunters A.D. 1492
+ 12. [0.206942] 319223 — Sleeping Gods: Primeval Peril
+ 13. [0.202492] 199357 — By Order of the Queen
+ 14. [0.201502] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 15. [0.201486] 193715 — Dungeons of Infinity
+ 16. [0.199976] 371356 — Aventura Z: Vol 2 Heroes
+ 17. [0.199461] 446319 — Quietbell
+ 18. [0.196744] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.193204] 454698 — Chronicles of Crime: Courtroom Justice
+ 20. [0.192916] 351077 — Call to Adventure: Epic Origins
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [9.924022] 341512 — In the Ashes
+  2. [9.603708] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  3. [9.116914] 425505 — Storyfold: Wildwoods
+  4. [8.996424] 371643 — Wander: LaCluck's Revenge
+  5. [8.774981] 325494 — ISS Vanguard
+  6. [8.746583] 308493 — Relics of Rajavihara
+  7. [8.732473] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  8. [8.542208] 234669 — Legacy of Dragonholt
+  9. [8.520589] 378136 — Hero Realms Dungeons
+ 10. [8.506479] 420033 — Vantage
+ 11. [8.418937] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 12. [8.414660] 325555 — Cantaloop: Book 1 – Breaking into Prison
+ 13. [8.390539] 313889 — Hoplomachus: Victorum
+ 14. [8.387763] 451233 — The Witcher: Legacy
+ 15. [8.339602] 389031 — Fighting Fantasy Adventures
+ 16. [8.192942] 55690 — Kingdom Death: Monster
+ 17. [8.190441] 340216 — Heredity: The Book of Swan
+ 18. [8.186165] 379005 — The Lord of the Rings Adventure Book Game
+ 19. [8.164545] 226501 — Dragonfire
+ 20. [8.162043] 264220 — Tainted Grail: The Fall of Avalon
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.441180] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.329922] 378136 — Hero Realms Dungeons
+  3. [0.307504] 389031 — Fighting Fantasy Adventures
+  4. [0.304189] 451233 — The Witcher: Legacy
+  5. [0.288639] 308493 — Relics of Rajavihara
+  6. [0.281452] 329613 — Paper App Dungeon
+  7. [0.272051] 438685 — Mundo Abierto: Elria
+  8. [0.268920] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+  9. [0.266037] 319223 — Sleeping Gods: Primeval Peril
+ 10. [0.264975] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.264511] 382894 — The Hunters A.D. 1492
+ 12. [0.263370] 446319 — Quietbell
+ 13. [0.263026] 425505 — Storyfold: Wildwoods
+ 14. [0.262505] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 15. [0.257962] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 16. [0.252271] 327077 — Cartaventura: Vinland
+ 17. [0.251438] 458896 — Al-Kahuf
+ 18. [0.249833] 251420 — Choose Your Own Adventure: House of Danger
+ 19. [0.249581] 454698 — Chronicles of Crime: Courtroom Justice
+ 20. [0.248830] 193715 — Dungeons of Infinity
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [4.744861] 341512 — In the Ashes
+  2. [4.612453] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  3. [4.352596] 425505 — Storyfold: Wildwoods
+  4. [4.319324] 371643 — Wander: LaCluck's Revenge
+  5. [4.196002] 325494 — ISS Vanguard
+  6. [4.164334] 308493 — Relics of Rajavihara
+  7. [4.148570] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  8. [4.095939] 234669 — Legacy of Dragonholt
+  9. [4.071753] 378136 — Hero Realms Dungeons
+ 10. [4.055989] 420033 — Vantage
+ 11. [4.024677] 451233 — The Witcher: Legacy
+ 12. [4.023644] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 13. [4.018924] 325555 — Cantaloop: Book 1 – Breaking into Prison
+ 14. [3.991976] 313889 — Hoplomachus: Victorum
+ 15. [3.971005] 389031 — Fighting Fantasy Adventures
+ 16. [3.931063] 55690 — Kingdom Death: Monster
+ 17. [3.928302] 340216 — Heredity: The Book of Swan
+ 18. [3.923581] 379005 — The Lord of the Rings Adventure Book Game
+ 19. [3.899395] 226501 — Dragonfire
+ 20. [3.896634] 264220 — Tainted Grail: The Fall of Avalon
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.373569] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.270560] 378136 — Hero Realms Dungeons
+  3. [0.241265] 389031 — Fighting Fantasy Adventures
+  4. [0.237790] 451233 — The Witcher: Legacy
+  5. [0.224288] 308493 — Relics of Rajavihara
+  6. [0.215899] 329613 — Paper App Dungeon
+  7. [0.210574] 438685 — Mundo Abierto: Elria
+  8. [0.205142] 251420 — Choose Your Own Adventure: House of Danger
+  9. [0.201472] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 10. [0.200610] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.200297] 382894 — The Hunters A.D. 1492
+ 12. [0.199562] 319223 — Sleeping Gods: Primeval Peril
+ 13. [0.197335] 199357 — By Order of the Queen
+ 14. [0.195147] 193715 — Dungeons of Infinity
+ 15. [0.194040] 371356 — Aventura Z: Vol 2 Heroes
+ 16. [0.193776] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 17. [0.191829] 446319 — Quietbell
+ 18. [0.189342] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.186426] 351077 — Call to Adventure: Epic Origins
+ 20. [0.186260] 436055 — Чёрная книга (Black Book: The Board Game)
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [2.067485] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [2.057929] 425505 — Storyfold: Wildwoods
+  3. [2.006634] 357956 — The Wizard of Oz Adventure Book Game
+  4. [2.006634] 371356 — Aventura Z: Vol 2 Heroes
+  5. [1.997202] 329613 — Paper App Dungeon
+  6. [1.971682] 371643 — Wander: LaCluck's Revenge
+  7. [1.945624] 308493 — Relics of Rajavihara
+  8. [1.938327] 181521 — Warhammer Quest: The Adventure Card Game
+  9. [1.938322] 313889 — Hoplomachus: Victorum
+ 10. [1.915172] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 11. [1.908135] 389031 — Fighting Fantasy Adventures
+ 12. [1.901823] 192135 — Too Many Bones
+ 13. [1.892023] 382894 — The Hunters A.D. 1492
+ 14. [1.885200] 293207 — Eila and Something Shiny
+ 15. [1.867256] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 16. [1.866610] 378136 — Hero Realms Dungeons
+ 17. [1.852100] 379005 — The Lord of the Rings Adventure Book Game
+ 18. [1.836673] 420539 — Keystone: North America – Second Edition
+ 19. [1.815568] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 20. [1.807084] 55690 — Kingdom Death: Monster
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.376052] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.239559] 378136 — Hero Realms Dungeons
+  3. [0.220411] 319223 — Sleeping Gods: Primeval Peril
+  4. [0.215334] 389031 — Fighting Fantasy Adventures
+  5. [0.212936] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  6. [0.209993] 251420 — Choose Your Own Adventure: House of Danger
+  7. [0.208817] 451233 — The Witcher: Legacy
+  8. [0.200838] 329613 — Paper App Dungeon
+  9. [0.199464] 438685 — Mundo Abierto: Elria
+ 10. [0.197769] 308493 — Relics of Rajavihara
+ 11. [0.194412] 371356 — Aventura Z: Vol 2 Heroes
+ 12. [0.193137] 446319 — Quietbell
+ 13. [0.190651] 199357 — By Order of the Queen
+ 14. [0.190058] 454698 — Chronicles of Crime: Courtroom Justice
+ 15. [0.190046] 193715 — Dungeons of Infinity
+ 16. [0.188713] 255360 — Bargain Basement Bathysphere
+ 17. [0.183804] 382894 — The Hunters A.D. 1492
+ 18. [0.183628] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.181188] 201861 — The Shared Dream
+ 20. [0.180161] 379005 — The Lord of the Rings Adventure Book Game
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [4.122577] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [4.113026] 425505 — Storyfold: Wildwoods
+  3. [4.006186] 357956 — The Wizard of Oz Adventure Book Game
+  4. [4.006186] 371356 — Aventura Z: Vol 2 Heroes
+  5. [3.996758] 329613 — Paper App Dungeon
+  6. [3.932778] 371643 — Wander: LaCluck's Revenge
+  7. [3.895193] 308493 — Relics of Rajavihara
+  8. [3.882337] 313889 — Hoplomachus: Victorum
+  9. [3.875396] 181521 — Warhammer Quest: The Adventure Card Game
+ 10. [3.831413] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 11. [3.816802] 389031 — Fighting Fantasy Adventures
+ 12. [3.801399] 192135 — Too Many Bones
+ 13. [3.780490] 382894 — The Hunters A.D. 1492
+ 14. [3.773670] 293207 — Eila and Something Shiny
+ 15. [3.730476] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 16. [3.729830] 378136 — Hero Realms Dungeons
+ 17. [3.697840] 379005 — The Lord of the Rings Adventure Book Game
+ 18. [3.669597] 420539 — Keystone: North America – Second Edition
+ 19. [3.627663] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 20. [3.606679] 55690 — Kingdom Death: Monster
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.433858] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.285769] 378136 — Hero Realms Dungeons
+  3. [0.282966] 319223 — Sleeping Gods: Primeval Peril
+  4. [0.269023] 389031 — Fighting Fantasy Adventures
+  5. [0.264809] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  6. [0.260532] 451233 — The Witcher: Legacy
+  7. [0.255629] 329613 — Paper App Dungeon
+  8. [0.254239] 446319 — Quietbell
+  9. [0.249528] 438685 — Mundo Abierto: Elria
+ 10. [0.249173] 251420 — Choose Your Own Adventure: House of Danger
+ 11. [0.247165] 255360 — Bargain Basement Bathysphere
+ 12. [0.246817] 308493 — Relics of Rajavihara
+ 13. [0.246248] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 14. [0.245955] 454698 — Chronicles of Crime: Courtroom Justice
+ 15. [0.242918] 371356 — Aventura Z: Vol 2 Heroes
+ 16. [0.239371] 458896 — Al-Kahuf
+ 17. [0.237520] 33950 — Solo Tower Hack
+ 18. [0.237477] 193715 — Dungeons of Infinity
+ 19. [0.236799] 201861 — The Shared Dream
+ 20. [0.236205] 382894 — The Hunters A.D. 1492
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [1.974313] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  2. [1.963622] 425505 — Storyfold: Wildwoods
+  3. [1.915405] 357956 — The Wizard of Oz Adventure Book Game
+  4. [1.915405] 371356 — Aventura Z: Vol 2 Heroes
+  5. [1.904875] 329613 — Paper App Dungeon
+  6. [1.882606] 371643 — Wander: LaCluck's Revenge
+  7. [1.855404] 308493 — Relics of Rajavihara
+  8. [1.849295] 181521 — Warhammer Quest: The Adventure Card Game
+  9. [1.848151] 313889 — Hoplomachus: Victorum
+ 10. [1.826806] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 11. [1.820203] 389031 — Fighting Fantasy Adventures
+ 12. [1.814632] 192135 — Too Many Bones
+ 13. [1.805462] 382894 — The Hunters A.D. 1492
+ 14. [1.797875] 293207 — Eila and Something Shiny
+ 15. [1.781920] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 16. [1.781207] 378136 — Hero Realms Dungeons
+ 17. [1.767858] 379005 — The Lord of the Rings Adventure Book Game
+ 18. [1.752700] 420539 — Keystone: North America – Second Edition
+ 19. [1.732540] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 20. [1.725072] 55690 — Kingdom Death: Monster
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.365870] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.232949] 378136 — Hero Realms Dungeons
+  3. [0.212579] 319223 — Sleeping Gods: Primeval Peril
+  4. [0.208280] 389031 — Fighting Fantasy Adventures
+  5. [0.205940] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  6. [0.203814] 251420 — Choose Your Own Adventure: House of Danger
+  7. [0.202188] 451233 — The Witcher: Legacy
+  8. [0.193990] 329613 — Paper App Dungeon
+  9. [0.193228] 438685 — Mundo Abierto: Elria
+ 10. [0.191389] 308493 — Relics of Rajavihara
+ 11. [0.188422] 371356 — Aventura Z: Vol 2 Heroes
+ 12. [0.185744] 446319 — Quietbell
+ 13. [0.185540] 199357 — By Order of the Queen
+ 14. [0.183798] 193715 — Dungeons of Infinity
+ 15. [0.183137] 454698 — Chronicles of Crime: Courtroom Justice
+ 16. [0.182064] 255360 — Bargain Basement Bathysphere
+ 17. [0.177422] 382894 — The Hunters A.D. 1492
+ 18. [0.176661] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.174884] 201861 — The Shared Dream
+ 20. [0.173774] 379005 — The Lord of the Rings Adventure Book Game
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [3.000529] 145599 — Journey: Wrath of Demons
+  2. [3.000529] 146791 — Shadows of Brimstone: City of the Ancients
+  3. [3.000529] 149241 — Assault on Doomrock
+  4. [3.000529] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  5. [3.000529] 160081 — Dungeon Saga: Dwarf King's Quest
+  6. [3.000529] 164153 — Star Wars: Imperial Assault
+  7. [3.000529] 171356 — Argonauts
+  8. [3.000529] 174430 — Gloomhaven
+  9. [3.000529] 1758 — Advanced Heroquest
+ 10. [3.000529] 176189 — Zombicide: Black Plague
+ 11. [3.000529] 177079 — Die Legenden von Andor: Chada &amp; Thorn
+ 12. [3.000529] 177515 — SEAL Team Flix
+ 13. [3.000529] 180263 — The 7th Continent
+ 14. [3.000529] 181521 — Warhammer Quest: The Adventure Card Game
+ 15. [3.000529] 1827 — Chainsaw Warrior
+ 16. [3.000529] 188920 — This War of Mine: The Board Game
+ 17. [3.000529] 192135 — Too Many Bones
+ 18. [3.000529] 192455 — First Martians: Adventures on the Red Planet
+ 19. [3.000529] 193715 — Dungeons of Infinity
+ 20. [3.000529] 198832 — Legends Untold: Weeping Caves Novice Set
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.338642] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.246875] 319223 — Sleeping Gods: Primeval Peril
+  3. [0.219693] 378136 — Hero Realms Dungeons
+  4. [0.216955] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  5. [0.192614] 438685 — Mundo Abierto: Elria
+  6. [0.190551] 255360 — Bargain Basement Bathysphere
+  7. [0.189565] 451233 — The Witcher: Legacy
+  8. [0.188762] 454698 — Chronicles of Crime: Courtroom Justice
+  9. [0.186990] 389031 — Fighting Fantasy Adventures
+ 10. [0.186969] 446319 — Quietbell
+ 11. [0.185498] 199357 — By Order of the Queen
+ 12. [0.184898] 201861 — The Shared Dream
+ 13. [0.182413] 193715 — Dungeons of Infinity
+ 14. [0.180922] 349161 — Captains' War
+ 15. [0.180737] 359066 — Warhammer Quest: Lost Relics
+ 16. [0.173676] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 17. [0.173208] 329613 — Paper App Dungeon
+ 18. [0.172047] 308493 — Relics of Rajavihara
+ 19. [0.172003] 311731 — Freedom Five: A Sentinel Comics Board Game
+ 20. [0.171872] 359758 — Five Leagues From The Borderlands: 3rd Edition
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [5.999861] 145599 — Journey: Wrath of Demons
+  2. [5.999861] 146791 — Shadows of Brimstone: City of the Ancients
+  3. [5.999861] 149241 — Assault on Doomrock
+  4. [5.999861] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  5. [5.999861] 160081 — Dungeon Saga: Dwarf King's Quest
+  6. [5.999861] 164153 — Star Wars: Imperial Assault
+  7. [5.999861] 171356 — Argonauts
+  8. [5.999861] 174430 — Gloomhaven
+  9. [5.999861] 1758 — Advanced Heroquest
+ 10. [5.999861] 176189 — Zombicide: Black Plague
+ 11. [5.999861] 177079 — Die Legenden von Andor: Chada &amp; Thorn
+ 12. [5.999861] 177515 — SEAL Team Flix
+ 13. [5.999861] 180263 — The 7th Continent
+ 14. [5.999861] 181521 — Warhammer Quest: The Adventure Card Game
+ 15. [5.999861] 1827 — Chainsaw Warrior
+ 16. [5.999861] 188920 — This War of Mine: The Board Game
+ 17. [5.999861] 192135 — Too Many Bones
+ 18. [5.999861] 192455 — First Martians: Adventures on the Red Planet
+ 19. [5.999861] 193715 — Dungeons of Infinity
+ 20. [5.999861] 198832 — Legends Untold: Weeping Caves Novice Set
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.395107] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.313009] 319223 — Sleeping Gods: Primeval Peril
+  3. [0.271587] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  4. [0.263823] 378136 — Hero Realms Dungeons
+  5. [0.249790] 255360 — Bargain Basement Bathysphere
+  6. [0.246375] 446319 — Quietbell
+  7. [0.245156] 454698 — Chronicles of Crime: Courtroom Justice
+  8. [0.242849] 201861 — The Shared Dream
+  9. [0.241622] 438685 — Mundo Abierto: Elria
+ 10. [0.238540] 363086 — The Legends of Andor: The Eternal Frost
+ 11. [0.237200] 451233 — The Witcher: Legacy
+ 12. [0.235766] 389031 — Fighting Fantasy Adventures
+ 13. [0.232840] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 14. [0.231652] 359066 — Warhammer Quest: Lost Relics
+ 15. [0.231377] 458896 — Al-Kahuf
+ 16. [0.230391] 193715 — Dungeons of Infinity
+ 17. [0.229207] 199357 — By Order of the Queen
+ 18. [0.224909] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 19. [0.222954] 329613 — Paper App Dungeon
+ 20. [0.220778] 456440 — Cozy Stickerville
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [2.862559] 145599 — Journey: Wrath of Demons
+  2. [2.862559] 146791 — Shadows of Brimstone: City of the Ancients
+  3. [2.862559] 149241 — Assault on Doomrock
+  4. [2.862559] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  5. [2.862559] 160081 — Dungeon Saga: Dwarf King's Quest
+  6. [2.862559] 164153 — Star Wars: Imperial Assault
+  7. [2.862559] 171356 — Argonauts
+  8. [2.862559] 174430 — Gloomhaven
+  9. [2.862559] 1758 — Advanced Heroquest
+ 10. [2.862559] 176189 — Zombicide: Black Plague
+ 11. [2.862559] 177079 — Die Legenden von Andor: Chada &amp; Thorn
+ 12. [2.862559] 177515 — SEAL Team Flix
+ 13. [2.862559] 180263 — The 7th Continent
+ 14. [2.862559] 181521 — Warhammer Quest: The Adventure Card Game
+ 15. [2.862559] 1827 — Chainsaw Warrior
+ 16. [2.862559] 188920 — This War of Mine: The Board Game
+ 17. [2.862559] 192135 — Too Many Bones
+ 18. [2.862559] 192455 — First Martians: Adventures on the Red Planet
+ 19. [2.862559] 193715 — Dungeons of Infinity
+ 20. [2.862559] 198832 — Legends Untold: Weeping Caves Novice Set
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.329238] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.238497] 319223 — Sleeping Gods: Primeval Peril
+  3. [0.213612] 378136 — Hero Realms Dungeons
+  4. [0.209741] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+  5. [0.186595] 438685 — Mundo Abierto: Elria
+  6. [0.183812] 255360 — Bargain Basement Bathysphere
+  7. [0.183469] 451233 — The Witcher: Legacy
+  8. [0.181920] 454698 — Chronicles of Crime: Courtroom Justice
+  9. [0.180730] 389031 — Fighting Fantasy Adventures
+ 10. [0.180400] 199357 — By Order of the Queen
+ 11. [0.179802] 446319 — Quietbell
+ 12. [0.178473] 201861 — The Shared Dream
+ 13. [0.176270] 193715 — Dungeons of Infinity
+ 14. [0.175537] 349161 — Captains' War
+ 15. [0.174370] 359066 — Warhammer Quest: Lost Relics
+ 16. [0.167315] 436759 — Massive Darkness: Dungeons of Shadowreach
+ 17. [0.167216] 329613 — Paper App Dungeon
+ 18. [0.166494] 308493 — Relics of Rajavihara
+ 19. [0.165909] 311731 — Freedom Five: A Sentinel Comics Board Game
+ 20. [0.165226] 359758 — Five Leagues From The Borderlands: 3rd Edition
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [3.926155] 341512 — In the Ashes
+  2. [3.882726] 425505 — Storyfold: Wildwoods
+  3. [3.803968] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  4. [3.774695] 371643 — Wander: LaCluck's Revenge
+  5. [3.720287] 308493 — Relics of Rajavihara
+  6. [3.639488] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  7. [3.594873] 313889 — Hoplomachus: Victorum
+  8. [3.588536] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+  9. [3.559026] 451233 — The Witcher: Legacy
+ 10. [3.540196] 325494 — ISS Vanguard
+ 11. [3.521179] 389031 — Fighting Fantasy Adventures
+ 12. [3.492847] 379005 — The Lord of the Rings Adventure Book Game
+ 13. [3.466076] 382894 — The Hunters A.D. 1492
+ 14. [3.442401] 329613 — Paper App Dungeon
+ 15. [3.441852] 293207 — Eila and Something Shiny
+ 16. [3.441768] 415776 — Kingdom Legacy: Feudal Kingdom
+ 17. [3.414070] 378136 — Hero Realms Dungeons
+ 18. [3.413516] 408724 — Fractal: Beyond the Void
+ 19. [3.412726] 283317 — The 7th Continent: Classic Edition
+ 20. [3.408164] 429033 — Bardsung: Tale of the Forsaken Glade
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.383782] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.278115] 378136 — Hero Realms Dungeons
+  3. [0.249129] 389031 — Fighting Fantasy Adventures
+  4. [0.245335] 451233 — The Witcher: Legacy
+  5. [0.231703] 308493 — Relics of Rajavihara
+  6. [0.223389] 329613 — Paper App Dungeon
+  7. [0.217374] 438685 — Mundo Abierto: Elria
+  8. [0.211280] 251420 — Choose Your Own Adventure: House of Danger
+  9. [0.208269] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 10. [0.207691] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.207424] 382894 — The Hunters A.D. 1492
+ 12. [0.206942] 319223 — Sleeping Gods: Primeval Peril
+ 13. [0.202492] 199357 — By Order of the Queen
+ 14. [0.201502] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 15. [0.201486] 193715 — Dungeons of Infinity
+ 16. [0.199976] 371356 — Aventura Z: Vol 2 Heroes
+ 17. [0.199461] 446319 — Quietbell
+ 18. [0.196744] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.193204] 454698 — Chronicles of Crime: Courtroom Justice
+ 20. [0.192916] 351077 — Call to Adventure: Epic Origins
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [7.838282] 341512 — In the Ashes
+  2. [7.760052] 425505 — Storyfold: Wildwoods
+  3. [7.568856] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  4. [7.512463] 371643 — Wander: LaCluck's Revenge
+  5. [7.450716] 308493 — Relics of Rajavihara
+  6. [7.300737] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  7. [7.203353] 313889 — Hoplomachus: Victorum
+  8. [7.166363] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+  9. [7.086387] 451233 — The Witcher: Legacy
+ 10. [7.067083] 325494 — ISS Vanguard
+ 11. [7.051435] 389031 — Fighting Fantasy Adventures
+ 12. [6.960484] 379005 — The Lord of the Rings Adventure Book Game
+ 13. [6.926975] 382894 — The Hunters A.D. 1492
+ 14. [6.897430] 293207 — Eila and Something Shiny
+ 15. [6.895730] 329613 — Paper App Dungeon
+ 16. [6.890829] 415776 — Kingdom Legacy: Feudal Kingdom
+ 17. [6.819037] 408724 — Fractal: Beyond the Void
+ 18. [6.818577] 378136 — Hero Realms Dungeons
+ 19. [6.801830] 283317 — The 7th Continent: Classic Edition
+ 20. [6.792140] 325555 — Cantaloop: Book 1 – Breaking into Prison
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.441180] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.329922] 378136 — Hero Realms Dungeons
+  3. [0.307504] 389031 — Fighting Fantasy Adventures
+  4. [0.304189] 451233 — The Witcher: Legacy
+  5. [0.288639] 308493 — Relics of Rajavihara
+  6. [0.281452] 329613 — Paper App Dungeon
+  7. [0.272051] 438685 — Mundo Abierto: Elria
+  8. [0.268920] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+  9. [0.266037] 319223 — Sleeping Gods: Primeval Peril
+ 10. [0.264975] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.264511] 382894 — The Hunters A.D. 1492
+ 12. [0.263370] 446319 — Quietbell
+ 13. [0.263026] 425505 — Storyfold: Wildwoods
+ 14. [0.262505] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 15. [0.257962] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 16. [0.252271] 327077 — Cartaventura: Vinland
+ 17. [0.251438] 458896 — Al-Kahuf
+ 18. [0.249833] 251420 — Choose Your Own Adventure: House of Danger
+ 19. [0.249581] 454698 — Chronicles of Crime: Courtroom Justice
+ 20. [0.248830] 193715 — Dungeons of Infinity
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [3.747629] 341512 — In the Ashes
+  2. [3.704803] 425505 — Storyfold: Wildwoods
+  3. [3.635158] 151007 — Pathfinder Adventure Card Game: Skull &amp; Shackles – Base Set
+  4. [3.606852] 371643 — Wander: LaCluck's Revenge
+  5. [3.547359] 308493 — Relics of Rajavihara
+  6. [3.468390] 337864 — Five Parsecs From Home: Solo Adventure Wargaming
+  7. [3.427147] 313889 — Hoplomachus: Victorum
+  8. [3.425004] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+  9. [3.400241] 451233 — The Witcher: Legacy
+ 10. [3.379323] 325494 — ISS Vanguard
+ 11. [3.357628] 389031 — Fighting Fantasy Adventures
+ 12. [3.336120] 379005 — The Lord of the Rings Adventure Book Game
+ 13. [3.307266] 382894 — The Hunters A.D. 1492
+ 14. [3.282172] 329613 — Paper App Dungeon
+ 15. [3.282110] 415776 — Kingdom Legacy: Feudal Kingdom
+ 16. [3.281188] 293207 — Eila and Something Shiny
+ 17. [3.259427] 283317 — The 7th Continent: Classic Edition
+ 18. [3.258409] 378136 — Hero Realms Dungeons
+ 19. [3.257575] 408724 — Fractal: Beyond the Void
+ 20. [3.255777] 429033 — Bardsung: Tale of the Forsaken Glade
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.373569] 357956 — The Wizard of Oz Adventure Book Game
+  2. [0.270560] 378136 — Hero Realms Dungeons
+  3. [0.241265] 389031 — Fighting Fantasy Adventures
+  4. [0.237790] 451233 — The Witcher: Legacy
+  5. [0.224288] 308493 — Relics of Rajavihara
+  6. [0.215899] 329613 — Paper App Dungeon
+  7. [0.210574] 438685 — Mundo Abierto: Elria
+  8. [0.205142] 251420 — Choose Your Own Adventure: House of Danger
+  9. [0.201472] 440058 — Tiny Epic Dungeons Adventures: Deluxe Edition
+ 10. [0.200610] 379005 — The Lord of the Rings Adventure Book Game
+ 11. [0.200297] 382894 — The Hunters A.D. 1492
+ 12. [0.199562] 319223 — Sleeping Gods: Primeval Peril
+ 13. [0.197335] 199357 — By Order of the Queen
+ 14. [0.195147] 193715 — Dungeons of Infinity
+ 15. [0.194040] 371356 — Aventura Z: Vol 2 Heroes
+ 16. [0.193776] 297510 — Kingdoms Forlorn: Dragons, Devils and Kings
+ 17. [0.191829] 446319 — Quietbell
+ 18. [0.189342] 359758 — Five Leagues From The Borderlands: 3rd Edition
+ 19. [0.186426] 351077 — Call to Adventure: Epic Origins
+ 20. [0.186260] 436055 — Чёрная книга (Black Book: The Board Game)
+
+Report saved to: data/experiment_results/formal_evaluation/solo_adventure_campaign_20261121_025322_977394.json

@@ -1,0 +1,4066 @@
+{
+  "created_at": "2026-11-21T02:42:50.757028+01:00",
+  "query": "medieval economic strategy",
+  "processed_terms": {
+    "medieval": 1,
+    "economic": 1,
+    "strategy": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 5947,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 2.6699999580159783e-05,
+    "candidate_retrieval_seconds": 1.7068605180102168,
+    "document_enrichment_seconds": 19.041377668851055,
+    "ranking_wall_seconds": 136.24814178499219,
+    "total_experiment_seconds": 138.0029226339975
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.8458241093030665,
+        "sorting_seconds": 0.014139578997856006,
+        "total_seconds": 3.8599636883009225,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "284775",
+          "game_title": "Funkoverse Strategy Game",
+          "score": 13.682239812338327
+        },
+        {
+          "rank": 2,
+          "app_id": "130960",
+          "game_title": "Triumph &amp; Tragedy: European Balance of Power 1936-1945",
+          "score": 13.398573525963176
+        },
+        {
+          "rank": 3,
+          "app_id": "209003",
+          "game_title": "Commands &amp; Colors: Medieval",
+          "score": 10.040211901729334
+        },
+        {
+          "rank": 4,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 9.355278739527265
+        },
+        {
+          "rank": 5,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 8.785185414013167
+        },
+        {
+          "rank": 6,
+          "app_id": "334363",
+          "game_title": "Vijayanagara: The Deccan Empires of Medieval India, 1290-1398",
+          "score": 8.785185414013167
+        },
+        {
+          "rank": 7,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 8.777915698948096
+        },
+        {
+          "rank": 8,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 8.400276720293721
+        },
+        {
+          "rank": 9,
+          "app_id": "358987",
+          "game_title": "Battles of Medieval Britain: A Solitaire Wargame",
+          "score": 7.530158926297
+        },
+        {
+          "rank": 10,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 7.522889211231929
+        },
+        {
+          "rank": 11,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 7.415319089609028
+        },
+        {
+          "rank": 12,
+          "app_id": "7239",
+          "game_title": "Medieval",
+          "score": 6.8452257640949306
+        },
+        {
+          "rank": 13,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 6.652771417235208
+        },
+        {
+          "rank": 14,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 6.5379315805472356
+        },
+        {
+          "rank": 15,
+          "app_id": "154386",
+          "game_title": "Medieval Academy",
+          "score": 6.275132438580834
+        },
+        {
+          "rank": 16,
+          "app_id": "167819",
+          "game_title": "Medieval Academy: Expansion «Gallantry» and «Magic»",
+          "score": 6.275132438580834
+        },
+        {
+          "rank": 17,
+          "app_id": "295103",
+          "game_title": "Almoravid: Reconquista and Riposte in Spain 1085-1086",
+          "score": 6.275132438580834
+        },
+        {
+          "rank": 18,
+          "app_id": "296063",
+          "game_title": "Mortum: Medieval Detective",
+          "score": 6.275132438580834
+        },
+        {
+          "rank": 19,
+          "app_id": "392448",
+          "game_title": "Medieval Academy",
+          "score": 6.275132438580834
+        },
+        {
+          "rank": 20,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 6.267862723515764
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.530856152603519,
+        "sorting_seconds": 0.024038922987529077,
+        "total_seconds": 3.5548950755910482,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.4417592741777682
+        },
+        {
+          "rank": 2,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.33113340510548767
+        },
+        {
+          "rank": 3,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.30513492092219086
+        },
+        {
+          "rank": 4,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 0.3015036405010146
+        },
+        {
+          "rank": 5,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 0.2798118117499581
+        },
+        {
+          "rank": 6,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.2763591980192389
+        },
+        {
+          "rank": 7,
+          "app_id": "392448",
+          "game_title": "Medieval Academy",
+          "score": 0.26101456038759735
+        },
+        {
+          "rank": 8,
+          "app_id": "86882",
+          "game_title": "Medieval Mastery",
+          "score": 0.2594937785779027
+        },
+        {
+          "rank": 9,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.2580716006010715
+        },
+        {
+          "rank": 10,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 0.2547168585800143
+        },
+        {
+          "rank": 11,
+          "app_id": "358987",
+          "game_title": "Battles of Medieval Britain: A Solitaire Wargame",
+          "score": 0.2508242387909969
+        },
+        {
+          "rank": 12,
+          "app_id": "847",
+          "game_title": "Feudal",
+          "score": 0.2498076293167079
+        },
+        {
+          "rank": 13,
+          "app_id": "209003",
+          "game_title": "Commands &amp; Colors: Medieval",
+          "score": 0.24613155541885437
+        },
+        {
+          "rank": 14,
+          "app_id": "154386",
+          "game_title": "Medieval Academy",
+          "score": 0.24228573662815667
+        },
+        {
+          "rank": 15,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.23430593320350993
+        },
+        {
+          "rank": 16,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 0.22152534800400206
+        },
+        {
+          "rank": 17,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.22023585912330032
+        },
+        {
+          "rank": 18,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 0.21893303530865466
+        },
+        {
+          "rank": 19,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 0.2142444356804342
+        },
+        {
+          "rank": 20,
+          "app_id": "7239",
+          "game_title": "Medieval",
+          "score": 0.20936600116180534
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.381346187015879,
+        "sorting_seconds": 0.006403624007361941,
+        "total_seconds": 3.387749811023241,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "284775",
+          "game_title": "Funkoverse Strategy Game",
+          "score": 37.68063584357382
+        },
+        {
+          "rank": 2,
+          "app_id": "130960",
+          "game_title": "Triumph &amp; Tragedy: European Balance of Power 1936-1945",
+          "score": 27.395518275089405
+        },
+        {
+          "rank": 3,
+          "app_id": "209003",
+          "game_title": "Commands &amp; Colors: Medieval",
+          "score": 18.036868922561275
+        },
+        {
+          "rank": 4,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 17.35228680072336
+        },
+        {
+          "rank": 5,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 16.775398807847246
+        },
+        {
+          "rank": 6,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 15.782260307241117
+        },
+        {
+          "rank": 7,
+          "app_id": "334363",
+          "game_title": "Vijayanagara: The Deccan Empires of Medieval India, 1290-1398",
+          "score": 15.782260307241117
+        },
+        {
+          "rank": 8,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 15.397668311990374
+        },
+        {
+          "rank": 9,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 14.520790192527087
+        },
+        {
+          "rank": 10,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 14.41309606356528
+        },
+        {
+          "rank": 11,
+          "app_id": "87890",
+          "game_title": "Prêt-à-Porter",
+          "score": 14.037070320495578
+        },
+        {
+          "rank": 12,
+          "app_id": "236457",
+          "game_title": "Architects of the West Kingdom",
+          "score": 13.737080193908403
+        },
+        {
+          "rank": 13,
+          "app_id": "161533",
+          "game_title": "Lisboa",
+          "score": 13.544784196283032
+        },
+        {
+          "rank": 14,
+          "app_id": "224517",
+          "game_title": "Brass: Birmingham",
+          "score": 13.544784196283032
+        },
+        {
+          "rank": 15,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 13.536217944101995
+        },
+        {
+          "rank": 16,
+          "app_id": "358987",
+          "game_title": "Battles of Medieval Britain: A Solitaire Wargame",
+          "score": 13.527651691920957
+        },
+        {
+          "rank": 17,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 13.151625948851255
+        },
+        {
+          "rank": 18,
+          "app_id": "251247",
+          "game_title": "Barrage",
+          "score": 13.052498072070485
+        },
+        {
+          "rank": 19,
+          "app_id": "164928",
+          "game_title": "Orléans",
+          "score": 13.043931819889448
+        },
+        {
+          "rank": 20,
+          "app_id": "321608",
+          "game_title": "Hegemony: Lead Your Class to Victory",
+          "score": 12.959329951225882
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.4497420340921963,
+        "sorting_seconds": 0.0077293449867283925,
+        "total_seconds": 3.4574713790789247,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.4252260024036679
+        },
+        {
+          "rank": 2,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.42417280875503605
+        },
+        {
+          "rank": 3,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.3343769046259371
+        },
+        {
+          "rank": 4,
+          "app_id": "847",
+          "game_title": "Feudal",
+          "score": 0.32501183429815816
+        },
+        {
+          "rank": 5,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 0.3175303548529742
+        },
+        {
+          "rank": 6,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 0.31715923040584987
+        },
+        {
+          "rank": 7,
+          "app_id": "26151",
+          "game_title": "Square Routes",
+          "score": 0.3106782459028156
+        },
+        {
+          "rank": 8,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 0.30326267219218267
+        },
+        {
+          "rank": 9,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.30162388429400055
+        },
+        {
+          "rank": 10,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.29751518123850973
+        },
+        {
+          "rank": 11,
+          "app_id": "284775",
+          "game_title": "Funkoverse Strategy Game",
+          "score": 0.2909509503066517
+        },
+        {
+          "rank": 12,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.2869903914283525
+        },
+        {
+          "rank": 13,
+          "app_id": "86882",
+          "game_title": "Medieval Mastery",
+          "score": 0.2732634766765466
+        },
+        {
+          "rank": 14,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.2705369745926886
+        },
+        {
+          "rank": 15,
+          "app_id": "210101",
+          "game_title": "Incorporated",
+          "score": 0.2584843863459023
+        },
+        {
+          "rank": 16,
+          "app_id": "154386",
+          "game_title": "Medieval Academy",
+          "score": 0.25642784358775533
+        },
+        {
+          "rank": 17,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.25013625462247185
+        },
+        {
+          "rank": 18,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 0.24995064181168475
+        },
+        {
+          "rank": 19,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 0.24801268703408696
+        },
+        {
+          "rank": 20,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 0.2465099370451539
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.45976815931499,
+        "sorting_seconds": 0.0066327800013823435,
+        "total_seconds": 3.4664009393163724,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "130960",
+          "game_title": "Triumph &amp; Tragedy: European Balance of Power 1936-1945",
+          "score": 12.557520135043497
+        },
+        {
+          "rank": 2,
+          "app_id": "284775",
+          "game_title": "Funkoverse Strategy Game",
+          "score": 10.414892956160712
+        },
+        {
+          "rank": 3,
+          "app_id": "209003",
+          "game_title": "Commands &amp; Colors: Medieval",
+          "score": 9.841507424313505
+        },
+        {
+          "rank": 4,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 9.04527286944768
+        },
+        {
+          "rank": 5,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 8.611318996274317
+        },
+        {
+          "rank": 6,
+          "app_id": "334363",
+          "game_title": "Vijayanagara: The Deccan Empires of Medieval India, 1290-1398",
+          "score": 8.611318996274317
+        },
+        {
+          "rank": 7,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 8.424432635018318
+        },
+        {
+          "rank": 8,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 8.197425506654742
+        },
+        {
+          "rank": 9,
+          "app_id": "358987",
+          "game_title": "Battles of Medieval Britain: A Solitaire Wargame",
+          "score": 7.381130568235129
+        },
+        {
+          "rank": 10,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 7.194244206979129
+        },
+        {
+          "rank": 11,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 7.018849886542666
+        },
+        {
+          "rank": 12,
+          "app_id": "7239",
+          "game_title": "Medieval",
+          "score": 6.5848960133693035
+        },
+        {
+          "rank": 13,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 6.377949268559516
+        },
+        {
+          "rank": 14,
+          "app_id": "154386",
+          "game_title": "Medieval Academy",
+          "score": 6.150942140195941
+        },
+        {
+          "rank": 15,
+          "app_id": "167819",
+          "game_title": "Medieval Academy: Expansion «Gallantry» and «Magic»",
+          "score": 6.150942140195941
+        },
+        {
+          "rank": 16,
+          "app_id": "295103",
+          "game_title": "Almoravid: Reconquista and Riposte in Spain 1085-1086",
+          "score": 6.150942140195941
+        },
+        {
+          "rank": 17,
+          "app_id": "296063",
+          "game_title": "Mortum: Medieval Detective",
+          "score": 6.150942140195941
+        },
+        {
+          "rank": 18,
+          "app_id": "392448",
+          "game_title": "Medieval Academy",
+          "score": 6.150942140195941
+        },
+        {
+          "rank": 19,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 6.015668586867054
+        },
+        {
+          "rank": 20,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 5.964055778939941
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5403218717692653,
+        "sorting_seconds": 0.010396800003945827,
+        "total_seconds": 3.550718671773211,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.4435928486305918
+        },
+        {
+          "rank": 2,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.3036699969158234
+        },
+        {
+          "rank": 3,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.3016718730572799
+        },
+        {
+          "rank": 4,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 0.3001181884475197
+        },
+        {
+          "rank": 5,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.2717677548264624
+        },
+        {
+          "rank": 6,
+          "app_id": "295195",
+          "game_title": "Clash of Armies: Medieval",
+          "score": 0.27034662238051527
+        },
+        {
+          "rank": 7,
+          "app_id": "392448",
+          "game_title": "Medieval Academy",
+          "score": 0.2607623115462817
+        },
+        {
+          "rank": 8,
+          "app_id": "86882",
+          "game_title": "Medieval Mastery",
+          "score": 0.25897636333764346
+        },
+        {
+          "rank": 9,
+          "app_id": "358987",
+          "game_title": "Battles of Medieval Britain: A Solitaire Wargame",
+          "score": 0.25126488054189
+        },
+        {
+          "rank": 10,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.24932020062487018
+        },
+        {
+          "rank": 11,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 0.24673850275581014
+        },
+        {
+          "rank": 12,
+          "app_id": "209003",
+          "game_title": "Commands &amp; Colors: Medieval",
+          "score": 0.2446078123009256
+        },
+        {
+          "rank": 13,
+          "app_id": "154386",
+          "game_title": "Medieval Academy",
+          "score": 0.240145897198596
+        },
+        {
+          "rank": 14,
+          "app_id": "847",
+          "game_title": "Feudal",
+          "score": 0.23461658771181945
+        },
+        {
+          "rank": 15,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.22554716117059503
+        },
+        {
+          "rank": 16,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 0.21529439956871566
+        },
+        {
+          "rank": 17,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 0.21445601218458965
+        },
+        {
+          "rank": 18,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.21235779740458155
+        },
+        {
+          "rank": 19,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 0.20818760445536882
+        },
+        {
+          "rank": 20,
+          "app_id": "7239",
+          "game_title": "Medieval",
+          "score": 0.20606225269451306
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.3278158792381873,
+        "sorting_seconds": 0.010046968993265182,
+        "total_seconds": 3.3378628482314525,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 4.150268943473051
+        },
+        {
+          "rank": 2,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 3.9934675196878406
+        },
+        {
+          "rank": 3,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 3.772468325317672
+        },
+        {
+          "rank": 4,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 3.772468325317672
+        },
+        {
+          "rank": 5,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 3.758495409388847
+        },
+        {
+          "rank": 6,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 3.666671349938883
+        },
+        {
+          "rank": 7,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.6581069579198298
+        },
+        {
+          "rank": 8,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 3.6432931903974666
+        },
+        {
+          "rank": 9,
+          "app_id": "212516",
+          "game_title": "Keyper",
+          "score": 3.537496215018678
+        },
+        {
+          "rank": 10,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 3.514690585088081
+        },
+        {
+          "rank": 11,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 3.4864917666122563
+        },
+        {
+          "rank": 12,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 3.4795616838179813
+        },
+        {
+          "rank": 13,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 3.4371077635496605
+        },
+        {
+          "rank": 14,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 3.4371077635496605
+        },
+        {
+          "rank": 15,
+          "app_id": "236457",
+          "game_title": "Architects of the West Kingdom",
+          "score": 3.331310788170872
+        },
+        {
+          "rank": 16,
+          "app_id": "105037",
+          "game_title": "Tournay",
+          "score": 3.265492572242087
+        },
+        {
+          "rank": 17,
+          "app_id": "1695",
+          "game_title": "The Legend of Robin Hood",
+          "score": 3.265492572242087
+        },
+        {
+          "rank": 18,
+          "app_id": "200511",
+          "game_title": "After the Empire",
+          "score": 3.265492572242087
+        },
+        {
+          "rank": 19,
+          "app_id": "20551",
+          "game_title": "Shogun",
+          "score": 3.265492572242087
+        },
+        {
+          "rank": 20,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 3.265492572242087
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.4437570954760304,
+        "sorting_seconds": 0.008356794001883827,
+        "total_seconds": 3.452113889477914,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.22726411206993818
+        },
+        {
+          "rank": 2,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.216680189598268
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.2002793559082372
+        },
+        {
+          "rank": 4,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.19393928299850863
+        },
+        {
+          "rank": 5,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.19062126931138007
+        },
+        {
+          "rank": 6,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.18808313440146807
+        },
+        {
+          "rank": 7,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.18217865068293193
+        },
+        {
+          "rank": 8,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.1816252081411405
+        },
+        {
+          "rank": 9,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.17743998511496079
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.17476522706669156
+        },
+        {
+          "rank": 11,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.1741286685428779
+        },
+        {
+          "rank": 12,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.17189375433296777
+        },
+        {
+          "rank": 13,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.1716537546189535
+        },
+        {
+          "rank": 14,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.17143645138333427
+        },
+        {
+          "rank": 15,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.16772013462126856
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.16721864107599782
+        },
+        {
+          "rank": 17,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.1659776667587552
+        },
+        {
+          "rank": 18,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.16580172460784204
+        },
+        {
+          "rank": 19,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.1639768674965264
+        },
+        {
+          "rank": 20,
+          "app_id": "192324",
+          "game_title": "Rory's Story Cubes: Medieval",
+          "score": 0.16224944699539362
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.4136727833974874,
+        "sorting_seconds": 0.0070321450039045885,
+        "total_seconds": 3.420704928401392,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 8.228330553663525
+        },
+        {
+          "rank": 2,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 7.946642601719235
+        },
+        {
+          "rank": 3,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 7.711762428453865
+        },
+        {
+          "rank": 4,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 7.62001392078928
+        },
+        {
+          "rank": 5,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 7.549625731969723
+        },
+        {
+          "rank": 6,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 7.549625731969723
+        },
+        {
+          "rank": 7,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 7.435294486465801
+        },
+        {
+          "rank": 8,
+          "app_id": "212516",
+          "game_title": "Keyper",
+          "score": 7.314745558704352
+        },
+        {
+          "rank": 9,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 7.256858695372986
+        },
+        {
+          "rank": 10,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 7.244357369884796
+        },
+        {
+          "rank": 11,
+          "app_id": "236457",
+          "game_title": "Architects of the West Kingdom",
+          "score": 7.108665805535845
+        },
+        {
+          "rank": 12,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 7.038277616716289
+        },
+        {
+          "rank": 13,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 7.038277616716289
+        },
+        {
+          "rank": 14,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 6.962669417940505
+        },
+        {
+          "rank": 15,
+          "app_id": "104006",
+          "game_title": "Village",
+          "score": 6.832197863547782
+        },
+        {
+          "rank": 16,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 6.832197863547782
+        },
+        {
+          "rank": 17,
+          "app_id": "171623",
+          "game_title": "The Voyages of Marco Polo",
+          "score": 6.832197863547782
+        },
+        {
+          "rank": 18,
+          "app_id": "265188",
+          "game_title": "Glen More II: Chronicles",
+          "score": 6.63604073701055
+        },
+        {
+          "rank": 19,
+          "app_id": "371942",
+          "game_title": "The White Castle",
+          "score": 6.63604073701055
+        },
+        {
+          "rank": 20,
+          "app_id": "73439",
+          "game_title": "Troyes",
+          "score": 6.63604073701055
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5058149168326054,
+        "sorting_seconds": 0.007801761996233836,
+        "total_seconds": 3.513616678828839,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.2724492203236288
+        },
+        {
+          "rank": 2,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.26509152308163186
+        },
+        {
+          "rank": 3,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.2605598285529367
+        },
+        {
+          "rank": 4,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.25573230292067667
+        },
+        {
+          "rank": 5,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.24895538235967019
+        },
+        {
+          "rank": 6,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.24332323753178353
+        },
+        {
+          "rank": 7,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.2404416523139647
+        },
+        {
+          "rank": 8,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.24035364031861106
+        },
+        {
+          "rank": 9,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.23783851416073087
+        },
+        {
+          "rank": 10,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.2361424587066968
+        },
+        {
+          "rank": 11,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.22702792169940408
+        },
+        {
+          "rank": 12,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.22571839480218248
+        },
+        {
+          "rank": 13,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.22475139098680957
+        },
+        {
+          "rank": 14,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.22355614384368908
+        },
+        {
+          "rank": 15,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.22088892329899654
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.2167827016328216
+        },
+        {
+          "rank": 17,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.21399910372496833
+        },
+        {
+          "rank": 18,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.21355274716202796
+        },
+        {
+          "rank": 19,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 0.2134157145495778
+        },
+        {
+          "rank": 20,
+          "app_id": "847",
+          "game_title": "Feudal",
+          "score": 0.21337434001938957
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5155969171610195,
+        "sorting_seconds": 0.027147750995936804,
+        "total_seconds": 3.5427446681569563,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 3.9162415745428563
+        },
+        {
+          "rank": 2,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 3.7625433865534896
+        },
+        {
+          "rank": 3,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 3.545917957384339
+        },
+        {
+          "rank": 4,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 3.545917957384339
+        },
+        {
+          "rank": 5,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 3.4813816472285506
+        },
+        {
+          "rank": 6,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 3.428031218758985
+        },
+        {
+          "rank": 7,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 3.4213213616150115
+        },
+        {
+          "rank": 8,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.4049661633293637
+        },
+        {
+          "rank": 9,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 3.382642956684755
+        },
+        {
+          "rank": 10,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 3.2743330307696183
+        },
+        {
+          "rank": 11,
+          "app_id": "212516",
+          "game_title": "Keyper",
+          "score": 3.2647562180594005
+        },
+        {
+          "rank": 12,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 3.202459040366635
+        },
+        {
+          "rank": 13,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 3.1883407341602137
+        },
+        {
+          "rank": 14,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 3.1883407341602137
+        },
+        {
+          "rank": 15,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 3.1119640842109764
+        },
+        {
+          "rank": 16,
+          "app_id": "105037",
+          "game_title": "Tournay",
+          "score": 3.0577076016004687
+        },
+        {
+          "rank": 17,
+          "app_id": "1695",
+          "game_title": "The Legend of Robin Hood",
+          "score": 3.0577076016004687
+        },
+        {
+          "rank": 18,
+          "app_id": "200511",
+          "game_title": "After the Empire",
+          "score": 3.0577076016004687
+        },
+        {
+          "rank": 19,
+          "app_id": "20551",
+          "game_title": "Shogun",
+          "score": 3.0577076016004687
+        },
+        {
+          "rank": 20,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 3.0577076016004687
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.621584439126309,
+        "sorting_seconds": 0.0077706110023427755,
+        "total_seconds": 3.629355050128652,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.22525983725249302
+        },
+        {
+          "rank": 2,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.20589557944402553
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.1865863834877541
+        },
+        {
+          "rank": 4,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.17935650370067374
+        },
+        {
+          "rank": 5,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.1763994258301774
+        },
+        {
+          "rank": 6,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.17604400680668547
+        },
+        {
+          "rank": 7,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.17227696535366527
+        },
+        {
+          "rank": 8,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.17094085274946336
+        },
+        {
+          "rank": 9,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.1703177733121145
+        },
+        {
+          "rank": 10,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.16946365999963703
+        },
+        {
+          "rank": 11,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.16629047497514418
+        },
+        {
+          "rank": 12,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.16403018663339095
+        },
+        {
+          "rank": 13,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.16334254523605007
+        },
+        {
+          "rank": 14,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.1626247268576681
+        },
+        {
+          "rank": 15,
+          "app_id": "192324",
+          "game_title": "Rory's Story Cubes: Medieval",
+          "score": 0.16089820051307852
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.15798932932104243
+        },
+        {
+          "rank": 17,
+          "app_id": "248",
+          "game_title": "Blood Royale",
+          "score": 0.1562765579339437
+        },
+        {
+          "rank": 18,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.15595422080843094
+        },
+        {
+          "rank": 19,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.1545307186931468
+        },
+        {
+          "rank": 20,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.15390781220493932
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.343226425655303,
+        "sorting_seconds": 0.007829941998352297,
+        "total_seconds": 4.351056367653655,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 1.893658054503274
+        },
+        {
+          "rank": 2,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 1.8095924644995245
+        },
+        {
+          "rank": 3,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 1.7804753889945661
+        },
+        {
+          "rank": 4,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 1.7326151724520247
+        },
+        {
+          "rank": 5,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 1.731994750343421
+        },
+        {
+          "rank": 6,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 1.7260076981107215
+        },
+        {
+          "rank": 7,
+          "app_id": "304985",
+          "game_title": "Dark Ages: Holy Roman Empire",
+          "score": 1.6509818991334977
+        },
+        {
+          "rank": 8,
+          "app_id": "73439",
+          "game_title": "Troyes",
+          "score": 1.6452399072990993
+        },
+        {
+          "rank": 9,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 1.6286451830776656
+        },
+        {
+          "rank": 10,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 1.6243267241737733
+        },
+        {
+          "rank": 11,
+          "app_id": "40831",
+          "game_title": "The Pillars of the Earth: Builders Duel",
+          "score": 1.6167352410233944
+        },
+        {
+          "rank": 12,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 1.6158968081103864
+        },
+        {
+          "rank": 13,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 1.6096192619053857
+        },
+        {
+          "rank": 14,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 1.6087897329253478
+        },
+        {
+          "rank": 15,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 1.6087897329253478
+        },
+        {
+          "rank": 16,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 1.6042733078259488
+        },
+        {
+          "rank": 17,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 1.6042733078259488
+        },
+        {
+          "rank": 18,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 1.6031813017280796
+        },
+        {
+          "rank": 19,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 1.5918002071077422
+        },
+        {
+          "rank": 20,
+          "app_id": "197376",
+          "game_title": "Charterstone",
+          "score": 1.5879203636933874
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.420315469847992,
+        "sorting_seconds": 0.006916521000675857,
+        "total_seconds": 4.427231990848668,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.21320268827514724
+        },
+        {
+          "rank": 2,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.21097839129898402
+        },
+        {
+          "rank": 3,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.18894382113390326
+        },
+        {
+          "rank": 4,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.18709762378164244
+        },
+        {
+          "rank": 5,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.18666751092589878
+        },
+        {
+          "rank": 6,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.1841382794391675
+        },
+        {
+          "rank": 7,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.17908648548518308
+        },
+        {
+          "rank": 8,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.1767803751956418
+        },
+        {
+          "rank": 9,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.17623199158091413
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.17350606540319968
+        },
+        {
+          "rank": 11,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.17192727980371386
+        },
+        {
+          "rank": 12,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.17024862542880248
+        },
+        {
+          "rank": 13,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.16799949190047248
+        },
+        {
+          "rank": 14,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.16699350113688952
+        },
+        {
+          "rank": 15,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.16692915224720523
+        },
+        {
+          "rank": 16,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.1657400462860054
+        },
+        {
+          "rank": 17,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.1654699818885214
+        },
+        {
+          "rank": 18,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.16304254004120414
+        },
+        {
+          "rank": 19,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.16169472617303443
+        },
+        {
+          "rank": 20,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.1605415025123201
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.379478063638089,
+        "sorting_seconds": 0.008287404998554848,
+        "total_seconds": 4.387765468636644,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 3.8098209430100547
+        },
+        {
+          "rank": 2,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 3.642448813575564
+        },
+        {
+          "rank": 3,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 3.6371583514842802
+        },
+        {
+          "rank": 4,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 3.564888381580215
+        },
+        {
+          "rank": 5,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 3.5321686358983144
+        },
+        {
+          "rank": 6,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 3.511278173548022
+        },
+        {
+          "rank": 7,
+          "app_id": "73439",
+          "game_title": "Troyes",
+          "score": 3.3948238989216795
+        },
+        {
+          "rank": 8,
+          "app_id": "304985",
+          "game_title": "Dark Ages: Holy Roman Empire",
+          "score": 3.350551680339463
+        },
+        {
+          "rank": 9,
+          "app_id": "40831",
+          "game_title": "The Pillars of the Earth: Builders Duel",
+          "score": 3.3163225742475673
+        },
+        {
+          "rank": 10,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 3.31140809615467
+        },
+        {
+          "rank": 11,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 3.2996901249354904
+        },
+        {
+          "rank": 12,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 3.2948842402613083
+        },
+        {
+          "rank": 13,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.2758680702102554
+        },
+        {
+          "rank": 14,
+          "app_id": "104006",
+          "game_title": "Village",
+          "score": 3.2746309634655923
+        },
+        {
+          "rank": 15,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 3.270526514720662
+        },
+        {
+          "rank": 16,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 3.270526514720662
+        },
+        {
+          "rank": 17,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 3.2662681152803565
+        },
+        {
+          "rank": 18,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 3.2662681152803565
+        },
+        {
+          "rank": 19,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 3.2566106456261856
+        },
+        {
+          "rank": 20,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 3.2551511340410637
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.475847785914084,
+        "sorting_seconds": 0.007613138004671782,
+        "total_seconds": 4.483460923918756,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.2673479076703386
+        },
+        {
+          "rank": 2,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.26216421294718334
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.25844947814329894
+        },
+        {
+          "rank": 4,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.25163779852716806
+        },
+        {
+          "rank": 5,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.24806106250942572
+        },
+        {
+          "rank": 6,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.23874171589220217
+        },
+        {
+          "rank": 7,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.23320585243010888
+        },
+        {
+          "rank": 8,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.23229631200099105
+        },
+        {
+          "rank": 9,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.22959932135960634
+        },
+        {
+          "rank": 10,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.22900282299800004
+        },
+        {
+          "rank": 11,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.2241371744509977
+        },
+        {
+          "rank": 12,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.2230363367340832
+        },
+        {
+          "rank": 13,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.22193920727614144
+        },
+        {
+          "rank": 14,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.22115265381125973
+        },
+        {
+          "rank": 15,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.22099568246732354
+        },
+        {
+          "rank": 16,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.22075077341590918
+        },
+        {
+          "rank": 17,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.22043588546045825
+        },
+        {
+          "rank": 18,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.21408404190151342
+        },
+        {
+          "rank": 19,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.209967607498228
+        },
+        {
+          "rank": 20,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.20833409536662392
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.4650559991714545,
+        "sorting_seconds": 0.008866655989550054,
+        "total_seconds": 4.4739226551610045,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 1.7726720622643366
+        },
+        {
+          "rank": 2,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 1.6947100186800725
+        },
+        {
+          "rank": 3,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 1.6545152983391547
+        },
+        {
+          "rank": 4,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 1.6124303906651711
+        },
+        {
+          "rank": 5,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 1.6087366827689296
+        },
+        {
+          "rank": 6,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 1.6038034803555854
+        },
+        {
+          "rank": 7,
+          "app_id": "304985",
+          "game_title": "Dark Ages: Holy Roman Empire",
+          "score": 1.539570612845033
+        },
+        {
+          "rank": 8,
+          "app_id": "73439",
+          "game_title": "Troyes",
+          "score": 1.52145657876041
+        },
+        {
+          "rank": 9,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 1.5208572496809625
+        },
+        {
+          "rank": 10,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 1.511653491248598
+        },
+        {
+          "rank": 11,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 1.5019990602964248
+        },
+        {
+          "rank": 12,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 1.500640828508869
+        },
+        {
+          "rank": 13,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 1.500640828508869
+        },
+        {
+          "rank": 14,
+          "app_id": "40831",
+          "game_title": "The Pillars of the Earth: Builders Duel",
+          "score": 1.4997588851017416
+        },
+        {
+          "rank": 15,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 1.498739623156912
+        },
+        {
+          "rank": 16,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 1.4943678542394812
+        },
+        {
+          "rank": 17,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 1.4929911024677511
+        },
+        {
+          "rank": 18,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 1.4929911024677511
+        },
+        {
+          "rank": 19,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 1.483605292666731
+        },
+        {
+          "rank": 20,
+          "app_id": "20551",
+          "game_title": "Shogun",
+          "score": 1.4742777393036806
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.555332398129394,
+        "sorting_seconds": 0.006881715002236888,
+        "total_seconds": 4.562214113131631,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.19985031265168962
+        },
+        {
+          "rank": 2,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.19848651959411304
+        },
+        {
+          "rank": 3,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.18510978995396488
+        },
+        {
+          "rank": 4,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.17719121088638018
+        },
+        {
+          "rank": 5,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.17552998954952848
+        },
+        {
+          "rank": 6,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.17349797246455317
+        },
+        {
+          "rank": 7,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.16749004645246554
+        },
+        {
+          "rank": 8,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.16713863537801893
+        },
+        {
+          "rank": 9,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.16585103182965039
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.16293131952757306
+        },
+        {
+          "rank": 11,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.1619532765719266
+        },
+        {
+          "rank": 12,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.1614966108236824
+        },
+        {
+          "rank": 13,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.1579172183984929
+        },
+        {
+          "rank": 14,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.15698723797927738
+        },
+        {
+          "rank": 15,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.15655746973718668
+        },
+        {
+          "rank": 16,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.15580306049431544
+        },
+        {
+          "rank": 17,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.15527318598495424
+        },
+        {
+          "rank": 18,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.15444682250529498
+        },
+        {
+          "rank": 19,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.15219226661187935
+        },
+        {
+          "rank": 20,
+          "app_id": "8130",
+          "game_title": "Die Fugger",
+          "score": 0.15189333374323688
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.448143563757185,
+        "sorting_seconds": 0.00734340499911923,
+        "total_seconds": 3.455486968756304,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 2,
+          "app_id": "104006",
+          "game_title": "Village",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 3,
+          "app_id": "105037",
+          "game_title": "Tournay",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 4,
+          "app_id": "113636",
+          "game_title": "Edo",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 5,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 6,
+          "app_id": "122515",
+          "game_title": "Keyflower",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 7,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 8,
+          "app_id": "139033",
+          "game_title": "Archon: Glory &amp; Machination",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 9,
+          "app_id": "143693",
+          "game_title": "Glass Road",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 10,
+          "app_id": "145219",
+          "game_title": "Craftsmen",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 11,
+          "app_id": "146221",
+          "game_title": "Forge War",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 12,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 13,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 14,
+          "app_id": "1695",
+          "game_title": "The Legend of Robin Hood",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 15,
+          "app_id": "171623",
+          "game_title": "The Voyages of Marco Polo",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 16,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 17,
+          "app_id": "18602",
+          "game_title": "Caylus",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 18,
+          "app_id": "18932",
+          "game_title": "Siena",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 19,
+          "app_id": "197376",
+          "game_title": "Charterstone",
+          "score": 2.887691954086708
+        },
+        {
+          "rank": 20,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 2.887691954086708
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5505332040484063,
+        "sorting_seconds": 0.007055107009364292,
+        "total_seconds": 3.5575883110577706,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.2494346754426171
+        },
+        {
+          "rank": 2,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.19830577439793584
+        },
+        {
+          "rank": 3,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.19634033239875057
+        },
+        {
+          "rank": 4,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.18812503269246728
+        },
+        {
+          "rank": 5,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.18802992647428513
+        },
+        {
+          "rank": 6,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.18361261807765927
+        },
+        {
+          "rank": 7,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.18036275754470876
+        },
+        {
+          "rank": 8,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.17506084705879604
+        },
+        {
+          "rank": 9,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.1749974698563331
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.17271979064609305
+        },
+        {
+          "rank": 11,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.1708825926379816
+        },
+        {
+          "rank": 12,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.16886498414041307
+        },
+        {
+          "rank": 13,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.16725536614882675
+        },
+        {
+          "rank": 14,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.16401043946721633
+        },
+        {
+          "rank": 15,
+          "app_id": "8130",
+          "game_title": "Die Fugger",
+          "score": 0.16386247793193867
+        },
+        {
+          "rank": 16,
+          "app_id": "218703",
+          "game_title": "Import / Export: Capital Expansion",
+          "score": 0.16313996589931762
+        },
+        {
+          "rank": 17,
+          "app_id": "284818",
+          "game_title": "Caylus 1303",
+          "score": 0.15976133480190136
+        },
+        {
+          "rank": 18,
+          "app_id": "19363",
+          "game_title": "Havoc: The Hundred Years War",
+          "score": 0.15922022478284267
+        },
+        {
+          "rank": 19,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.15853415457112674
+        },
+        {
+          "rank": 20,
+          "app_id": "23985",
+          "game_title": "Midgard",
+          "score": 0.15838367653145802
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.502731445696554,
+        "sorting_seconds": 0.040293748999829404,
+        "total_seconds": 3.5430251946963836,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 2,
+          "app_id": "104006",
+          "game_title": "Village",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 3,
+          "app_id": "105037",
+          "game_title": "Tournay",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 4,
+          "app_id": "113636",
+          "game_title": "Edo",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 5,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 6,
+          "app_id": "122515",
+          "game_title": "Keyflower",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 7,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 8,
+          "app_id": "139033",
+          "game_title": "Archon: Glory &amp; Machination",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 9,
+          "app_id": "143693",
+          "game_title": "Glass Road",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 10,
+          "app_id": "145219",
+          "game_title": "Craftsmen",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 11,
+          "app_id": "146221",
+          "game_title": "Forge War",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 12,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 13,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 14,
+          "app_id": "1695",
+          "game_title": "The Legend of Robin Hood",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 15,
+          "app_id": "171623",
+          "game_title": "The Voyages of Marco Polo",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 16,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 17,
+          "app_id": "18602",
+          "game_title": "Caylus",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 18,
+          "app_id": "18932",
+          "game_title": "Siena",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 19,
+          "app_id": "197376",
+          "game_title": "Charterstone",
+          "score": 5.886947726497191
+        },
+        {
+          "rank": 20,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 5.886947726497191
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.584801969322143,
+        "sorting_seconds": 0.006916188009199686,
+        "total_seconds": 3.591718157331343,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.29835989359986415
+        },
+        {
+          "rank": 2,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.2727645436164672
+        },
+        {
+          "rank": 3,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.26907575323209565
+        },
+        {
+          "rank": 4,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.25464898004095415
+        },
+        {
+          "rank": 5,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.25332397350601676
+        },
+        {
+          "rank": 6,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.24468106623516944
+        },
+        {
+          "rank": 7,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.23461061702381852
+        },
+        {
+          "rank": 8,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.2317118188785845
+        },
+        {
+          "rank": 9,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.22735526485719965
+        },
+        {
+          "rank": 10,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.2264980125362911
+        },
+        {
+          "rank": 11,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.22610269248132092
+        },
+        {
+          "rank": 12,
+          "app_id": "218703",
+          "game_title": "Import / Export: Capital Expansion",
+          "score": 0.22577257857648425
+        },
+        {
+          "rank": 13,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.22272873063742596
+        },
+        {
+          "rank": 14,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.222217609764105
+        },
+        {
+          "rank": 15,
+          "app_id": "163105",
+          "game_title": "Alhambra: Big Box Special Edition",
+          "score": 0.21498931268019542
+        },
+        {
+          "rank": 16,
+          "app_id": "218702",
+          "game_title": "Import / Export: Tokyo Expansion",
+          "score": 0.21291377887548812
+        },
+        {
+          "rank": 17,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.2120671847278488
+        },
+        {
+          "rank": 18,
+          "app_id": "19363",
+          "game_title": "Havoc: The Hundred Years War",
+          "score": 0.21124007101662778
+        },
+        {
+          "rank": 19,
+          "app_id": "284818",
+          "game_title": "Caylus 1303",
+          "score": 0.21123368314377322
+        },
+        {
+          "rank": 20,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.21008323180811567
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.5795477634237614,
+        "sorting_seconds": 0.0071841780008981004,
+        "total_seconds": 3.5867319414246595,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 2,
+          "app_id": "104006",
+          "game_title": "Village",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 3,
+          "app_id": "105037",
+          "game_title": "Tournay",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 4,
+          "app_id": "113636",
+          "game_title": "Edo",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 5,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 6,
+          "app_id": "122515",
+          "game_title": "Keyflower",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 7,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 8,
+          "app_id": "139033",
+          "game_title": "Archon: Glory &amp; Machination",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 9,
+          "app_id": "143693",
+          "game_title": "Glass Road",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 10,
+          "app_id": "145219",
+          "game_title": "Craftsmen",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 11,
+          "app_id": "146221",
+          "game_title": "Forge War",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 12,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 13,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 14,
+          "app_id": "1695",
+          "game_title": "The Legend of Robin Hood",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 15,
+          "app_id": "171623",
+          "game_title": "The Voyages of Marco Polo",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 16,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 17,
+          "app_id": "18602",
+          "game_title": "Caylus",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 18,
+          "app_id": "18932",
+          "game_title": "Siena",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 19,
+          "app_id": "197376",
+          "game_title": "Charterstone",
+          "score": 2.6873839844419516
+        },
+        {
+          "rank": 20,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 2.6873839844419516
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 3.6817208201100584,
+        "sorting_seconds": 0.006809579994296655,
+        "total_seconds": 3.688530400104355,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.23286080688393862
+        },
+        {
+          "rank": 2,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.1860805904856139
+        },
+        {
+          "rank": 3,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.1848806225034117
+        },
+        {
+          "rank": 4,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.17728378067933762
+        },
+        {
+          "rank": 5,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.17674963239446734
+        },
+        {
+          "rank": 6,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.17045757661154748
+        },
+        {
+          "rank": 7,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.16506438568229886
+        },
+        {
+          "rank": 8,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.16449925848804503
+        },
+        {
+          "rank": 9,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.16435043594236215
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.16289677333737385
+        },
+        {
+          "rank": 11,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.1602297908468853
+        },
+        {
+          "rank": 12,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.1590433939721843
+        },
+        {
+          "rank": 13,
+          "app_id": "369869",
+          "game_title": "The Two Heirs",
+          "score": 0.15719989269677692
+        },
+        {
+          "rank": 14,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.1559970163427586
+        },
+        {
+          "rank": 15,
+          "app_id": "8130",
+          "game_title": "Die Fugger",
+          "score": 0.1549679444396231
+        },
+        {
+          "rank": 16,
+          "app_id": "26",
+          "game_title": "Age of Renaissance",
+          "score": 0.15436175889720619
+        },
+        {
+          "rank": 17,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.15162721077439056
+        },
+        {
+          "rank": 18,
+          "app_id": "284818",
+          "game_title": "Caylus 1303",
+          "score": 0.15026801079242083
+        },
+        {
+          "rank": 19,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.14767487005787314
+        },
+        {
+          "rank": 20,
+          "app_id": "218703",
+          "game_title": "Import / Export: Capital Expansion",
+          "score": 0.14754523303254563
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.053634636875358,
+        "sorting_seconds": 0.010184685001149774,
+        "total_seconds": 4.063819321876508,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 3.6929519928166696
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.228089129303033
+        },
+        {
+          "rank": 3,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 3.187498789514387
+        },
+        {
+          "rank": 4,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 3.180542680182211
+        },
+        {
+          "rank": 5,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 3.1586331076872707
+        },
+        {
+          "rank": 6,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 3.1107193559417827
+        },
+        {
+          "rank": 7,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 3.039760621555949
+        },
+        {
+          "rank": 8,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 3.0365678311190902
+        },
+        {
+          "rank": 9,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 3.0330688346157646
+        },
+        {
+          "rank": 10,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 2.991614445508766
+        },
+        {
+          "rank": 11,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 2.9657145244709664
+        },
+        {
+          "rank": 12,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 2.93426260616054
+        },
+        {
+          "rank": 13,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 2.8168784781147886
+        },
+        {
+          "rank": 14,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 2.8111224458948127
+        },
+        {
+          "rank": 15,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 2.801235884284854
+        },
+        {
+          "rank": 16,
+          "app_id": "306040",
+          "game_title": "Merv: The Heart of the Silk Road",
+          "score": 2.791528152423626
+        },
+        {
+          "rank": 17,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 2.781603002945551
+        },
+        {
+          "rank": 18,
+          "app_id": "36634",
+          "game_title": "Rice Wars",
+          "score": 2.7736500650555236
+        },
+        {
+          "rank": 19,
+          "app_id": "200511",
+          "game_title": "After the Empire",
+          "score": 2.7657400294711376
+        },
+        {
+          "rank": 20,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 2.7504501135135677
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.1411299248138675,
+        "sorting_seconds": 0.007238218997372314,
+        "total_seconds": 4.14836814381124,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.2272641120699382
+        },
+        {
+          "rank": 2,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.21668018959826799
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.20027935590823714
+        },
+        {
+          "rank": 4,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.19393928299850866
+        },
+        {
+          "rank": 5,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.19062126931138001
+        },
+        {
+          "rank": 6,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.188083134401468
+        },
+        {
+          "rank": 7,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.18217865068293193
+        },
+        {
+          "rank": 8,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.18162520814114053
+        },
+        {
+          "rank": 9,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.17743998511496076
+        },
+        {
+          "rank": 10,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.17476522706669162
+        },
+        {
+          "rank": 11,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.17412866854287795
+        },
+        {
+          "rank": 12,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.17189375433296772
+        },
+        {
+          "rank": 13,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.17165375461895355
+        },
+        {
+          "rank": 14,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.1714364513833343
+        },
+        {
+          "rank": 15,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.16772013462126856
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.16721864107599782
+        },
+        {
+          "rank": 17,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.16597766675875517
+        },
+        {
+          "rank": 18,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.16580172460784198
+        },
+        {
+          "rank": 19,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.1639768674965264
+        },
+        {
+          "rank": 20,
+          "app_id": "192324",
+          "game_title": "Rory's Story Cubes: Medieval",
+          "score": 0.16224944699539356
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.093217514804564,
+        "sorting_seconds": 0.010824870012584142,
+        "total_seconds": 4.104042384817149,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 7.321653157801752
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 6.561260668708158
+        },
+        {
+          "rank": 3,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 6.3650386933095255
+        },
+        {
+          "rank": 4,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 6.342837032931094
+        },
+        {
+          "rank": 5,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 6.339624154668272
+        },
+        {
+          "rank": 6,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 6.321192315283188
+        },
+        {
+          "rank": 7,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 6.210913930318338
+        },
+        {
+          "rank": 8,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 6.1853827057497
+        },
+        {
+          "rank": 9,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 6.163297390133534
+        },
+        {
+          "rank": 10,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 6.138259427871899
+        },
+        {
+          "rank": 11,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 6.064152560376936
+        },
+        {
+          "rank": 12,
+          "app_id": "13122",
+          "game_title": "Antiquity",
+          "score": 5.944477386794603
+        },
+        {
+          "rank": 13,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 5.768213889531924
+        },
+        {
+          "rank": 14,
+          "app_id": "236457",
+          "game_title": "Architects of the West Kingdom",
+          "score": 5.698206338238208
+        },
+        {
+          "rank": 15,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 5.680848628114301
+        },
+        {
+          "rank": 16,
+          "app_id": "306040",
+          "game_title": "Merv: The Heart of the Silk Road",
+          "score": 5.663688976541157
+        },
+        {
+          "rank": 17,
+          "app_id": "73439",
+          "game_title": "Troyes",
+          "score": 5.650851060775465
+        },
+        {
+          "rank": 18,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 5.6435519918431165
+        },
+        {
+          "rank": 19,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 5.632210490410331
+        },
+        {
+          "rank": 20,
+          "app_id": "212516",
+          "game_title": "Keyper",
+          "score": 5.5935465165768115
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.185276640753727,
+        "sorting_seconds": 0.007223671011161059,
+        "total_seconds": 4.1925003117648885,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.2724492203236288
+        },
+        {
+          "rank": 2,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.2650915230816319
+        },
+        {
+          "rank": 3,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.2605598285529367
+        },
+        {
+          "rank": 4,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.2557323029206767
+        },
+        {
+          "rank": 5,
+          "app_id": "21355",
+          "game_title": "Himalaya: The 5-6 Player Expansion",
+          "score": 0.24895538235967016
+        },
+        {
+          "rank": 6,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.2433232375317835
+        },
+        {
+          "rank": 7,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.2404416523139647
+        },
+        {
+          "rank": 8,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.24035364031861112
+        },
+        {
+          "rank": 9,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.23783851416073082
+        },
+        {
+          "rank": 10,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.23614245870669684
+        },
+        {
+          "rank": 11,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.2270279216994041
+        },
+        {
+          "rank": 12,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.22571839480218248
+        },
+        {
+          "rank": 13,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.22475139098680966
+        },
+        {
+          "rank": 14,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.22355614384368905
+        },
+        {
+          "rank": 15,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.2208889232989965
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.2167827016328216
+        },
+        {
+          "rank": 17,
+          "app_id": "225316",
+          "game_title": "Discovery: The Era of Voyage",
+          "score": 0.21399910372496841
+        },
+        {
+          "rank": 18,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.21355274716202796
+        },
+        {
+          "rank": 19,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 0.2134157145495778
+        },
+        {
+          "rank": 20,
+          "app_id": "847",
+          "game_title": "Feudal",
+          "score": 0.2133743400193896
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.20798825075326,
+        "sorting_seconds": 0.008771298002102412,
+        "total_seconds": 4.216759548755363,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "163839",
+          "game_title": "Feudum",
+          "score": 3.4847120328922463
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.004705544131622
+        },
+        {
+          "rank": 3,
+          "app_id": "78733",
+          "game_title": "Key Market",
+          "score": 3.0031801763776658
+        },
+        {
+          "rank": 4,
+          "app_id": "385610",
+          "game_title": "Kutná Hora: The City of Silver",
+          "score": 2.9895395882311955
+        },
+        {
+          "rank": 5,
+          "app_id": "911",
+          "game_title": "Empires of the Middle Ages",
+          "score": 2.9689457648113833
+        },
+        {
+          "rank": 6,
+          "app_id": "348",
+          "game_title": "Merchants of the Middle Ages",
+          "score": 2.926924216001107
+        },
+        {
+          "rank": 7,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 2.856312694391448
+        },
+        {
+          "rank": 8,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 2.851787703851893
+        },
+        {
+          "rank": 9,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 2.813544869751236
+        },
+        {
+          "rank": 10,
+          "app_id": "303954",
+          "game_title": "Pax Viking",
+          "score": 2.7976825151065725
+        },
+        {
+          "rank": 11,
+          "app_id": "70149",
+          "game_title": "Ora et Labora",
+          "score": 2.771042795518956
+        },
+        {
+          "rank": 12,
+          "app_id": "37231",
+          "game_title": "Comuni",
+          "score": 2.7359837821043347
+        },
+        {
+          "rank": 13,
+          "app_id": "397099",
+          "game_title": "The Gilded Realms",
+          "score": 2.6727981479974177
+        },
+        {
+          "rank": 14,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 2.622991805298406
+        },
+        {
+          "rank": 15,
+          "app_id": "199383",
+          "game_title": "Calimala",
+          "score": 2.6130016900247965
+        },
+        {
+          "rank": 16,
+          "app_id": "306040",
+          "game_title": "Merv: The Heart of the Silk Road",
+          "score": 2.6068967168827117
+        },
+        {
+          "rank": 17,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 2.5976280159503915
+        },
+        {
+          "rank": 18,
+          "app_id": "36634",
+          "game_title": "Rice Wars",
+          "score": 2.5971612859241158
+        },
+        {
+          "rank": 19,
+          "app_id": "200511",
+          "game_title": "After the Empire",
+          "score": 2.5897545699692546
+        },
+        {
+          "rank": 20,
+          "app_id": "295535",
+          "game_title": "Dark Ages: Heritage of Charlemagne",
+          "score": 2.572088919679527
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 4.30242596178141,
+        "sorting_seconds": 0.05384222499560565,
+        "total_seconds": 4.356268186777015,
+        "documents_ranked": 5947
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "255042",
+          "game_title": "Medieval Realms",
+          "score": 0.225259837252493
+        },
+        {
+          "rank": 2,
+          "app_id": "296",
+          "game_title": "Medieval Merchant",
+          "score": 0.20589557944402553
+        },
+        {
+          "rank": 3,
+          "app_id": "216849",
+          "game_title": "Dominion (Second Edition) Big Box",
+          "score": 0.18658638348775408
+        },
+        {
+          "rank": 4,
+          "app_id": "17855",
+          "game_title": "Castle Keep",
+          "score": 0.17935650370067377
+        },
+        {
+          "rank": 5,
+          "app_id": "1014",
+          "game_title": "Fief 2",
+          "score": 0.17639942583017743
+        },
+        {
+          "rank": 6,
+          "app_id": "345520",
+          "game_title": "EKONOS (Second Edition)",
+          "score": 0.17604400680668547
+        },
+        {
+          "rank": 7,
+          "app_id": "56707",
+          "game_title": "Colonia",
+          "score": 0.17227696535366527
+        },
+        {
+          "rank": 8,
+          "app_id": "45319",
+          "game_title": "Alcazar",
+          "score": 0.17094085274946336
+        },
+        {
+          "rank": 9,
+          "app_id": "17452",
+          "game_title": "The Black Prince: The Battle of Navarette, 1367",
+          "score": 0.17031777331211453
+        },
+        {
+          "rank": 10,
+          "app_id": "450923",
+          "game_title": "The Danes",
+          "score": 0.16946365999963697
+        },
+        {
+          "rank": 11,
+          "app_id": "46323",
+          "game_title": "Warlords of Europe",
+          "score": 0.16629047497514415
+        },
+        {
+          "rank": 12,
+          "app_id": "27385",
+          "game_title": "Alchemist",
+          "score": 0.1640301866333909
+        },
+        {
+          "rank": 13,
+          "app_id": "8989",
+          "game_title": "Hansa",
+          "score": 0.1633425452360501
+        },
+        {
+          "rank": 14,
+          "app_id": "183840",
+          "game_title": "Oh My Goods!",
+          "score": 0.16262472685766813
+        },
+        {
+          "rank": 15,
+          "app_id": "192324",
+          "game_title": "Rory's Story Cubes: Medieval",
+          "score": 0.16089820051307852
+        },
+        {
+          "rank": 16,
+          "app_id": "27173",
+          "game_title": "Vikings",
+          "score": 0.15798932932104245
+        },
+        {
+          "rank": 17,
+          "app_id": "248",
+          "game_title": "Blood Royale",
+          "score": 0.15627655793394368
+        },
+        {
+          "rank": 18,
+          "app_id": "160608",
+          "game_title": "Dungeon Bazar",
+          "score": 0.1559542208084309
+        },
+        {
+          "rank": 19,
+          "app_id": "91873",
+          "game_title": "Strasbourg",
+          "score": 0.1545307186931468
+        },
+        {
+          "rank": 20,
+          "app_id": "16471",
+          "game_title": "Great Medieval Battles Bannockburn and Angorra",
+          "score": 0.15390781220493935
+        }
+      ]
+    }
+  }
+}

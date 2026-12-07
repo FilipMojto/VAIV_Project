@@ -1,0 +1,311 @@
+﻿query_id	retrieval_system	configuration	rank	app_id	game_title	score	relevance_grade	binary_relevant
+Q01	tfidf	tf_natural__idf_classic__norm_none	1	157789	Pandemic: Contagion	23.25543897073087	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	2	161936	Pandemic Legacy: Season 1	16.42296254119703	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	3	30549	Pandemic	10.509822672372978	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	4	150658	Pandemic: The Cure	8.671149550953409	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	5	230765	Side Effects	7.751812990243623	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	6	35047	Black Death v1.01	7.751812990243623	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	7	187273	The Dresden Files Cooperative Card Game	6.435355924968496	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	8	175095	Dawn of the Zeds (Third Edition)	6.087211887538867	0	0
+Q01	tfidf	tf_natural__idf_classic__norm_none	9	373106	Sky Team	5.51601936425871	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_none	10	195162	Plague Inc.: The Board Game	5.1678753268290825	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	1	157789	Pandemic: Contagion	0.4490378194838718	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	2	161936	Pandemic Legacy: Season 1	0.2946201903349224	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	3	35047	Black Death v1.01	0.2667252672562674	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	4	230765	Side Effects	0.25599335065751494	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	5	300765	Quiz Club	0.22878070299053188	0	0
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	6	150658	Pandemic: The Cure	0.22125319138404545	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	7	451578	Schätz it: Junior	0.21418822238815913	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	8	30549	Pandemic	0.20625285360226164	2	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	9	6932	Hi Ho! Cherry-O	0.18652483707118123	1	1
+Q01	tfidf	tf_natural__idf_classic__norm_euclidean	10	436055	Чёрная книга (Black Book: The Board Game)	0.1811675669877647	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	1	157789	Pandemic: Contagion	32.17160020654252	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	2	161936	Pandemic Legacy: Season 1	23.366890313948183	2	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	3	30549	Pandemic	16.48133726427367	2	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	4	187273	The Dresden Files Cooperative Card Game	13.434097900438816	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	5	150658	Pandemic: The Cure	12.643023578434006	2	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	6	373106	Sky Team	11.514941057518985	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	7	230765	Side Effects	10.723866735514175	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	8	35047	Black Death v1.01	10.723866735514175	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	9	15062	Shadows over Camelot	9.595784214599155	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_none	10	219100	UBOOT: The Board Game	9.595784214599155	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	1	157789	Pandemic: Contagion	0.3912336948965745	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	2	300765	Quiz Club	0.28690658209344516	0	0
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	3	451578	Schätz it: Junior	0.2611829092951698	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	4	6932	Hi Ho! Cherry-O	0.24760742818138706	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	5	230765	Side Effects	0.23473633184247122	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	6	161936	Pandemic Legacy: Season 1	0.22981276603172288	2	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	7	448906	Osmosis	0.22222459550110416	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	8	35047	Black Death v1.01	0.2213062276221282	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	9	436055	Чёрная книга (Black Book: The Board Game)	0.21445533060791724	1	1
+Q01	tfidf	tf_natural__idf_smoothed__norm_euclidean	10	434141	Flow	0.19210524691135858	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	1	157789	Pandemic: Contagion	23.245237664769494	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	2	161936	Pandemic Legacy: Season 1	16.36044183294524	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	3	30549	Pandemic	10.339262724219907	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	4	150658	Pandemic: The Cure	8.612029278022078	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	5	230765	Side Effects	7.748412554923164	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	6	35047	Black Death v1.01	7.748412554923164	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	7	187273	The Dresden Files Cooperative Card Game	6.045317061692398	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	8	175095	Dawn of the Zeds (Third Edition)	6.029225093047691	0	0
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	9	373106	Sky Team	5.181700338593484	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_none	10	195162	Plague Inc.: The Board Game	5.165608369948776	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	1	157789	Pandemic: Contagion	0.4542977660205937	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	2	161936	Pandemic Legacy: Season 1	0.30146646658145393	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	3	35047	Black Death v1.01	0.269664477546104	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	4	230765	Side Effects	0.2583667585671046	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	5	150658	Pandemic: The Cure	0.22529127574244506	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	6	300765	Quiz Club	0.21787156539050823	0	0
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	7	30549	Pandemic	0.21289826228388012	2	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	8	451578	Schätz it: Junior	0.20341713458799007	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	9	6932	Hi Ho! Cherry-O	0.1767110078974716	1	1
+Q01	tfidf	tf_natural__idf_probabilistic__norm_euclidean	10	436055	Чёрная книга (Black Book: The Board Game)	0.1732172489236603	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	1	161936	Pandemic Legacy: Season 1	5.513968547823742	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	2	30549	Pandemic	5.174760817565577	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	3	157789	Pandemic: Contagion	5.049640823586018	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	4	150658	Pandemic: The Cure	4.736125804210065	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	5	175095	Dawn of the Zeds (Third Edition)	4.281116967738003	0	0
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	6	230765	Side Effects	3.81678924350028	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	7	35047	Black Death v1.01	3.81678924350028	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	8	198928	Iberia	3.7800221050085323	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	9	301919	Pandemic: Hot Zone – North America	3.7800221050085323	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_none	10	144826	Zombie 15'	3.5032742241243264	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	1	207310	Infected	0.19279750856274724	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.19159880156797285	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	3	161936	Pandemic Legacy: Season 1	0.18789760678628742	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	4	157789	Pandemic: Contagion	0.1801372819215811	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	5	150658	Pandemic: The Cure	0.17973383770482443	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	6	230765	Side Effects	0.17792127366776508	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	7	30549	Pandemic	0.17279522568922606	2	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	8	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.17199899207412694	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	9	35047	Black Death v1.01	0.16946921089360562	1	1
+Q01	tfidf	tf_logarithmic__idf_classic__norm_euclidean	10	175095	Dawn of the Zeds (Third Edition)	0.15900849128486771	0	0
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	1	161936	Pandemic Legacy: Season 1	8.275375857820528	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	2	30549	Pandemic	8.11497785975395	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	3	150658	Pandemic: The Cure	7.199307338856213	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	4	157789	Pandemic: Contagion	6.985678746701373	1	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	5	175095	Dawn of the Zeds (Third Edition)	6.569847607055538	0	0
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	6	198928	Iberia	6.071502864193879	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	7	301919	Pandemic: Hot Zone – North America	6.071502864193879	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	8	144826	Zombie 15'	5.493779088091222	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	9	198985	Day Night Z	5.493779088091222	1	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_none	10	205716	New Angeles	5.493779088091222	0	0
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	1	301919	Pandemic: Hot Zone – North America	0.20573931483986807	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	2	207310	Infected	0.19463930716956007	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	3	150658	Pandemic: The Cure	0.1789123296547538	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	4	161936	Pandemic Legacy: Season 1	0.17838123834442077	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	5	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.17801799559546697	1	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	6	30549	Pandemic	0.1743984364806015	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	7	419293	Medical Mysteries: Miami Flatline	0.17015913107216107	2	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	8	230765	Side Effects	0.16998763373075648	1	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	9	157789	Pandemic: Contagion	0.16652399533048817	1	1
+Q01	tfidf	tf_logarithmic__idf_smoothed__norm_euclidean	10	335541	We Care: A Grizzled Game	0.16543879115764865	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	1	161936	Pandemic Legacy: Season 1	5.456233214107231	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	2	30549	Pandemic	5.090781576025314	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	3	157789	Pandemic: Contagion	5.047425731834738	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	4	150658	Pandemic: The Cure	4.678731681503477	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	5	175095	Dawn of the Zeds (Third Edition)	4.223922440677055	0	0
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	6	230765	Side Effects	3.815114958404563	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	7	35047	Black Death v1.01	3.815114958404563	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	8	198928	Iberia	3.7063954464831097	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	9	301919	Pandemic: Hot Zone – North America	3.7063954464831097	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_none	10	144826	Zombie 15'	3.446420908073302	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	1	207310	Infected	0.19158082913093588	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.18933262670590495	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	3	161936	Pandemic Legacy: Season 1	0.1883716268567459	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	4	157789	Pandemic: Contagion	0.18178304604339204	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	5	150658	Pandemic: The Cure	0.17962766262630236	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	6	230765	Side Effects	0.17936382134890416	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	7	30549	Pandemic	0.17194049549888665	2	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	8	35047	Black Death v1.01	0.17104845691436618	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	9	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.1708660516109696	1	1
+Q01	tfidf	tf_logarithmic__idf_probabilistic__norm_euclidean	10	175095	Dawn of the Zeds (Third Edition)	0.15825291546382417	0	0
+Q01	tfidf	tf_maximum__idf_classic__norm_none	1	161936	Pandemic Legacy: Season 1	2.0557660480102564	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	2	144826	Zombie 15'	2.0018709852139005	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	3	301919	Pandemic: Hot Zone – North America	1.997337711219614	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	4	30549	Pandemic	1.946263457846848	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	5	230765	Side Effects	1.9379532475609058	1	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	6	175095	Dawn of the Zeds (Third Edition)	1.9306727558133066	0	0
+Q01	tfidf	tf_maximum__idf_classic__norm_none	7	419293	Medical Mysteries: Miami Flatline	1.9268008232683795	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	8	198928	Iberia	1.90958749723481	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	9	150658	Pandemic: The Cure	1.9011396905268771	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_none	10	205716	New Angeles	1.8976068714006766	0	0
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	1	207310	Infected	0.2007597519241062	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.19280198843106425	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.1818606168094872	1	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	4	228452	Adamastor	0.16502404013898578	1	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	5	335541	We Care: A Grizzled Game	0.16122331153644817	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	6	144826	Zombie 15'	0.16120339665535172	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	7	419293	Medical Mysteries: Miami Flatline	0.16076456180836182	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	8	230765	Side Effects	0.15967714212941148	1	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	9	150658	Pandemic: The Cure	0.14966998427060868	2	1
+Q01	tfidf	tf_maximum__idf_classic__norm_euclidean	10	198928	Iberia	0.14875265531293067	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	1	161936	Pandemic Legacy: Season 1	3.179609735044652	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	2	301919	Pandemic: Hot Zone – North America	3.15871931799067	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	3	144826	Zombie 15'	3.1393023360521273	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	4	30549	Pandemic	3.052099493384013	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	5	419293	Medical Mysteries: Miami Flatline	3.0215784984501726	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	6	175095	Dawn of the Zeds (Third Edition)	3.013607230318041	0	0
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	7	198928	Iberia	3.0116372558674342	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	8	205716	New Angeles	2.9757970060494117	0	0
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	9	207310	Infected	2.9757970060494117	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_none	10	335541	We Care: A Grizzled Game	2.9757970060494117	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	1	207310	Infected	0.203624633552425	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.20358009587869783	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.18780723714691272	1	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	4	419293	Medical Mysteries: Miami Flatline	0.17694406131791687	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	5	335541	We Care: A Grizzled Game	0.17521029920988737	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	6	228452	Adamastor	0.16658079754971813	1	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	7	144826	Zombie 15'	0.16537998073843027	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	8	198928	Iberia	0.16045550129704758	2	1
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	9	300765	Quiz Club	0.15685679479348946	0	0
+Q01	tfidf	tf_maximum__idf_smoothed__norm_euclidean	10	150658	Pandemic: The Cure	0.15481413300556518	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	1	161936	Pandemic Legacy: Season 1	2.026181599091193	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	2	144826	Zombie 15'	1.9693833760418868	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	3	301919	Pandemic: Hot Zone – North America	1.9626569891017742	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	4	230765	Side Effects	1.937103138730791	1	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	5	30549	Pandemic	1.9146782822629458	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	6	175095	Dawn of the Zeds (Third Edition)	1.9005406038321713	0	0
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	7	419293	Medical Mysteries: Miami Flatline	1.8955314994403163	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	8	198928	Iberia	1.8771403694356588	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	9	150658	Pandemic: The Cure	1.871693717450825	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_none	10	205716	New Angeles	1.8668113252063718	0	0
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	1	207310	Infected	0.19944057642981367	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.19098761794458713	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.18067002071810068	1	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	4	228452	Adamastor	0.16416737027887618	1	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	5	230765	Side Effects	0.1609265485731033	1	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	6	144826	Zombie 15'	0.16015907642207675	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	7	335541	We Care: A Grizzled Game	0.15942683746500608	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	8	419293	Medical Mysteries: Miami Flatline	0.15894563319284333	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	9	150658	Pandemic: The Cure	0.1488497853757472	2	1
+Q01	tfidf	tf_maximum__idf_probabilistic__norm_euclidean	10	198928	Iberia	0.14733038282541738	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	1	144826	Zombie 15'	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	2	150658	Pandemic: The Cure	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	3	161936	Pandemic Legacy: Season 1	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	4	175095	Dawn of the Zeds (Third Edition)	3.5032742241243264	0	0
+Q01	tfidf	tf_boolean__idf_classic__norm_none	5	198928	Iberia	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	6	198985	Day Night Z	3.5032742241243264	1	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	7	205716	New Angeles	3.5032742241243264	0	0
+Q01	tfidf	tf_boolean__idf_classic__norm_none	8	207310	Infected	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	9	228452	Adamastor	3.5032742241243264	1	1
+Q01	tfidf	tf_boolean__idf_classic__norm_none	10	301919	Pandemic: Hot Zone – North America	3.5032742241243264	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	1	207310	Infected	0.20607066066860452	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.20064718088653025	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.18570464318265933	1	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	4	419293	Medical Mysteries: Miami Flatline	0.16810047322390892	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	5	228452	Adamastor	0.16782968099199502	1	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	6	335541	We Care: A Grizzled Game	0.16513825581725955	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	7	144826	Zombie 15'	0.16439791540333043	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	8	198928	Iberia	0.15005206340035246	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	9	150658	Pandemic: The Cure	0.1442399218367113	2	1
+Q01	tfidf	tf_boolean__idf_classic__norm_euclidean	10	270971	Era: Medieval Age	0.1424703728067118	0	0
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	1	144826	Zombie 15'	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	2	150658	Pandemic: The Cure	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	3	161936	Pandemic Legacy: Season 1	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	4	175095	Dawn of the Zeds (Third Edition)	5.493779088091222	0	0
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	5	198928	Iberia	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	6	198985	Day Night Z	5.493779088091222	1	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	7	205716	New Angeles	5.493779088091222	0	0
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	8	207310	Infected	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	9	228452	Adamastor	5.493779088091222	1	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_none	10	301919	Pandemic: Hot Zone – North America	5.493779088091222	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	1	207310	Infected	0.20959576829869164	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.20953711376997042	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.19229641980705392	1	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	4	419293	Medical Mysteries: Miami Flatline	0.18464913019021265	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	5	335541	We Care: A Grizzled Game	0.1796025240555991	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	6	228452	Adamastor	0.17038671924061413	1	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	7	144826	Zombie 15'	0.1692740675354283	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	8	198928	Iberia	0.16062635635519074	2	1
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	9	205716	New Angeles	0.15105514423799088	0	0
+Q01	tfidf	tf_boolean__idf_smoothed__norm_euclidean	10	150658	Pandemic: The Cure	0.15060560177162316	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	1	144826	Zombie 15'	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	2	150658	Pandemic: The Cure	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	3	161936	Pandemic Legacy: Season 1	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	4	175095	Dawn of the Zeds (Third Edition)	3.446420908073302	0	0
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	5	198928	Iberia	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	6	198985	Day Night Z	3.446420908073302	1	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	7	205716	New Angeles	3.446420908073302	0	0
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	8	207310	Infected	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	9	228452	Adamastor	3.446420908073302	1	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_none	10	301919	Pandemic: Hot Zone – North America	3.446420908073302	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	1	207310	Infected	0.20473001902710264	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.19911728727875092	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	3	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.1844690323302129	1	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	4	228452	Adamastor	0.1668585374207434	1	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	5	419293	Medical Mysteries: Miami Flatline	0.16625151935742488	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	6	144826	Zombie 15'	0.163321635288463	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	7	335541	We Care: A Grizzled Game	0.16329720807226766	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	8	198928	Iberia	0.1487503590350997	2	1
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	9	270971	Era: Medieval Age	0.14402704276240202	0	0
+Q01	tfidf	tf_boolean__idf_probabilistic__norm_euclidean	10	150658	Pandemic: The Cure	0.14329237238000858	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	1	161936	Pandemic Legacy: Season 1	4.216418857134053	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	2	30549	Pandemic	3.964161281809113	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	3	157789	Pandemic: Contagion	3.952210084848854	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	4	150658	Pandemic: The Cure	3.7662866934176686	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	5	175095	Dawn of the Zeds (Third Edition)	3.748951272423658	0	0
+Q01	tfidf	tf_log_average__idf_classic__norm_none	6	198928	Iberia	3.3038626387463728	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	7	35047	Black Death v1.01	3.2640880219095103	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	8	301919	Pandemic: Hot Zone – North America	3.230065595825113	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	9	230765	Side Effects	3.184630723666223	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_none	10	144826	Zombie 15'	3.183981360370628	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	1	207310	Infected	0.19279750856274722	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.19159880156797285	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	3	161936	Pandemic Legacy: Season 1	0.18789760678628736	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	4	157789	Pandemic: Contagion	0.18013728192158104	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	5	150658	Pandemic: The Cure	0.17973383770482443	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	6	230765	Side Effects	0.17792127366776506	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	7	30549	Pandemic	0.172795225689226	2	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	8	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.1719989920741269	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	9	35047	Black Death v1.01	0.16946921089360562	1	1
+Q01	tfidf	tf_log_average__idf_classic__norm_euclidean	10	175095	Dawn of the Zeds (Third Edition)	0.15900849128486766	0	0
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	1	161936	Pandemic Legacy: Season 1	6.328010490839261	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	2	30549	Pandemic	6.216534863829411	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	3	175095	Dawn of the Zeds (Third Edition)	5.753180474093437	0	0
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	4	150658	Pandemic: The Cure	5.725070775792188	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	5	157789	Pandemic: Contagion	5.467491838879135	1	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	6	198928	Iberia	5.306691579256379	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	7	301919	Pandemic: Hot Zone – North America	5.1881581566946995	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	8	144826	Zombie 15'	4.993069082066705	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	9	419293	Medical Mysteries: Miami Flatline	4.827855768899896	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_none	10	205716	New Angeles	4.7417370875988425	0	0
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	1	301919	Pandemic: Hot Zone – North America	0.20573931483986813	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	2	207310	Infected	0.19463930716956007	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	3	150658	Pandemic: The Cure	0.17891232965475365	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	4	161936	Pandemic Legacy: Season 1	0.17838123834442074	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	5	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.178017995595467	1	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	6	30549	Pandemic	0.1743984364806015	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	7	419293	Medical Mysteries: Miami Flatline	0.1701591310721611	2	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	8	230765	Side Effects	0.16998763373075637	1	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	9	157789	Pandemic: Contagion	0.16652399533048817	1	1
+Q01	tfidf	tf_log_average__idf_smoothed__norm_euclidean	10	335541	We Care: A Grizzled Game	0.1654387911576487	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	1	161936	Pandemic Legacy: Season 1	4.17226982949745	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	2	157789	Pandemic: Contagion	3.9504763956095355	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	3	30549	Pandemic	3.8998284035320037	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	4	150658	Pandemic: The Cure	3.720645439454767	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	5	175095	Dawn of the Zeds (Third Edition)	3.698866330429162	0	0
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	6	35047	Black Death v1.01	3.2626561865165824	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	7	198928	Iberia	3.2395105372082442	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	8	230765	Side Effects	3.183233743268346	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	9	301919	Pandemic: Hot Zone – North America	3.16715090114028	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_none	10	144826	Zombie 15'	3.132309727777559	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	1	207310	Infected	0.1915808291309358	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	2	301919	Pandemic: Hot Zone – North America	0.1893326267059049	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	3	161936	Pandemic Legacy: Season 1	0.1883716268567459	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	4	157789	Pandemic: Contagion	0.18178304604339207	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	5	150658	Pandemic: The Cure	0.1796276626263024	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	6	230765	Side Effects	0.17936382134890416	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	7	30549	Pandemic	0.17194049549888668	2	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	8	35047	Black Death v1.01	0.17104845691436618	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	9	420863	Warhammer 40,000: Darktide – The Miniatures Game	0.1708660516109696	1	1
+Q01	tfidf	tf_log_average__idf_probabilistic__norm_euclidean	10	175095	Dawn of the Zeds (Third Edition)	0.15825291546382422	0	0
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	1	157789	Pandemic: Contagion	4.9536	1	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	2	161936	Pandemic Legacy: Season 1	4.808	2	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	3	301919	Pandemic: Hot Zone – North America	4.5349	2	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	4	30549	Pandemic	4.5215	2	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	5	150658	Pandemic: The Cure	4.4779	2	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	6	230765	Side Effects	4.4235	1	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	7	175095	Dawn of the Zeds (Third Edition)	4.3153	0	0
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	8	35047	Black Death v1.01	4.2063	1	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	9	419293	Medical Mysteries: Miami Flatline	4.1873	2	1
+Q01	lucene_bgg_only	BM25_k1_1.2_b_0.75	10	207310	Infected	4.1132	2	1

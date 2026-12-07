@@ -1,0 +1,4065 @@
+{
+  "created_at": "2026-11-21T02:44:01.883934+01:00",
+  "query": "space exploration",
+  "processed_terms": {
+    "space": 1,
+    "exploration": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 2734,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 3.440400178078562e-05,
+    "candidate_retrieval_seconds": 0.7251387720025377,
+    "document_enrichment_seconds": 8.56135736075521,
+    "ranking_wall_seconds": 70.04952478999621,
+    "total_experiment_seconds": 70.80390696100949
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.0049413130327594,
+        "sorting_seconds": 0.005202031999942847,
+        "total_seconds": 2.010143345032702,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 15.835797480562936
+        },
+        {
+          "rank": 2,
+          "app_id": "71721",
+          "game_title": "Space Hulk: Death Angel – The Card Game",
+          "score": 15.835797480562936
+        },
+        {
+          "rank": 3,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 14.975265774755712
+        },
+        {
+          "rank": 4,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 14.975265774755712
+        },
+        {
+          "rank": 5,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 14.846060138027752
+        },
+        {
+          "rank": 6,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 14.846060138027752
+        },
+        {
+          "rank": 7,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 13.985528432220528
+        },
+        {
+          "rank": 8,
+          "app_id": "266179",
+          "game_title": "Space Gate Odyssey",
+          "score": 13.985528432220528
+        },
+        {
+          "rank": 9,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 13.641819273325138
+        },
+        {
+          "rank": 10,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 13.124996726413304
+        },
+        {
+          "rank": 11,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 12.264465020606078
+        },
+        {
+          "rank": 12,
+          "app_id": "191543",
+          "game_title": "Micro Robots",
+          "score": 11.876848110422202
+        },
+        {
+          "rank": 13,
+          "app_id": "54625",
+          "game_title": "Space Hulk (Third Edition)",
+          "score": 11.876848110422202
+        },
+        {
+          "rank": 14,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 11.274727678070896
+        },
+        {
+          "rank": 15,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 11.274727678070896
+        },
+        {
+          "rank": 16,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 11.145522041342936
+        },
+        {
+          "rank": 17,
+          "app_id": "316655",
+          "game_title": "Warhammer 40,000 (Second Edition)",
+          "score": 10.88711076788702
+        },
+        {
+          "rank": 18,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 10.026579062079794
+        },
+        {
+          "rank": 19,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 10.026579062079794
+        },
+        {
+          "rank": 20,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 10.026579062079794
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8382958201691508,
+        "sorting_seconds": 0.0038765600038459525,
+        "total_seconds": 1.8421723801729968,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.500488192592659
+        },
+        {
+          "rank": 2,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 0.4876697737567997
+        },
+        {
+          "rank": 3,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 0.47997319456679355
+        },
+        {
+          "rank": 4,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 0.46551374191230477
+        },
+        {
+          "rank": 5,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.40306489720929656
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.3905432110905555
+        },
+        {
+          "rank": 7,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 0.3842247596347651
+        },
+        {
+          "rank": 8,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 0.36049282300995944
+        },
+        {
+          "rank": 9,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.3554376730750775
+        },
+        {
+          "rank": 10,
+          "app_id": "449974",
+          "game_title": "Space Lab",
+          "score": 0.35479488127625314
+        },
+        {
+          "rank": 11,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 0.35417726118741066
+        },
+        {
+          "rank": 12,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 0.33294495330209956
+        },
+        {
+          "rank": 13,
+          "app_id": "137238",
+          "game_title": "Time 'n' Space",
+          "score": 0.32789914503185386
+        },
+        {
+          "rank": 14,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 0.31886467622751963
+        },
+        {
+          "rank": 15,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 0.3176245337732395
+        },
+        {
+          "rank": 16,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 0.31179536670147023
+        },
+        {
+          "rank": 17,
+          "app_id": "1331",
+          "game_title": "Showdown Yahtzee",
+          "score": 0.30819827587983856
+        },
+        {
+          "rank": 18,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 0.30616875448143177
+        },
+        {
+          "rank": 19,
+          "app_id": "71721",
+          "game_title": "Space Hulk: Death Angel – The Card Game",
+          "score": 0.30590096946545614
+        },
+        {
+          "rank": 20,
+          "app_id": "54625",
+          "game_title": "Space Hulk (Third Edition)",
+          "score": 0.3053605514566384
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.7699834226659732,
+        "sorting_seconds": 0.0027239799965173006,
+        "total_seconds": 1.7727074026624905,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 31.83234683148423
+        },
+        {
+          "rank": 2,
+          "app_id": "71721",
+          "game_title": "Space Hulk: Death Angel – The Card Game",
+          "score": 31.83234683148423
+        },
+        {
+          "rank": 3,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 29.971947567987094
+        },
+        {
+          "rank": 4,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 29.971947567987094
+        },
+        {
+          "rank": 5,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 29.842825154516465
+        },
+        {
+          "rank": 6,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 29.842825154516465
+        },
+        {
+          "rank": 7,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 27.982425891019332
+        },
+        {
+          "rank": 8,
+          "app_id": "266179",
+          "game_title": "Space Gate Odyssey",
+          "score": 27.982425891019332
+        },
+        {
+          "rank": 9,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 26.638516281404712
+        },
+        {
+          "rank": 10,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 26.122026627522196
+        },
+        {
+          "rank": 11,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 24.26162736402506
+        },
+        {
+          "rank": 12,
+          "app_id": "191543",
+          "game_title": "Micro Robots",
+          "score": 23.874260123613173
+        },
+        {
+          "rank": 13,
+          "app_id": "54625",
+          "game_title": "Space Hulk (Third Edition)",
+          "score": 23.874260123613173
+        },
+        {
+          "rank": 14,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 22.272105687057294
+        },
+        {
+          "rank": 15,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 22.272105687057294
+        },
+        {
+          "rank": 16,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 22.142983273586665
+        },
+        {
+          "rank": 17,
+          "app_id": "316655",
+          "game_title": "Warhammer 40,000 (Second Edition)",
+          "score": 21.884738446645407
+        },
+        {
+          "rank": 18,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 20.024339183148275
+        },
+        {
+          "rank": 19,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 20.024339183148275
+        },
+        {
+          "rank": 20,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 20.024339183148275
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8075272585410858,
+        "sorting_seconds": 0.0031044789939187467,
+        "total_seconds": 1.8106317375350045,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.5371207316207575
+        },
+        {
+          "rank": 2,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.5022587677388596
+        },
+        {
+          "rank": 3,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 0.4760613560731897
+        },
+        {
+          "rank": 4,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.4557863684068419
+        },
+        {
+          "rank": 5,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 0.4546660391197663
+        },
+        {
+          "rank": 6,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 0.44491340245411537
+        },
+        {
+          "rank": 7,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 0.44417455843136827
+        },
+        {
+          "rank": 8,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 0.43345490356581895
+        },
+        {
+          "rank": 9,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 0.4082090192609822
+        },
+        {
+          "rank": 10,
+          "app_id": "449974",
+          "game_title": "Space Lab",
+          "score": 0.39399178842641197
+        },
+        {
+          "rank": 11,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 0.39068401215809473
+        },
+        {
+          "rank": 12,
+          "app_id": "71721",
+          "game_title": "Space Hulk: Death Angel – The Card Game",
+          "score": 0.3821248476273646
+        },
+        {
+          "rank": 13,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 0.38127161732243964
+        },
+        {
+          "rank": 14,
+          "app_id": "54625",
+          "game_title": "Space Hulk (Third Edition)",
+          "score": 0.37825624350165543
+        },
+        {
+          "rank": 15,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 0.3698374659252592
+        },
+        {
+          "rank": 16,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.36790718995813193
+        },
+        {
+          "rank": 17,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 0.36559917348157933
+        },
+        {
+          "rank": 18,
+          "app_id": "1331",
+          "game_title": "Showdown Yahtzee",
+          "score": 0.3573663297957018
+        },
+        {
+          "rank": 19,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.3559260464221766
+        },
+        {
+          "rank": 20,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 0.3476926338336386
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8081560660066316,
+        "sorting_seconds": 0.003820760000962764,
+        "total_seconds": 1.8119768260075944,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 15.085191062528857
+        },
+        {
+          "rank": 2,
+          "app_id": "71721",
+          "game_title": "Space Hulk: Death Angel – The Card Game",
+          "score": 15.085191062528857
+        },
+        {
+          "rank": 3,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 14.284137101867788
+        },
+        {
+          "rank": 4,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 14.284137101867788
+        },
+        {
+          "rank": 5,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 14.142366621120804
+        },
+        {
+          "rank": 6,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 14.142366621120804
+        },
+        {
+          "rank": 7,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 13.341312660459735
+        },
+        {
+          "rank": 8,
+          "app_id": "266179",
+          "game_title": "Space Gate Odyssey",
+          "score": 13.341312660459735
+        },
+        {
+          "rank": 9,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 13.107340622786607
+        },
+        {
+          "rank": 10,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 12.540258699798667
+        },
+        {
+          "rank": 11,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 11.739204739137598
+        },
+        {
+          "rank": 12,
+          "app_id": "191543",
+          "game_title": "Micro Robots",
+          "score": 11.313893296896643
+        },
+        {
+          "rank": 13,
+          "app_id": "54625",
+          "game_title": "Space Hulk (Third Edition)",
+          "score": 11.313893296896643
+        },
+        {
+          "rank": 14,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 10.796380297729545
+        },
+        {
+          "rank": 15,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 10.796380297729545
+        },
+        {
+          "rank": 16,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 10.654609816982559
+        },
+        {
+          "rank": 17,
+          "app_id": "316655",
+          "game_title": "Warhammer 40,000 (Second Edition)",
+          "score": 10.37106885548859
+        },
+        {
+          "rank": 18,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 9.57001489482752
+        },
+        {
+          "rank": 19,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 9.57001489482752
+        },
+        {
+          "rank": 20,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 9.57001489482752
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8416429806966335,
+        "sorting_seconds": 0.0031163169915089384,
+        "total_seconds": 1.8447592976881424,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.4925457096463798
+        },
+        {
+          "rank": 2,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 0.4824854627752569
+        },
+        {
+          "rank": 3,
+          "app_id": "151220",
+          "game_title": "Monopolino",
+          "score": 0.4715808680795634
+        },
+        {
+          "rank": 4,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 0.4613189426003342
+        },
+        {
+          "rank": 5,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.39025312954542857
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.3790501825555579
+        },
+        {
+          "rank": 7,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 0.3719940830533622
+        },
+        {
+          "rank": 8,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 0.3520861670569102
+        },
+        {
+          "rank": 9,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.34694915035886315
+        },
+        {
+          "rank": 10,
+          "app_id": "449974",
+          "game_title": "Space Lab",
+          "score": 0.3443453224075398
+        },
+        {
+          "rank": 11,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 0.3434398730149809
+        },
+        {
+          "rank": 12,
+          "app_id": "137238",
+          "game_title": "Time 'n' Space",
+          "score": 0.3236594349796114
+        },
+        {
+          "rank": 13,
+          "app_id": "165838",
+          "game_title": "Space Hulk (Fourth Edition)",
+          "score": 0.32005908069052025
+        },
+        {
+          "rank": 14,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 0.30816164941776814
+        },
+        {
+          "rank": 15,
+          "app_id": "2163",
+          "game_title": "Space Hulk",
+          "score": 0.3076061560863128
+        },
+        {
+          "rank": 16,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 0.30136754763047746
+        },
+        {
+          "rank": 17,
+          "app_id": "1331",
+          "game_title": "Showdown Yahtzee",
+          "score": 0.29888826794966533
+        },
+        {
+          "rank": 18,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 0.2977075280595459
+        },
+        {
+          "rank": 19,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.296595120227387
+        },
+        {
+          "rank": 20,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.29644019107567454
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.750654509785818,
+        "sorting_seconds": 0.0027585039933910593,
+        "total_seconds": 1.753413013779209,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 3.8158122885253425
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 3.587001245450695
+        },
+        {
+          "rank": 3,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 3.536373683819653
+        },
+        {
+          "rank": 4,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 3.536373683819653
+        },
+        {
+          "rank": 5,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 3.4762209507382322
+        },
+        {
+          "rank": 6,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 3.389965167420734
+        },
+        {
+          "rank": 7,
+          "app_id": "184267",
+          "game_title": "On Mars",
+          "score": 3.3782323780536707
+        },
+        {
+          "rank": 8,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 3.363012623578933
+        },
+        {
+          "rank": 9,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 3.3343485146274503
+        },
+        {
+          "rank": 10,
+          "app_id": "418059",
+          "game_title": "SETI: Search for Extraterrestrial Intelligence",
+          "score": 3.3343485146274503
+        },
+        {
+          "rank": 11,
+          "app_id": "68305",
+          "game_title": "High Frontier Expansion",
+          "score": 3.3343485146274503
+        },
+        {
+          "rank": 12,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 3.2819408102995546
+        },
+        {
+          "rank": 13,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 3.2819408102995546
+        },
+        {
+          "rank": 14,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 3.2819408102995546
+        },
+        {
+          "rank": 15,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 3.2545758449032687
+        },
+        {
+          "rank": 16,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 3.2545758449032687
+        },
+        {
+          "rank": 17,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 3.2430460380355752
+        },
+        {
+          "rank": 18,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 3.2430460380355752
+        },
+        {
+          "rank": 19,
+          "app_id": "230",
+          "game_title": "Merchant of Venus",
+          "score": 3.238433055887807
+        },
+        {
+          "rank": 20,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 3.2156810726392893
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.798281902258168,
+        "sorting_seconds": 0.003549860994098708,
+        "total_seconds": 1.8018317632522667,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.22623976470288115
+        },
+        {
+          "rank": 2,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.21508983061606873
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.21069469541430003
+        },
+        {
+          "rank": 4,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.20911534201663282
+        },
+        {
+          "rank": 5,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.2054414388024718
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.201303601346359
+        },
+        {
+          "rank": 7,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.19026118780370538
+        },
+        {
+          "rank": 8,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.18991314871669757
+        },
+        {
+          "rank": 9,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.18578703517556322
+        },
+        {
+          "rank": 10,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.18574187354141744
+        },
+        {
+          "rank": 11,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.18505114335499387
+        },
+        {
+          "rank": 12,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.18353415026703981
+        },
+        {
+          "rank": 13,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.18311970595209304
+        },
+        {
+          "rank": 14,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.1799461537654948
+        },
+        {
+          "rank": 15,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.17927270938554202
+        },
+        {
+          "rank": 16,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.1785089565513755
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.17353498014732438
+        },
+        {
+          "rank": 18,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.17316437383428823
+        },
+        {
+          "rank": 19,
+          "app_id": "436516",
+          "game_title": "Merchants of Andromeda",
+          "score": 0.17290939052619092
+        },
+        {
+          "rank": 20,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.16458150132131016
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.7821544404723682,
+        "sorting_seconds": 0.002773031999822706,
+        "total_seconds": 1.7849274724721909,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 7.438132185270046
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 7.017502051754175
+        },
+        {
+          "rank": 3,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 6.91573299951353
+        },
+        {
+          "rank": 4,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 6.91573299951353
+        },
+        {
+          "rank": 5,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 6.817814510122302
+        },
+        {
+          "rank": 6,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 6.644427346378
+        },
+        {
+          "rank": 7,
+          "app_id": "184267",
+          "game_title": "On Mars",
+          "score": 6.581528013704542
+        },
+        {
+          "rank": 8,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 6.5382775152931885
+        },
+        {
+          "rank": 9,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 6.509631869317284
+        },
+        {
+          "rank": 10,
+          "app_id": "418059",
+          "game_title": "SETI: Search for Extraterrestrial Intelligence",
+          "score": 6.509631869317284
+        },
+        {
+          "rank": 11,
+          "app_id": "68305",
+          "game_title": "High Frontier Expansion",
+          "score": 6.509631869317284
+        },
+        {
+          "rank": 12,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 6.427282058535683
+        },
+        {
+          "rank": 13,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 6.427282058535683
+        },
+        {
+          "rank": 14,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 6.427282058535683
+        },
+        {
+          "rank": 15,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 6.388412338968496
+        },
+        {
+          "rank": 16,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 6.388412338968496
+        },
+        {
+          "rank": 17,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 6.332959688929362
+        },
+        {
+          "rank": 18,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 6.332959688929362
+        },
+        {
+          "rank": 19,
+          "app_id": "191177",
+          "game_title": "Space Race: The Card Game",
+          "score": 6.32438021373475
+        },
+        {
+          "rank": 20,
+          "app_id": "266179",
+          "game_title": "Space Gate Odyssey",
+          "score": 6.32438021373475
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8441946928214747,
+        "sorting_seconds": 0.003184711007634178,
+        "total_seconds": 1.847379403829109,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.2715666786251052
+        },
+        {
+          "rank": 2,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.25882423783537367
+        },
+        {
+          "rank": 3,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.2561584188687253
+        },
+        {
+          "rank": 4,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2537568937632311
+        },
+        {
+          "rank": 5,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.25167218577844286
+        },
+        {
+          "rank": 6,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.2503782409553207
+        },
+        {
+          "rank": 7,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.2448457206559514
+        },
+        {
+          "rank": 8,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.23196527125061678
+        },
+        {
+          "rank": 9,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.2315523922585588
+        },
+        {
+          "rank": 10,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.23130134926842255
+        },
+        {
+          "rank": 11,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.22992894730238522
+        },
+        {
+          "rank": 12,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.22831381223086228
+        },
+        {
+          "rank": 13,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.22689769371968802
+        },
+        {
+          "rank": 14,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.22657000435914465
+        },
+        {
+          "rank": 15,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.22584920903732825
+        },
+        {
+          "rank": 16,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.2213499648174932
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.21605087113632665
+        },
+        {
+          "rank": 18,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.2144603247313504
+        },
+        {
+          "rank": 19,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.21432708398315475
+        },
+        {
+          "rank": 20,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.20981627257245994
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8331532048177905,
+        "sorting_seconds": 0.01068597899575252,
+        "total_seconds": 1.843839183813543,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 3.668177345909269
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 3.4445858146142294
+        },
+        {
+          "rank": 3,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 3.3963579662111645
+        },
+        {
+          "rank": 4,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 3.3963579662111645
+        },
+        {
+          "rank": 5,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 3.3357654449473357
+        },
+        {
+          "rank": 6,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 3.25359812920655
+        },
+        {
+          "rank": 7,
+          "app_id": "184267",
+          "game_title": "On Mars",
+          "score": 3.2480474480080304
+        },
+        {
+          "rank": 8,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 3.235360261469599
+        },
+        {
+          "rank": 9,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 3.20390865758337
+        },
+        {
+          "rank": 10,
+          "app_id": "418059",
+          "game_title": "SETI: Search for Extraterrestrial Intelligence",
+          "score": 3.20390865758337
+        },
+        {
+          "rank": 11,
+          "app_id": "68305",
+          "game_title": "High Frontier Expansion",
+          "score": 3.20390865758337
+        },
+        {
+          "rank": 12,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 3.1506940557880823
+        },
+        {
+          "rank": 13,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 3.1506940557880823
+        },
+        {
+          "rank": 14,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 3.1506940557880823
+        },
+        {
+          "rank": 15,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 3.130252153455082
+        },
+        {
+          "rank": 16,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 3.130252153455082
+        },
+        {
+          "rank": 17,
+          "app_id": "230",
+          "game_title": "Merchant of Venus",
+          "score": 3.1125395287022024
+        },
+        {
+          "rank": 18,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 3.1080168885835366
+        },
+        {
+          "rank": 19,
+          "app_id": "265635",
+          "game_title": "Space Race",
+          "score": 3.1080168885835366
+        },
+        {
+          "rank": 20,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 3.0875749862505364
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8883982300758362,
+        "sorting_seconds": 0.0030814060010015965,
+        "total_seconds": 1.8914796360768378,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.22022470699402408
+        },
+        {
+          "rank": 2,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.21032276234965658
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.20477047884558897
+        },
+        {
+          "rank": 4,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.20326724772680543
+        },
+        {
+          "rank": 5,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.20004580108022257
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.19584045623130641
+        },
+        {
+          "rank": 7,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.1850858479501198
+        },
+        {
+          "rank": 8,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.18342125522532687
+        },
+        {
+          "rank": 9,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.1811660044700456
+        },
+        {
+          "rank": 10,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.18079675038619358
+        },
+        {
+          "rank": 11,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.18062587684693848
+        },
+        {
+          "rank": 12,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.17845317508580344
+        },
+        {
+          "rank": 13,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.17767025765132438
+        },
+        {
+          "rank": 14,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.1745367670771697
+        },
+        {
+          "rank": 15,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.17389337123212545
+        },
+        {
+          "rank": 16,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.1736094184761669
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.16919855285166718
+        },
+        {
+          "rank": 18,
+          "app_id": "436516",
+          "game_title": "Merchants of Andromeda",
+          "score": 0.1686256762288254
+        },
+        {
+          "rank": 19,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.16828048333387965
+        },
+        {
+          "rank": 20,
+          "app_id": "191387",
+          "game_title": "Star Trek: The Dice Game",
+          "score": 0.16093222945309144
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.2461204568535322,
+        "sorting_seconds": 0.0036683310027001426,
+        "total_seconds": 2.2497887878562324,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 1.7356993287106115
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 1.7356993287106115
+        },
+        {
+          "rank": 3,
+          "app_id": "308028",
+          "game_title": "Drop Drive",
+          "score": 1.6291333306855504
+        },
+        {
+          "rank": 4,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 1.5815102413487443
+        },
+        {
+          "rank": 5,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 1.5707431049547478
+        },
+        {
+          "rank": 6,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 1.5599759685607513
+        },
+        {
+          "rank": 7,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 1.5556691140031527
+        },
+        {
+          "rank": 8,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 1.5556691140031527
+        },
+        {
+          "rank": 9,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 1.5126425287127914
+        },
+        {
+          "rank": 10,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 1.5061822468763935
+        },
+        {
+          "rank": 11,
+          "app_id": "405296",
+          "game_title": "For All Mankind",
+          "score": 1.4969712558039499
+        },
+        {
+          "rank": 12,
+          "app_id": "414595",
+          "game_title": "Wandering Galaxy: A Crossroads Game",
+          "score": 1.4877422817519528
+        },
+        {
+          "rank": 13,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 1.4774978566828194
+        },
+        {
+          "rank": 14,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 1.476076225258828
+        },
+        {
+          "rank": 15,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 1.4631556615860322
+        },
+        {
+          "rank": 16,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 1.4577930735318465
+        },
+        {
+          "rank": 17,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 1.4535941981881741
+        },
+        {
+          "rank": 18,
+          "app_id": "1708",
+          "game_title": "Stellar Conquest",
+          "score": 1.4416423689408515
+        },
+        {
+          "rank": 19,
+          "app_id": "209641",
+          "game_title": "Warpgate",
+          "score": 1.4416423689408515
+        },
+        {
+          "rank": 20,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 1.4416423689408515
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.2861432259960566,
+        "sorting_seconds": 0.002888807008275762,
+        "total_seconds": 2.2890320330043323,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.21838178882249842
+        },
+        {
+          "rank": 2,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.20760607433971534
+        },
+        {
+          "rank": 3,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.20677646678150471
+        },
+        {
+          "rank": 4,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.19213625822174954
+        },
+        {
+          "rank": 5,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.18976328561973102
+        },
+        {
+          "rank": 6,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.1837075230105439
+        },
+        {
+          "rank": 7,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.18195892642202408
+        },
+        {
+          "rank": 8,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.18108559142593822
+        },
+        {
+          "rank": 9,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.18073613166440064
+        },
+        {
+          "rank": 10,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.17970962290696813
+        },
+        {
+          "rank": 11,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.1787213208592204
+        },
+        {
+          "rank": 12,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.17742801629550098
+        },
+        {
+          "rank": 13,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.17628948773452116
+        },
+        {
+          "rank": 14,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.17114831772499395
+        },
+        {
+          "rank": 15,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.1696799596638381
+        },
+        {
+          "rank": 16,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.1696474615396804
+        },
+        {
+          "rank": 17,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.16864179715452388
+        },
+        {
+          "rank": 18,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.16723330896445943
+        },
+        {
+          "rank": 19,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.16685858647969476
+        },
+        {
+          "rank": 20,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.16669153406018394
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.2589682952384464,
+        "sorting_seconds": 0.0029848569975001737,
+        "total_seconds": 2.2619531522359466,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 3.40195107059336
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 3.40195107059336
+        },
+        {
+          "rank": 3,
+          "app_id": "308028",
+          "game_title": "Drop Drive",
+          "score": 3.2001754429325606
+        },
+        {
+          "rank": 4,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 3.0811243255546183
+        },
+        {
+          "rank": 5,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 3.070364124432066
+        },
+        {
+          "rank": 6,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 3.0596039233095134
+        },
+        {
+          "rank": 7,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 3.0552998428604923
+        },
+        {
+          "rank": 8,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 3.0552998428604923
+        },
+        {
+          "rank": 9,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 2.962279879685636
+        },
+        {
+          "rank": 10,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 2.9558237590121044
+        },
+        {
+          "rank": 11,
+          "app_id": "405296",
+          "game_title": "For All Mankind",
+          "score": 2.9251810900422104
+        },
+        {
+          "rank": 12,
+          "app_id": "414595",
+          "game_title": "Wandering Galaxy: A Crossroads Game",
+          "score": 2.9159580605085944
+        },
+        {
+          "rank": 13,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 2.8938104502288664
+        },
+        {
+          "rank": 14,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 2.8757160371843105
+        },
+        {
+          "rank": 15,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 2.8628037958372476
+        },
+        {
+          "rank": 16,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 2.8421326929095017
+        },
+        {
+          "rank": 17,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 2.8324341159336477
+        },
+        {
+          "rank": 18,
+          "app_id": "173064",
+          "game_title": "Leaving Earth",
+          "score": 2.8242497753626274
+        },
+        {
+          "rank": 19,
+          "app_id": "1708",
+          "game_title": "Stellar Conquest",
+          "score": 2.8162938142498195
+        },
+        {
+          "rank": 20,
+          "app_id": "209641",
+          "game_title": "Warpgate",
+          "score": 2.8162938142498195
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.326537937100511,
+        "sorting_seconds": 0.0030916850082576275,
+        "total_seconds": 2.3296296221087687,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.26123250148540184
+        },
+        {
+          "rank": 2,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.24854803042668272
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2477079876110403
+        },
+        {
+          "rank": 4,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2453185728867417
+        },
+        {
+          "rank": 5,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.23805764131736554
+        },
+        {
+          "rank": 6,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.2347310366717475
+        },
+        {
+          "rank": 7,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.22755681464139715
+        },
+        {
+          "rank": 8,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.22419140277725197
+        },
+        {
+          "rank": 9,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.22404823681984162
+        },
+        {
+          "rank": 10,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.22259437864504972
+        },
+        {
+          "rank": 11,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.22192056494771492
+        },
+        {
+          "rank": 12,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.22177589827162686
+        },
+        {
+          "rank": 13,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.21459357717230162
+        },
+        {
+          "rank": 14,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.2138436602330173
+        },
+        {
+          "rank": 15,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.21381051756947
+        },
+        {
+          "rank": 16,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.2129935028619967
+        },
+        {
+          "rank": 17,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.2099713785159669
+        },
+        {
+          "rank": 18,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.20802259803688392
+        },
+        {
+          "rank": 19,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.20703307639301377
+        },
+        {
+          "rank": 20,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.20688520659656393
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.3121757511107717,
+        "sorting_seconds": 0.002974967996124178,
+        "total_seconds": 2.315150719106896,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 1.665887722844746
+        },
+        {
+          "rank": 2,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 1.665887722844746
+        },
+        {
+          "rank": 3,
+          "app_id": "308028",
+          "game_title": "Drop Drive",
+          "score": 1.56259296835379
+        },
+        {
+          "rank": 4,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 1.520564522672319
+        },
+        {
+          "rank": 5,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 1.5087503159434035
+        },
+        {
+          "rank": 6,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 1.4969361092144884
+        },
+        {
+          "rank": 7,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 1.4922104265229221
+        },
+        {
+          "rank": 8,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 1.4922104265229221
+        },
+        {
+          "rank": 9,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 1.4521577284898686
+        },
+        {
+          "rank": 10,
+          "app_id": "356414",
+          "game_title": "Space Station Phoenix",
+          "score": 1.4450692044525195
+        },
+        {
+          "rank": 11,
+          "app_id": "405296",
+          "game_title": "For All Mankind",
+          "score": 1.4380302253488524
+        },
+        {
+          "rank": 12,
+          "app_id": "414595",
+          "game_title": "Wandering Galaxy: A Crossroads Game",
+          "score": 1.4279037624383537
+        },
+        {
+          "rank": 13,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 1.4191935544941643
+        },
+        {
+          "rank": 14,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 1.4183674057638171
+        },
+        {
+          "rank": 15,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 1.4050165064194662
+        },
+        {
+          "rank": 16,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 1.4027114674963124
+        },
+        {
+          "rank": 17,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 1.3961159068565654
+        },
+        {
+          "rank": 18,
+          "app_id": "1708",
+          "game_title": "Stellar Conquest",
+          "score": 1.3849901574029393
+        },
+        {
+          "rank": 19,
+          "app_id": "209641",
+          "game_title": "Warpgate",
+          "score": 1.3849901574029393
+        },
+        {
+          "rank": 20,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 1.3849901574029393
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.35942324953794,
+        "sorting_seconds": 0.003182385000400245,
+        "total_seconds": 2.3626056345383404,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.21280005576734767
+        },
+        {
+          "rank": 2,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2020162648406886
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.20181449260046608
+        },
+        {
+          "rank": 4,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.18707040255217094
+        },
+        {
+          "rank": 5,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.1845588724660846
+        },
+        {
+          "rank": 6,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.17756021281433118
+        },
+        {
+          "rank": 7,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.17747523151679354
+        },
+        {
+          "rank": 8,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.1764269330388118
+        },
+        {
+          "rank": 9,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.17560552590370332
+        },
+        {
+          "rank": 10,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.17440274304366285
+        },
+        {
+          "rank": 11,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.17388764646269164
+        },
+        {
+          "rank": 12,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.17221938071482676
+        },
+        {
+          "rank": 13,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.17152917989537414
+        },
+        {
+          "rank": 14,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.16724994182598824
+        },
+        {
+          "rank": 15,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.16519945418590337
+        },
+        {
+          "rank": 16,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.16470609081480125
+        },
+        {
+          "rank": 17,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.1636248754387432
+        },
+        {
+          "rank": 18,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.16259052378372663
+        },
+        {
+          "rank": 19,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.16249282446694904
+        },
+        {
+          "rank": 20,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.1623183681049448
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8108467914134962,
+        "sorting_seconds": 0.00307848300144542,
+        "total_seconds": 1.8139252744149417,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "102835",
+          "game_title": "Lost Temple",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 2,
+          "app_id": "105199",
+          "game_title": "Space Mission",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 3,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 4,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 5,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 6,
+          "app_id": "112445",
+          "game_title": "Disaster Looms!",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 7,
+          "app_id": "1146",
+          "game_title": "Shadowlord!",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 8,
+          "app_id": "114912",
+          "game_title": "Starship Merchants",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 9,
+          "app_id": "118000",
+          "game_title": "Africana",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 10,
+          "app_id": "119729",
+          "game_title": "Jackal: Treasure Island",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 12,
+          "app_id": "122842",
+          "game_title": "Exodus: Proxima Centauri",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 13,
+          "app_id": "123096",
+          "game_title": "Space Cadets",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 14,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 15,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 16,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 17,
+          "app_id": "12493",
+          "game_title": "Twilight Imperium: Third Edition",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 18,
+          "app_id": "125854",
+          "game_title": "Mars Needs Mechanics",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 19,
+          "app_id": "127095",
+          "game_title": "Origin",
+          "score": 2.108680321798326
+        },
+        {
+          "rank": 20,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 2.108680321798326
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8487139282224234,
+        "sorting_seconds": 0.0027437070093583316,
+        "total_seconds": 1.8514576352317818,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.21153051147201732
+        },
+        {
+          "rank": 2,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.20088555976905298
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.19666885994038363
+        },
+        {
+          "rank": 4,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.1934762649565931
+        },
+        {
+          "rank": 5,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.18723958977392557
+        },
+        {
+          "rank": 6,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.18553747864695352
+        },
+        {
+          "rank": 7,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.17900769359234758
+        },
+        {
+          "rank": 8,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.1771144883962458
+        },
+        {
+          "rank": 9,
+          "app_id": "285826",
+          "game_title": "Ultra Tiny Epic Galaxies",
+          "score": 0.17315824367988444
+        },
+        {
+          "rank": 10,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.17229643889226973
+        },
+        {
+          "rank": 11,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.17211652545105088
+        },
+        {
+          "rank": 12,
+          "app_id": "253379",
+          "game_title": "Cosmic Factory",
+          "score": 0.16990794733455117
+        },
+        {
+          "rank": 13,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.1692059952700766
+        },
+        {
+          "rank": 14,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.16538150509881652
+        },
+        {
+          "rank": 15,
+          "app_id": "8983",
+          "game_title": "I.Q. 2000",
+          "score": 0.16506772274142095
+        },
+        {
+          "rank": 16,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.16465629748694088
+        },
+        {
+          "rank": 17,
+          "app_id": "60126",
+          "game_title": "Take it Higher!",
+          "score": 0.1627576115509675
+        },
+        {
+          "rank": 18,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.16261504649309722
+        },
+        {
+          "rank": 19,
+          "app_id": "222543",
+          "game_title": "Submerged Atlantis (fan expansion for T.I.M.E Stories)",
+          "score": 0.15960253025528975
+        },
+        {
+          "rank": 20,
+          "app_id": "40484",
+          "game_title": "Galaxy Trucker: Bonus Cards",
+          "score": 0.1592596733899691
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8169606590090552,
+        "sorting_seconds": 0.002803950002999045,
+        "total_seconds": 1.8197646090120543,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "102835",
+          "game_title": "Lost Temple",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 2,
+          "app_id": "105199",
+          "game_title": "Space Mission",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 3,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 4,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 5,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 6,
+          "app_id": "112445",
+          "game_title": "Disaster Looms!",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 7,
+          "app_id": "1146",
+          "game_title": "Shadowlord!",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 8,
+          "app_id": "114912",
+          "game_title": "Starship Merchants",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 9,
+          "app_id": "118000",
+          "game_title": "Africana",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 10,
+          "app_id": "119729",
+          "game_title": "Jackal: Treasure Island",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 12,
+          "app_id": "122842",
+          "game_title": "Exodus: Proxima Centauri",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 13,
+          "app_id": "123096",
+          "game_title": "Space Cadets",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 14,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 15,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 16,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 17,
+          "app_id": "12493",
+          "game_title": "Twilight Imperium: Third Edition",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 18,
+          "app_id": "125854",
+          "game_title": "Mars Needs Mechanics",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 19,
+          "app_id": "127095",
+          "game_title": "Origin",
+          "score": 4.108165767406158
+        },
+        {
+          "rank": 20,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 4.108165767406158
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.8646679121156922,
+        "sorting_seconds": 0.003170222000335343,
+        "total_seconds": 1.8678381341160275,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.2535851910003772
+        },
+        {
+          "rank": 2,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.24786818033464403
+        },
+        {
+          "rank": 3,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.23326380089027546
+        },
+        {
+          "rank": 4,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.23325030890953233
+        },
+        {
+          "rank": 5,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2322446607378475
+        },
+        {
+          "rank": 6,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.22896567073184582
+        },
+        {
+          "rank": 7,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.22506118027380728
+        },
+        {
+          "rank": 8,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.2179270706756506
+        },
+        {
+          "rank": 9,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.21609369964429026
+        },
+        {
+          "rank": 10,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.21606457065951143
+        },
+        {
+          "rank": 11,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.21271364508140017
+        },
+        {
+          "rank": 12,
+          "app_id": "285826",
+          "game_title": "Ultra Tiny Epic Galaxies",
+          "score": 0.21178063156886423
+        },
+        {
+          "rank": 13,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.20934401809337944
+        },
+        {
+          "rank": 14,
+          "app_id": "253379",
+          "game_title": "Cosmic Factory",
+          "score": 0.20764583995239033
+        },
+        {
+          "rank": 15,
+          "app_id": "295480",
+          "game_title": "TIME Stories Revolution: Cavendish",
+          "score": 0.2067356523676297
+        },
+        {
+          "rank": 16,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.20341161897954832
+        },
+        {
+          "rank": 17,
+          "app_id": "222543",
+          "game_title": "Submerged Atlantis (fan expansion for T.I.M.E Stories)",
+          "score": 0.20299421667441225
+        },
+        {
+          "rank": 18,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.20279292189219034
+        },
+        {
+          "rank": 19,
+          "app_id": "8983",
+          "game_title": "I.Q. 2000",
+          "score": 0.2014395807511789
+        },
+        {
+          "rank": 20,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.19958276300724154
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.860605163645232,
+        "sorting_seconds": 0.0036714369925903156,
+        "total_seconds": 1.8642766006378224,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "102835",
+          "game_title": "Lost Temple",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 2,
+          "app_id": "105199",
+          "game_title": "Space Mission",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 3,
+          "app_id": "109456",
+          "game_title": "Nova Cry",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 4,
+          "app_id": "10962",
+          "game_title": "Smugglers of the Galaxy",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 5,
+          "app_id": "111502",
+          "game_title": "Star Trek Deck Building Game: The Next Generation – Next Phase",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 6,
+          "app_id": "112445",
+          "game_title": "Disaster Looms!",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 7,
+          "app_id": "1146",
+          "game_title": "Shadowlord!",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 8,
+          "app_id": "114912",
+          "game_title": "Starship Merchants",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 9,
+          "app_id": "118000",
+          "game_title": "Africana",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 10,
+          "app_id": "119729",
+          "game_title": "Jackal: Treasure Island",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 11,
+          "app_id": "122690",
+          "game_title": "Star Trek Deck Building Game: The Original Series",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 12,
+          "app_id": "122842",
+          "game_title": "Exodus: Proxima Centauri",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 13,
+          "app_id": "123096",
+          "game_title": "Space Cadets",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 14,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 15,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 16,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 17,
+          "app_id": "12493",
+          "game_title": "Twilight Imperium: Third Edition",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 18,
+          "app_id": "125854",
+          "game_title": "Mars Needs Mechanics",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 19,
+          "app_id": "127095",
+          "game_title": "Origin",
+          "score": 2.027419363563092
+        },
+        {
+          "rank": 20,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 2.027419363563092
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.9168505933484994,
+        "sorting_seconds": 0.0028846999921370298,
+        "total_seconds": 1.9197352933406364,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.20679588286557712
+        },
+        {
+          "rank": 2,
+          "app_id": "174333",
+          "game_title": "High Frontier Lite",
+          "score": 0.1954118779568087
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.19153134551745604
+        },
+        {
+          "rank": 4,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.18877075754728906
+        },
+        {
+          "rank": 5,
+          "app_id": "171661",
+          "game_title": "Tiny Epic Galaxies: Satellites &amp; Super Weapons Mini Expansion",
+          "score": 0.18243459743140894
+        },
+        {
+          "rank": 6,
+          "app_id": "149689",
+          "game_title": "High Frontier Interstellar",
+          "score": 0.18020539590932166
+        },
+        {
+          "rank": 7,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.17426844221919308
+        },
+        {
+          "rank": 8,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.17271877394354695
+        },
+        {
+          "rank": 9,
+          "app_id": "285826",
+          "game_title": "Ultra Tiny Epic Galaxies",
+          "score": 0.16900236997512907
+        },
+        {
+          "rank": 10,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.16815583222468883
+        },
+        {
+          "rank": 11,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.167337983489248
+        },
+        {
+          "rank": 12,
+          "app_id": "253379",
+          "game_title": "Cosmic Factory",
+          "score": 0.16571511520325446
+        },
+        {
+          "rank": 13,
+          "app_id": "123107",
+          "game_title": "Asteroid Escape",
+          "score": 0.1646608856169115
+        },
+        {
+          "rank": 14,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.16114822339765528
+        },
+        {
+          "rank": 15,
+          "app_id": "8983",
+          "game_title": "I.Q. 2000",
+          "score": 0.1606459307930807
+        },
+        {
+          "rank": 16,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.16013214073540039
+        },
+        {
+          "rank": 17,
+          "app_id": "60126",
+          "game_title": "Take it Higher!",
+          "score": 0.15941522406585373
+        },
+        {
+          "rank": 18,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.15750471630645047
+        },
+        {
+          "rank": 19,
+          "app_id": "40484",
+          "game_title": "Galaxy Trucker: Bonus Cards",
+          "score": 0.1559837526255484
+        },
+        {
+          "rank": 20,
+          "app_id": "222543",
+          "game_title": "Submerged Atlantis (fan expansion for T.I.M.E Stories)",
+          "score": 0.15519392526741255
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.1157232404802926,
+        "sorting_seconds": 0.0031961600034264848,
+        "total_seconds": 2.118919400483719,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 2.9735909339794118
+        },
+        {
+          "rank": 2,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 2.916498681220836
+        },
+        {
+          "rank": 3,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 2.914500691823433
+        },
+        {
+          "rank": 4,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 2.8291825361809257
+        },
+        {
+          "rank": 5,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 2.819289048324847
+        },
+        {
+          "rank": 6,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 2.816508738220277
+        },
+        {
+          "rank": 7,
+          "app_id": "283387",
+          "game_title": "Rocketmen",
+          "score": 2.8102339033712394
+        },
+        {
+          "rank": 8,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 2.7992431444238783
+        },
+        {
+          "rank": 9,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 2.796798843874776
+        },
+        {
+          "rank": 10,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 2.791865605747227
+        },
+        {
+          "rank": 11,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 2.779330812312388
+        },
+        {
+          "rank": 12,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 2.768083301469356
+        },
+        {
+          "rank": 13,
+          "app_id": "402764",
+          "game_title": "Master of Orion: Ad Astra",
+          "score": 2.741870694535189
+        },
+        {
+          "rank": 14,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 2.7289606941630753
+        },
+        {
+          "rank": 15,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 2.727424226546589
+        },
+        {
+          "rank": 16,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 2.711831995978757
+        },
+        {
+          "rank": 17,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 2.7084607356873396
+        },
+        {
+          "rank": 18,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 2.7020733278672138
+        },
+        {
+          "rank": 19,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 2.6962859600037516
+        },
+        {
+          "rank": 20,
+          "app_id": "405296",
+          "game_title": "For All Mankind",
+          "score": 2.674523983252346
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.1305253511236515,
+        "sorting_seconds": 0.0029255360132083297,
+        "total_seconds": 2.13345088713686,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.22623976470288115
+        },
+        {
+          "rank": 2,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.21508983061606873
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.21069469541430003
+        },
+        {
+          "rank": 4,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.20911534201663276
+        },
+        {
+          "rank": 5,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.20544143880247184
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.2013036013463589
+        },
+        {
+          "rank": 7,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.19026118780370538
+        },
+        {
+          "rank": 8,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.18991314871669757
+        },
+        {
+          "rank": 9,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.18578703517556322
+        },
+        {
+          "rank": 10,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.18574187354141744
+        },
+        {
+          "rank": 11,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.18505114335499384
+        },
+        {
+          "rank": 12,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.18353415026703981
+        },
+        {
+          "rank": 13,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.18311970595209306
+        },
+        {
+          "rank": 14,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.17994615376549478
+        },
+        {
+          "rank": 15,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.17927270938554196
+        },
+        {
+          "rank": 16,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.17850895655137547
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.17353498014732432
+        },
+        {
+          "rank": 18,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.17316437383428815
+        },
+        {
+          "rank": 19,
+          "app_id": "436516",
+          "game_title": "Merchants of Andromeda",
+          "score": 0.1729093905261909
+        },
+        {
+          "rank": 20,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.16458150132131016
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.1283294332097284,
+        "sorting_seconds": 0.0035627239994937554,
+        "total_seconds": 2.131892157209222,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 5.817444447989379
+        },
+        {
+          "rank": 2,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 5.716128343986725
+        },
+        {
+          "rank": 3,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 5.685107408014018
+        },
+        {
+          "rank": 4,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 5.540610025035286
+        },
+        {
+          "rank": 5,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 5.513402159923314
+        },
+        {
+          "rank": 6,
+          "app_id": "283387",
+          "game_title": "Rocketmen",
+          "score": 5.496794259607077
+        },
+        {
+          "rank": 7,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 5.481977366311018
+        },
+        {
+          "rank": 8,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 5.480540983734997
+        },
+        {
+          "rank": 9,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 5.472135335347162
+        },
+        {
+          "rank": 10,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 5.469420312135902
+        },
+        {
+          "rank": 11,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 5.440016529051139
+        },
+        {
+          "rank": 12,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 5.420954602298978
+        },
+        {
+          "rank": 13,
+          "app_id": "402764",
+          "game_title": "Master of Orion: Ad Astra",
+          "score": 5.341757690581278
+        },
+        {
+          "rank": 14,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 5.334819217008808
+        },
+        {
+          "rank": 15,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 5.315992176490636
+        },
+        {
+          "rank": 16,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 5.3101844579446595
+        },
+        {
+          "rank": 17,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 5.307900310672357
+        },
+        {
+          "rank": 18,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 5.273913025327945
+        },
+        {
+          "rank": 19,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 5.265715568546792
+        },
+        {
+          "rank": 20,
+          "app_id": "177147",
+          "game_title": "Survive: Space Attack!",
+          "score": 5.259161667295218
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.1672837788937613,
+        "sorting_seconds": 0.0052853680099360645,
+        "total_seconds": 2.1725691469036974,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.2715666786251053
+        },
+        {
+          "rank": 2,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.25882423783537356
+        },
+        {
+          "rank": 3,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.2561584188687253
+        },
+        {
+          "rank": 4,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2537568937632311
+        },
+        {
+          "rank": 5,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.25167218577844297
+        },
+        {
+          "rank": 6,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.25037824095532074
+        },
+        {
+          "rank": 7,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.24484572065595128
+        },
+        {
+          "rank": 8,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.23196527125061683
+        },
+        {
+          "rank": 9,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.23155239225855886
+        },
+        {
+          "rank": 10,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.23130134926842255
+        },
+        {
+          "rank": 11,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.22992894730238522
+        },
+        {
+          "rank": 12,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.22831381223086228
+        },
+        {
+          "rank": 13,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.22689769371968804
+        },
+        {
+          "rank": 14,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.22657000435914465
+        },
+        {
+          "rank": 15,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.22584920903732825
+        },
+        {
+          "rank": 16,
+          "app_id": "233803",
+          "game_title": "Space Race: The Card Game – Interkosmos",
+          "score": 0.2213499648174932
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.21605087113632657
+        },
+        {
+          "rank": 18,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.21446032473135035
+        },
+        {
+          "rank": 19,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.21432708398315475
+        },
+        {
+          "rank": 20,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 0.20981627257245994
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.1836965081311064,
+        "sorting_seconds": 0.002738568000495434,
+        "total_seconds": 2.186435076131602,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 2.8555298559323434
+        },
+        {
+          "rank": 2,
+          "app_id": "185302",
+          "game_title": "Xtronaut: The Game of Solar System Exploration",
+          "score": 2.803658456680259
+        },
+        {
+          "rank": 3,
+          "app_id": "124827",
+          "game_title": "Space Cadets: Away Missions",
+          "score": 2.796741298908249
+        },
+        {
+          "rank": 4,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 2.7160418528910304
+        },
+        {
+          "rank": 5,
+          "app_id": "214029",
+          "game_title": "SpaceCorp: 2025-2300AD",
+          "score": 2.7089190614026437
+        },
+        {
+          "rank": 6,
+          "app_id": "157135",
+          "game_title": "Destination: Neptune",
+          "score": 2.7076648777647407
+        },
+        {
+          "rank": 7,
+          "app_id": "283387",
+          "game_title": "Rocketmen",
+          "score": 2.6988107927717575
+        },
+        {
+          "rank": 8,
+          "app_id": "47055",
+          "game_title": "High Frontier",
+          "score": 2.6872997551216837
+        },
+        {
+          "rank": 9,
+          "app_id": "273910",
+          "game_title": "Stars of Akarios",
+          "score": 2.686065128452272
+        },
+        {
+          "rank": 10,
+          "app_id": "217990",
+          "game_title": "Stellar Horizons",
+          "score": 2.6795581261876458
+        },
+        {
+          "rank": 11,
+          "app_id": "313841",
+          "game_title": "Lunar Base",
+          "score": 2.6686080182596856
+        },
+        {
+          "rank": 12,
+          "app_id": "1897",
+          "game_title": "The Starfarers of Catan",
+          "score": 2.6573860127202344
+        },
+        {
+          "rank": 13,
+          "app_id": "402764",
+          "game_title": "Master of Orion: Ad Astra",
+          "score": 2.636208855852586
+        },
+        {
+          "rank": 14,
+          "app_id": "193949",
+          "game_title": "Star Trek: Ascendancy",
+          "score": 2.624715322881693
+        },
+        {
+          "rank": 15,
+          "app_id": "124147",
+          "game_title": "High Frontier Colonization",
+          "score": 2.6192844411423772
+        },
+        {
+          "rank": 16,
+          "app_id": "325494",
+          "game_title": "ISS Vanguard",
+          "score": 2.6056536846026086
+        },
+        {
+          "rank": 17,
+          "app_id": "404544",
+          "game_title": "Dangerous Space: Core Set",
+          "score": 2.6037982152333594
+        },
+        {
+          "rank": 18,
+          "app_id": "260757",
+          "game_title": "Lift Off",
+          "score": 2.5905370103395304
+        },
+        {
+          "rank": 19,
+          "app_id": "243358",
+          "game_title": "Space Park",
+          "score": 2.5893807773536786
+        },
+        {
+          "rank": 20,
+          "app_id": "405296",
+          "game_title": "For All Mankind",
+          "score": 2.5691353447420693
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 2.229065719002392,
+        "sorting_seconds": 0.002833684004144743,
+        "total_seconds": 2.231899403006537,
+        "documents_ranked": 2734
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "327900",
+          "game_title": "Battleship: Outer Space",
+          "score": 0.22022470699402402
+        },
+        {
+          "rank": 2,
+          "app_id": "330403",
+          "game_title": "Moon Adventure",
+          "score": 0.2103227623496566
+        },
+        {
+          "rank": 3,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.204770478845589
+        },
+        {
+          "rank": 4,
+          "app_id": "477606",
+          "game_title": "High Frontier 4 All: The Right Stuff",
+          "score": 0.20326724772680546
+        },
+        {
+          "rank": 5,
+          "app_id": "3639",
+          "game_title": "Strange New Worlds",
+          "score": 0.20004580108022257
+        },
+        {
+          "rank": 6,
+          "app_id": "172737",
+          "game_title": "High Frontier (Third Edition)",
+          "score": 0.19584045623130636
+        },
+        {
+          "rank": 7,
+          "app_id": "84419",
+          "game_title": "Space Empires 4X",
+          "score": 0.18508584795011973
+        },
+        {
+          "rank": 8,
+          "app_id": "192346",
+          "game_title": "Edenia",
+          "score": 0.18342125522532687
+        },
+        {
+          "rank": 9,
+          "app_id": "36659",
+          "game_title": "Free Trader",
+          "score": 0.18116600447004555
+        },
+        {
+          "rank": 10,
+          "app_id": "205597",
+          "game_title": "Jump Drive",
+          "score": 0.18079675038619358
+        },
+        {
+          "rank": 11,
+          "app_id": "197320",
+          "game_title": "A Handful of Stars",
+          "score": 0.18062587684693848
+        },
+        {
+          "rank": 12,
+          "app_id": "67627",
+          "game_title": "U-Build Mouse Trap",
+          "score": 0.17845317508580338
+        },
+        {
+          "rank": 13,
+          "app_id": "450368",
+          "game_title": "A Little Selfish: Space Mini Edition",
+          "score": 0.17767025765132438
+        },
+        {
+          "rank": 14,
+          "app_id": "331952",
+          "game_title": "Unlock!: Timeless Adventures – Die Noside-Show",
+          "score": 0.17453676707716964
+        },
+        {
+          "rank": 15,
+          "app_id": "5220",
+          "game_title": "Star Trek Game",
+          "score": 0.17389337123212548
+        },
+        {
+          "rank": 16,
+          "app_id": "368519",
+          "game_title": "Starry Night Sky",
+          "score": 0.1736094184761669
+        },
+        {
+          "rank": 17,
+          "app_id": "281647",
+          "game_title": "Stellaris: Infinite Legacy",
+          "score": 0.1691985528516672
+        },
+        {
+          "rank": 18,
+          "app_id": "436516",
+          "game_title": "Merchants of Andromeda",
+          "score": 0.1686256762288254
+        },
+        {
+          "rank": 19,
+          "app_id": "354425",
+          "game_title": "Distant Suns",
+          "score": 0.16828048333387963
+        },
+        {
+          "rank": 20,
+          "app_id": "191387",
+          "game_title": "Star Trek: The Dice Game",
+          "score": 0.16093222945309146
+        }
+      ]
+    }
+  }
+}

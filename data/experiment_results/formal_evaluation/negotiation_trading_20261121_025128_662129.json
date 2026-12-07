@@ -1,0 +1,4065 @@
+{
+  "created_at": "2026-11-21T02:51:28.659709+01:00",
+  "query": "negotiation trading",
+  "processed_terms": {
+    "negotiation": 1,
+    "trading": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 1053,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 2.1629995899274945e-05,
+    "candidate_retrieval_seconds": 0.36368791399581823,
+    "document_enrichment_seconds": 3.2201591660268605,
+    "ranking_wall_seconds": 25.883065371002886,
+    "total_experiment_seconds": 26.26614726500702
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7023548150900751,
+        "sorting_seconds": 0.001074574000085704,
+        "total_seconds": 0.7034293890901608,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 15.66444717107185
+        },
+        {
+          "rank": 2,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 14.167487991544794
+        },
+        {
+          "rank": 3,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 11.654831914726135
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 9.99745197445393
+        },
+        {
+          "rank": 5,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 8.660913555672026
+        },
+        {
+          "rank": 6,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 8.580703175299451
+        },
+        {
+          "rank": 7,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 7.404585517262697
+        },
+        {
+          "rank": 8,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 7.1639543761449715
+        },
+        {
+          "rank": 9,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 7.1639543761449715
+        },
+        {
+          "rank": 10,
+          "app_id": "5393",
+          "game_title": "Wheedle",
+          "score": 7.083743995772397
+        },
+        {
+          "rank": 11,
+          "app_id": "205896",
+          "game_title": "Rising Sun",
+          "score": 5.987836718108217
+        },
+        {
+          "rank": 12,
+          "app_id": "483",
+          "game_title": "Diplomacy",
+          "score": 5.987836718108217
+        },
+        {
+          "rank": 13,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 5.907626337735643
+        },
+        {
+          "rank": 14,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 5.907626337735643
+        },
+        {
+          "rank": 15,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 5.907626337735643
+        },
+        {
+          "rank": 16,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 5.907626337735643
+        },
+        {
+          "rank": 17,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 5.907626337735643
+        },
+        {
+          "rank": 18,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 5.827415957363067
+        },
+        {
+          "rank": 19,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 5.827415957363067
+        },
+        {
+          "rank": 20,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 5.827415957363067
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6507587281812448,
+        "sorting_seconds": 0.0009989929967559874,
+        "total_seconds": 0.6517577211780008,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.31052392186295
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 0.2920641103361842
+        },
+        {
+          "rank": 3,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 0.26651986169745173
+        },
+        {
+          "rank": 4,
+          "app_id": "391221",
+          "game_title": "The Game of Exchange",
+          "score": 0.26287789581743676
+        },
+        {
+          "rank": 5,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.24222275140049687
+        },
+        {
+          "rank": 6,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.238314229794874
+        },
+        {
+          "rank": 7,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.23025421361907766
+        },
+        {
+          "rank": 8,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 0.22965296888158346
+        },
+        {
+          "rank": 9,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 0.22953266531082078
+        },
+        {
+          "rank": 10,
+          "app_id": "414315",
+          "game_title": "I'm the Boss: The Dice Game",
+          "score": 0.22861942820813289
+        },
+        {
+          "rank": 11,
+          "app_id": "5798",
+          "game_title": "United Nations: A Game of World Domination in Our Time",
+          "score": 0.2260247116538964
+        },
+        {
+          "rank": 12,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 0.2248677088579293
+        },
+        {
+          "rank": 13,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 0.21679434601109132
+        },
+        {
+          "rank": 14,
+          "app_id": "5393",
+          "game_title": "Wheedle",
+          "score": 0.21337031777821625
+        },
+        {
+          "rank": 15,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 0.20843627209108384
+        },
+        {
+          "rank": 16,
+          "app_id": "47",
+          "game_title": "Chinatown",
+          "score": 0.20779947703711726
+        },
+        {
+          "rank": 17,
+          "app_id": "245371",
+          "game_title": "Vejen",
+          "score": 0.20603574050277101
+        },
+        {
+          "rank": 18,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.20173918135555907
+        },
+        {
+          "rank": 19,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.2005489908961181
+        },
+        {
+          "rank": 20,
+          "app_id": "173637",
+          "game_title": "Monopoly: 80th Anniversary Edition",
+          "score": 0.20050416331688614
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6322491049213568,
+        "sorting_seconds": 0.0009525460045551881,
+        "total_seconds": 0.633201650925912,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 26.65752605247541
+        },
+        {
+          "rank": 2,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 24.161314344219647
+        },
+        {
+          "rank": 3,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 19.64937257071091
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 16.99300031478755
+        },
+        {
+          "rank": 5,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 14.656949154199385
+        },
+        {
+          "rank": 6,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 14.576868880365586
+        },
+        {
+          "rank": 7,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 12.400978267445016
+        },
+        {
+          "rank": 8,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 12.16073744594362
+        },
+        {
+          "rank": 9,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 12.16073744594362
+        },
+        {
+          "rank": 10,
+          "app_id": "5393",
+          "game_title": "Wheedle",
+          "score": 12.080657172109824
+        },
+        {
+          "rank": 11,
+          "app_id": "205896",
+          "game_title": "Rising Sun",
+          "score": 9.98484683302305
+        },
+        {
+          "rank": 12,
+          "app_id": "483",
+          "game_title": "Diplomacy",
+          "score": 9.98484683302305
+        },
+        {
+          "rank": 13,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 9.904766559189254
+        },
+        {
+          "rank": 14,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 9.904766559189254
+        },
+        {
+          "rank": 15,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 9.904766559189254
+        },
+        {
+          "rank": 16,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 9.904766559189254
+        },
+        {
+          "rank": 17,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 9.904766559189254
+        },
+        {
+          "rank": 18,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 9.824686285355455
+        },
+        {
+          "rank": 19,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 9.824686285355455
+        },
+        {
+          "rank": 20,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 9.824686285355455
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6427693727600854,
+        "sorting_seconds": 0.0012927710049552843,
+        "total_seconds": 0.6440621437650407,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.32303075966674144
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 0.2909824914159086
+        },
+        {
+          "rank": 3,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 0.2850372570587155
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.27736794260861886
+        },
+        {
+          "rank": 5,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.25075429809736727
+        },
+        {
+          "rank": 6,
+          "app_id": "391221",
+          "game_title": "The Game of Exchange",
+          "score": 0.24996919687415678
+        },
+        {
+          "rank": 7,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 0.2442149989143134
+        },
+        {
+          "rank": 8,
+          "app_id": "5798",
+          "game_title": "United Nations: A Game of World Domination in Our Time",
+          "score": 0.2363154411736844
+        },
+        {
+          "rank": 9,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.23491194023700904
+        },
+        {
+          "rank": 10,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 0.22806722662933462
+        },
+        {
+          "rank": 11,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 0.22303558659253908
+        },
+        {
+          "rank": 12,
+          "app_id": "9792",
+          "game_title": "Oriente",
+          "score": 0.22148022624435004
+        },
+        {
+          "rank": 13,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 0.22046825948733723
+        },
+        {
+          "rank": 14,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.21940213337905728
+        },
+        {
+          "rank": 15,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 0.21918767838855052
+        },
+        {
+          "rank": 16,
+          "app_id": "4096",
+          "game_title": "Nodwick: The Card Game",
+          "score": 0.21720330611397812
+        },
+        {
+          "rank": 17,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.21665467458396637
+        },
+        {
+          "rank": 18,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.21204722792366615
+        },
+        {
+          "rank": 19,
+          "app_id": "47",
+          "game_title": "Chinatown",
+          "score": 0.2108526884107949
+        },
+        {
+          "rank": 20,
+          "app_id": "414315",
+          "game_title": "I'm the Boss: The Dice Game",
+          "score": 0.20903975755740292
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6358319260179996,
+        "sorting_seconds": 0.0009662920056143776,
+        "total_seconds": 0.636798218023614,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 15.480767357987304
+        },
+        {
+          "rank": 2,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 13.997863271529422
+        },
+        {
+          "rank": 3,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 11.530761654443298
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 9.881622049375537
+        },
+        {
+          "rank": 5,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 8.564953481527533
+        },
+        {
+          "rank": 6,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 8.481835722222593
+        },
+        {
+          "rank": 7,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 7.331402672984471
+        },
+        {
+          "rank": 8,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 7.082049395069651
+        },
+        {
+          "rank": 9,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 7.082049395069651
+        },
+        {
+          "rank": 10,
+          "app_id": "5393",
+          "game_title": "Wheedle",
+          "score": 6.998931635764711
+        },
+        {
+          "rank": 11,
+          "app_id": "205896",
+          "game_title": "Rising Sun",
+          "score": 5.931616345831529
+        },
+        {
+          "rank": 12,
+          "app_id": "483",
+          "game_title": "Diplomacy",
+          "score": 5.931616345831529
+        },
+        {
+          "rank": 13,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 5.848498586526588
+        },
+        {
+          "rank": 14,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 5.848498586526588
+        },
+        {
+          "rank": 15,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 5.848498586526588
+        },
+        {
+          "rank": 16,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 5.848498586526588
+        },
+        {
+          "rank": 17,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 5.848498586526588
+        },
+        {
+          "rank": 18,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 5.765380827221649
+        },
+        {
+          "rank": 19,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 5.765380827221649
+        },
+        {
+          "rank": 20,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 5.765380827221649
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6600937821203843,
+        "sorting_seconds": 0.0014113219949649647,
+        "total_seconds": 0.6615051041153492,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.31001141353330597
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 0.29189904996821225
+        },
+        {
+          "rank": 3,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 0.2659421538711669
+        },
+        {
+          "rank": 4,
+          "app_id": "391221",
+          "game_title": "The Game of Exchange",
+          "score": 0.26357734156189255
+        },
+        {
+          "rank": 5,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.24269953258433208
+        },
+        {
+          "rank": 6,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.2376625101727179
+        },
+        {
+          "rank": 7,
+          "app_id": "414315",
+          "game_title": "I'm the Boss: The Dice Game",
+          "score": 0.2306134048193769
+        },
+        {
+          "rank": 8,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 0.22987078571111674
+        },
+        {
+          "rank": 9,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 0.22956731475713893
+        },
+        {
+          "rank": 10,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.22880521276138233
+        },
+        {
+          "rank": 11,
+          "app_id": "5798",
+          "game_title": "United Nations: A Game of World Domination in Our Time",
+          "score": 0.22591568098888945
+        },
+        {
+          "rank": 12,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 0.2243979427746276
+        },
+        {
+          "rank": 13,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 0.21682791763918663
+        },
+        {
+          "rank": 14,
+          "app_id": "5393",
+          "game_title": "Wheedle",
+          "score": 0.21517347495207503
+        },
+        {
+          "rank": 15,
+          "app_id": "47",
+          "game_title": "Chinatown",
+          "score": 0.20852881874389004
+        },
+        {
+          "rank": 16,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 0.20787138417289575
+        },
+        {
+          "rank": 17,
+          "app_id": "245371",
+          "game_title": "Vejen",
+          "score": 0.2066621696762093
+        },
+        {
+          "rank": 18,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2014311421480563
+        },
+        {
+          "rank": 19,
+          "app_id": "173637",
+          "game_title": "Monopoly: 80th Anniversary Edition",
+          "score": 0.2004929850931256
+        },
+        {
+          "rank": 20,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 0.20003180875052473
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6235006057977444,
+        "sorting_seconds": 0.0009192240104312077,
+        "total_seconds": 0.6244198298081756,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 4.667934979058753
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 4.330456777836013
+        },
+        {
+          "rank": 3,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 4.217305363736567
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 4.016152828223118
+        },
+        {
+          "rank": 5,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 3.9039728929695894
+        },
+        {
+          "rank": 6,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 3.814967209325906
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 3.7908214788701433
+        },
+        {
+          "rank": 8,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 3.7908214788701433
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 3.7908214788701433
+        },
+        {
+          "rank": 10,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 3.7908214788701433
+        },
+        {
+          "rank": 11,
+          "app_id": "386906",
+          "game_title": "Bohnanza: Dahlias",
+          "score": 3.7908214788701433
+        },
+        {
+          "rank": 12,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 3.7666757484143805
+        },
+        {
+          "rank": 13,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 3.7666757484143805
+        },
+        {
+          "rank": 14,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 3.6279390206815982
+        },
+        {
+          "rank": 15,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 3.6279390206815982
+        },
+        {
+          "rank": 16,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 3.6279390206815982
+        },
+        {
+          "rank": 17,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 3.6279390206815982
+        },
+        {
+          "rank": 18,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 3.6279390206815982
+        },
+        {
+          "rank": 19,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 3.5896689433566937
+        },
+        {
+          "rank": 20,
+          "app_id": "173637",
+          "game_title": "Monopoly: 80th Anniversary Edition",
+          "score": 3.5896689433566937
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6406200908386381,
+        "sorting_seconds": 0.0009364360012114048,
+        "total_seconds": 0.6415565268398495,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2924269014588545
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2805100205506964
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.27315705551078906
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2719896936944004
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.25809712831523235
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24577080846342103
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2413419191108211
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.23857789735923263
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.23659089385747667
+        },
+        {
+          "rank": 10,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.23648687519477463
+        },
+        {
+          "rank": 11,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.23322915978924513
+        },
+        {
+          "rank": 12,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.22746482805441506
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.2270330223983224
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.22592667631245195
+        },
+        {
+          "rank": 15,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.22367801712154206
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.22348132788152425
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2213475708327276
+        },
+        {
+          "rank": 18,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.21641204789541962
+        },
+        {
+          "rank": 19,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.21583369241868733
+        },
+        {
+          "rank": 20,
+          "app_id": "168452",
+          "game_title": "Bohnanza Schnupperspiel",
+          "score": 0.21068150163383859
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6328364590590354,
+        "sorting_seconds": 0.0008620570006314665,
+        "total_seconds": 0.6336985160596669,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 7.869868412558256
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 7.328474577099692
+        },
+        {
+          "rank": 3,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 7.118433812845645
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 6.792458839464405
+        },
+        {
+          "rank": 5,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 6.601146541872039
+        },
+        {
+          "rank": 6,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 6.415212342102951
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 6.391105777617991
+        },
+        {
+          "rank": 8,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 6.391105777617991
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 6.391105777617991
+        },
+        {
+          "rank": 10,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 6.391105777617991
+        },
+        {
+          "rank": 11,
+          "app_id": "386906",
+          "game_title": "Bohnanza: Dahlias",
+          "score": 6.391105777617991
+        },
+        {
+          "rank": 12,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 6.366999213133033
+        },
+        {
+          "rank": 13,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 6.366999213133033
+        },
+        {
+          "rank": 14,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 6.103338804966628
+        },
+        {
+          "rank": 15,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 6.103338804966628
+        },
+        {
+          "rank": 16,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 6.103338804966628
+        },
+        {
+          "rank": 17,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 6.103338804966628
+        },
+        {
+          "rank": 18,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 6.103338804966628
+        },
+        {
+          "rank": 19,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 6.065130804236753
+        },
+        {
+          "rank": 20,
+          "app_id": "173637",
+          "game_title": "Monopoly: 80th Anniversary Edition",
+          "score": 6.065130804236753
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6517601241212105,
+        "sorting_seconds": 0.0012713409960269928,
+        "total_seconds": 0.6530314651172375,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.3136711235292874
+        },
+        {
+          "rank": 2,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.3015353350173833
+        },
+        {
+          "rank": 3,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2874674109823794
+        },
+        {
+          "rank": 4,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.2804004728661028
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.26642635749043764
+        },
+        {
+          "rank": 6,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.26235654330938185
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2607222811622799
+        },
+        {
+          "rank": 8,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2517587440844634
+        },
+        {
+          "rank": 9,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2508473178831228
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.24964990109581076
+        },
+        {
+          "rank": 11,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24785906233666
+        },
+        {
+          "rank": 12,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.24739236084032
+        },
+        {
+          "rank": 13,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.24692264648640133
+        },
+        {
+          "rank": 14,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.24441605737916755
+        },
+        {
+          "rank": 15,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.24060076012690287
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.23661690893257906
+        },
+        {
+          "rank": 17,
+          "app_id": "168452",
+          "game_title": "Bohnanza Schnupperspiel",
+          "score": 0.23498589949379917
+        },
+        {
+          "rank": 18,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.23446375250022294
+        },
+        {
+          "rank": 19,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 0.23427704486737713
+        },
+        {
+          "rank": 20,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.23108915217316786
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6591016347811092,
+        "sorting_seconds": 0.0008331139979418367,
+        "total_seconds": 0.659934748779051,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 4.618242979030558
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 4.282476740763767
+        },
+        {
+          "rank": 3,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 4.171844368314042
+        },
+        {
+          "rank": 4,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 3.9719358943548144
+        },
+        {
+          "rank": 5,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 3.8610990687704163
+        },
+        {
+          "rank": 6,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 3.775487635043857
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 3.750466696320691
+        },
+        {
+          "rank": 8,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 3.750466696320691
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 3.750466696320691
+        },
+        {
+          "rank": 10,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 3.750466696320691
+        },
+        {
+          "rank": 11,
+          "app_id": "386906",
+          "game_title": "Bohnanza: Dahlias",
+          "score": 3.750466696320691
+        },
+        {
+          "rank": 12,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 3.7254457575975253
+        },
+        {
+          "rank": 13,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 3.7254457575975253
+        },
+        {
+          "rank": 14,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 3.5902154719705237
+        },
+        {
+          "rank": 15,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 3.5902154719705237
+        },
+        {
+          "rank": 16,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 3.5902154719705237
+        },
+        {
+          "rank": 17,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 3.5902154719705237
+        },
+        {
+          "rank": 18,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 3.5902154719705237
+        },
+        {
+          "rank": 19,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 3.550558222361464
+        },
+        {
+          "rank": 20,
+          "app_id": "173637",
+          "game_title": "Monopoly: 80th Anniversary Edition",
+          "score": 3.550558222361464
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6682739282114198,
+        "sorting_seconds": 0.0009187230025418103,
+        "total_seconds": 0.6691926512139617,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.29273301246361133
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.28166322218894424
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.27419141392853963
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2711959400139047
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.2589345568476962
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24784576352625284
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.24128602765562396
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.2393001402732875
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.23717025249166723
+        },
+        {
+          "rank": 10,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.23580860627179043
+        },
+        {
+          "rank": 11,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.232704080400098
+        },
+        {
+          "rank": 12,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.22688917063184316
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.2265512439053562
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.22600152787894479
+        },
+        {
+          "rank": 15,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.22386809030949653
+        },
+        {
+          "rank": 16,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.2232409769434196
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.22146566402888862
+        },
+        {
+          "rank": 18,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.21646301977487575
+        },
+        {
+          "rank": 19,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.2156041587073378
+        },
+        {
+          "rank": 20,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.2106020784328576
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7992045239807339,
+        "sorting_seconds": 0.0009186730021610856,
+        "total_seconds": 0.800123196982895,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 2.1785967856467687
+        },
+        {
+          "rank": 2,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 1.942471985787689
+        },
+        {
+          "rank": 3,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 1.942471985787689
+        },
+        {
+          "rank": 4,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 1.889899667124368
+        },
+        {
+          "rank": 5,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 1.8673686734115162
+        },
+        {
+          "rank": 6,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 1.8673686734115162
+        },
+        {
+          "rank": 7,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 1.8210674866759584
+        },
+        {
+          "rank": 8,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 1.8210674866759584
+        },
+        {
+          "rank": 9,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 1.8210674866759584
+        },
+        {
+          "rank": 10,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 1.8210674866759584
+        },
+        {
+          "rank": 11,
+          "app_id": "20311",
+          "game_title": "Horse-opoly",
+          "score": 1.817725387493768
+        },
+        {
+          "rank": 12,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 1.7850554525483024
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 1.7661723306147676
+        },
+        {
+          "rank": 14,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 15,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 16,
+          "app_id": "18901",
+          "game_title": "Monopoly: Here and Now",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 18,
+          "app_id": "243101",
+          "game_title": "Monopoly: Stranger Things",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 19,
+          "app_id": "253925",
+          "game_title": "Star Trek: Ascendancy – Andorian Empire",
+          "score": 1.7482247872089203
+        },
+        {
+          "rank": 20,
+          "app_id": "28905",
+          "game_title": "Betting on Horses",
+          "score": 1.7482247872089203
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8268908204481704,
+        "sorting_seconds": 0.0008291559934150428,
+        "total_seconds": 0.8277199764415855,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.28794646610928665
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.28618616039802053
+        },
+        {
+          "rank": 3,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.27725182717681474
+        },
+        {
+          "rank": 4,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.27721193825936064
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.2624974291100203
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.25524097022836423
+        },
+        {
+          "rank": 7,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.25062003538510613
+        },
+        {
+          "rank": 8,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.24948449428917316
+        },
+        {
+          "rank": 9,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.24211583004692777
+        },
+        {
+          "rank": 10,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2420378696167858
+        },
+        {
+          "rank": 11,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2370691617527967
+        },
+        {
+          "rank": 12,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.23611760411504296
+        },
+        {
+          "rank": 13,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.23244182970464533
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.23213816072818527
+        },
+        {
+          "rank": 15,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2290333610690664
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.22839404676614283
+        },
+        {
+          "rank": 17,
+          "app_id": "269980",
+          "game_title": "Catan: Big Box",
+          "score": 0.2260386819727998
+        },
+        {
+          "rank": 18,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.22312330588658089
+        },
+        {
+          "rank": 19,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.22047889417554078
+        },
+        {
+          "rank": 20,
+          "app_id": "191710",
+          "game_title": "Catan: Big Box",
+          "score": 0.2186854644241436
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8118909221084323,
+        "sorting_seconds": 0.0008949589973781258,
+        "total_seconds": 0.8127858811058104,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 3.6775840008554788
+        },
+        {
+          "rank": 2,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 3.274895428451818
+        },
+        {
+          "rank": 3,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 3.274895428451818
+        },
+        {
+          "rank": 4,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 3.1890190290488327
+        },
+        {
+          "rank": 5,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 3.1522148578761247
+        },
+        {
+          "rank": 6,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 3.1522148578761247
+        },
+        {
+          "rank": 7,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 3.0702144641735796
+        },
+        {
+          "rank": 8,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 3.0702144641735796
+        },
+        {
+          "rank": 9,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 3.0702144641735796
+        },
+        {
+          "rank": 10,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 3.0702144641735796
+        },
+        {
+          "rank": 11,
+          "app_id": "20311",
+          "game_title": "Horse-opoly",
+          "score": 3.066877786097171
+        },
+        {
+          "rank": 12,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 3.006436380182711
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 2.979634041131699
+        },
+        {
+          "rank": 14,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 15,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 16,
+          "app_id": "18901",
+          "game_title": "Monopoly: Here and Now",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 18,
+          "app_id": "243101",
+          "game_title": "Monopoly: Stranger Things",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 19,
+          "app_id": "253925",
+          "game_title": "Star Trek: Ascendancy – Andorian Empire",
+          "score": 2.9474058856066363
+        },
+        {
+          "rank": 20,
+          "app_id": "28905",
+          "game_title": "Betting on Horses",
+          "score": 2.9474058856066363
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.830224879187881,
+        "sorting_seconds": 0.0008319519984070212,
+        "total_seconds": 0.831056831186288,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.3184775576648492
+        },
+        {
+          "rank": 2,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.29669670931651243
+        },
+        {
+          "rank": 3,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2936133205897159
+        },
+        {
+          "rank": 4,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.28499046416787716
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.2703379548145428
+        },
+        {
+          "rank": 6,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.26774534045936316
+        },
+        {
+          "rank": 7,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.26705584095246965
+        },
+        {
+          "rank": 8,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2614163905551665
+        },
+        {
+          "rank": 9,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.2598337663152447
+        },
+        {
+          "rank": 10,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.2577770889122323
+        },
+        {
+          "rank": 11,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.25699666096964
+        },
+        {
+          "rank": 12,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2525723097838928
+        },
+        {
+          "rank": 13,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2509010098647093
+        },
+        {
+          "rank": 14,
+          "app_id": "43340",
+          "game_title": "Kung Fu",
+          "score": 0.25009975918850763
+        },
+        {
+          "rank": 15,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.247818758481593
+        },
+        {
+          "rank": 16,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.24671146152272716
+        },
+        {
+          "rank": 17,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 0.2432887815236473
+        },
+        {
+          "rank": 18,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.24211022936050686
+        },
+        {
+          "rank": 19,
+          "app_id": "131362",
+          "game_title": "Catan Geographies: Mallorca",
+          "score": 0.23962709457026465
+        },
+        {
+          "rank": 20,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.23955705766891572
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8248834406695096,
+        "sorting_seconds": 0.0009152370039373636,
+        "total_seconds": 0.825798677673447,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 2.15509133026604
+        },
+        {
+          "rank": 2,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 1.921793609073883
+        },
+        {
+          "rank": 3,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 1.921793609073883
+        },
+        {
+          "rank": 4,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 1.8695928808817888
+        },
+        {
+          "rank": 5,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 1.8472211402280343
+        },
+        {
+          "rank": 6,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 1.8472211402280343
+        },
+        {
+          "rank": 7,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 1.8016815085067652
+        },
+        {
+          "rank": 8,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 1.8016815085067652
+        },
+        {
+          "rank": 9,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 1.8016815085067652
+        },
+        {
+          "rank": 10,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 1.8016815085067652
+        },
+        {
+          "rank": 11,
+          "app_id": "20311",
+          "game_title": "Horse-opoly",
+          "score": 1.798218268535726
+        },
+        {
+          "rank": 12,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 1.7662617949457782
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 1.7472364025742526
+        },
+        {
+          "rank": 14,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 15,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 16,
+          "app_id": "18901",
+          "game_title": "Monopoly: Here and Now",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 18,
+          "app_id": "243101",
+          "game_title": "Monopoly: Stranger Things",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 19,
+          "app_id": "253925",
+          "game_title": "Star Trek: Ascendancy – Andorian Empire",
+          "score": 1.7296142481664947
+        },
+        {
+          "rank": 20,
+          "app_id": "28905",
+          "game_title": "Betting on Horses",
+          "score": 1.7296142481664947
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8305480170820374,
+        "sorting_seconds": 0.0011510969925438985,
+        "total_seconds": 0.8316991140745813,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2882708018214058
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2873655333287798
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.2782720787135917
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.27653478611319554
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.26336994422931026
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.2573993890420776
+        },
+        {
+          "rank": 7,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.251369575964607
+        },
+        {
+          "rank": 8,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2490833613939159
+        },
+        {
+          "rank": 9,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.24198360889169385
+        },
+        {
+          "rank": 10,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.24146917808346785
+        },
+        {
+          "rank": 11,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2372214025011496
+        },
+        {
+          "rank": 12,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.23577498146605622
+        },
+        {
+          "rank": 13,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.23226243994750995
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.23223748339548755
+        },
+        {
+          "rank": 15,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.22877637964062467
+        },
+        {
+          "rank": 16,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2284720065727474
+        },
+        {
+          "rank": 17,
+          "app_id": "269980",
+          "game_title": "Catan: Big Box",
+          "score": 0.22619868203472757
+        },
+        {
+          "rank": 18,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.2235615834744512
+        },
+        {
+          "rank": 19,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.22009874435591387
+        },
+        {
+          "rank": 20,
+          "app_id": "191710",
+          "game_title": "Catan: Big Box",
+          "score": 0.21878363583220423
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6341228620876791,
+        "sorting_seconds": 0.00574947199493181,
+        "total_seconds": 0.6398723340826109,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 2,
+          "app_id": "103660",
+          "game_title": "VivaJava: The Coffee Game",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 3,
+          "app_id": "1042",
+          "game_title": "Dragon's Gold",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 4,
+          "app_id": "104581",
+          "game_title": "Panic on Wall Street!",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 5,
+          "app_id": "104627",
+          "game_title": "Feudalia",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 6,
+          "app_id": "108230",
+          "game_title": "Final Fantasy Monopoly",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 8,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 9,
+          "app_id": "11408",
+          "game_title": "Monopoly: United States Navy",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 10,
+          "app_id": "117985",
+          "game_title": "Star Trek: Catan",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 11,
+          "app_id": "118174",
+          "game_title": "Compounded",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 12,
+          "app_id": "11862",
+          "game_title": "Gay Monopoly",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 13,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 14,
+          "app_id": "123386",
+          "game_title": "Baden-Württemberg Catan",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 15,
+          "app_id": "12477",
+          "game_title": "Bootleggers",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 16,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 17,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 18,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 19,
+          "app_id": "12912",
+          "game_title": "Monopoly: Golf",
+          "score": 2.9137079786815336
+        },
+        {
+          "rank": 20,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 2.9137079786815336
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6578144751983928,
+        "sorting_seconds": 0.0010501590004423633,
+        "total_seconds": 0.6588646341988351,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.3283498873756171
+        },
+        {
+          "rank": 2,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.2988996838405594
+        },
+        {
+          "rank": 3,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2849530577651389
+        },
+        {
+          "rank": 4,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2837815118404154
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.2793937495596941
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.2717934553339233
+        },
+        {
+          "rank": 7,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.27175082938972955
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.26966828261620746
+        },
+        {
+          "rank": 9,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2636348371740569
+        },
+        {
+          "rank": 10,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.26269334321794846
+        },
+        {
+          "rank": 11,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.2610927226260064
+        },
+        {
+          "rank": 12,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.25533509255566106
+        },
+        {
+          "rank": 13,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.24497469857047466
+        },
+        {
+          "rank": 14,
+          "app_id": "269980",
+          "game_title": "Catan: Big Box",
+          "score": 0.24052842764937193
+        },
+        {
+          "rank": 15,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.23947368734391444
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.23741107058543892
+        },
+        {
+          "rank": 17,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.23692735971398715
+        },
+        {
+          "rank": 18,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.23458094554673992
+        },
+        {
+          "rank": 19,
+          "app_id": "191710",
+          "game_title": "Catan: Big Box",
+          "score": 0.2336634295146893
+        },
+        {
+          "rank": 20,
+          "app_id": "43340",
+          "game_title": "Kung Fu",
+          "score": 0.2316308155295747
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6480353410588577,
+        "sorting_seconds": 0.0008784679957898334,
+        "total_seconds": 0.6489138090546476,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 2,
+          "app_id": "103660",
+          "game_title": "VivaJava: The Coffee Game",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 3,
+          "app_id": "1042",
+          "game_title": "Dragon's Gold",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 4,
+          "app_id": "104581",
+          "game_title": "Panic on Wall Street!",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 5,
+          "app_id": "104627",
+          "game_title": "Feudalia",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 6,
+          "app_id": "108230",
+          "game_title": "Final Fantasy Monopoly",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 8,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 9,
+          "app_id": "11408",
+          "game_title": "Monopoly: United States Navy",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 10,
+          "app_id": "117985",
+          "game_title": "Star Trek: Catan",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 11,
+          "app_id": "118174",
+          "game_title": "Compounded",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 12,
+          "app_id": "11862",
+          "game_title": "Gay Monopoly",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 13,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 14,
+          "app_id": "123386",
+          "game_title": "Baden-Württemberg Catan",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 15,
+          "app_id": "12477",
+          "game_title": "Bootleggers",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 16,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 17,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 18,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 19,
+          "app_id": "12912",
+          "game_title": "Monopoly: Golf",
+          "score": 4.912343142677727
+        },
+        {
+          "rank": 20,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 4.912343142677727
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.671263959899079,
+        "sorting_seconds": 0.0009079329902306199,
+        "total_seconds": 0.6721718928893097,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.33600324563558254
+        },
+        {
+          "rank": 2,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.32245959677197966
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.3068122477822578
+        },
+        {
+          "rank": 4,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.29888137658270897
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.287551083259002
+        },
+        {
+          "rank": 6,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2821831424488755
+        },
+        {
+          "rank": 7,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.2811254599893271
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.27905201014680137
+        },
+        {
+          "rank": 9,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.27890927980314906
+        },
+        {
+          "rank": 10,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2787785448250769
+        },
+        {
+          "rank": 11,
+          "app_id": "43340",
+          "game_title": "Kung Fu",
+          "score": 0.2780485235524724
+        },
+        {
+          "rank": 12,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.2776141110620392
+        },
+        {
+          "rank": 13,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.271869530781519
+        },
+        {
+          "rank": 14,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.26687395530401803
+        },
+        {
+          "rank": 15,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2622566277420325
+        },
+        {
+          "rank": 16,
+          "app_id": "26205",
+          "game_title": "Monopoly: Euro",
+          "score": 0.2612686519425093
+        },
+        {
+          "rank": 17,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 0.2600839743905606
+        },
+        {
+          "rank": 18,
+          "app_id": "131362",
+          "game_title": "Catan Geographies: Mallorca",
+          "score": 0.25473679050095854
+        },
+        {
+          "rank": 19,
+          "app_id": "269980",
+          "game_title": "Catan: Big Box",
+          "score": 0.2544624754197387
+        },
+        {
+          "rank": 20,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.2541010159490754
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6615710601763567,
+        "sorting_seconds": 0.0008169440116034821,
+        "total_seconds": 0.6623880041879602,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 2,
+          "app_id": "103660",
+          "game_title": "VivaJava: The Coffee Game",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 3,
+          "app_id": "1042",
+          "game_title": "Dragon's Gold",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 4,
+          "app_id": "104581",
+          "game_title": "Panic on Wall Street!",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 5,
+          "app_id": "104627",
+          "game_title": "Feudalia",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 6,
+          "app_id": "108230",
+          "game_title": "Final Fantasy Monopoly",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 7,
+          "app_id": "11",
+          "game_title": "Bohnanza",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 8,
+          "app_id": "113293",
+          "game_title": "Article 27: The UN Security Council Game",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 9,
+          "app_id": "11408",
+          "game_title": "Monopoly: United States Navy",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 10,
+          "app_id": "117985",
+          "game_title": "Star Trek: Catan",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 11,
+          "app_id": "118174",
+          "game_title": "Compounded",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 12,
+          "app_id": "11862",
+          "game_title": "Gay Monopoly",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 13,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 14,
+          "app_id": "123386",
+          "game_title": "Baden-Württemberg Catan",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 15,
+          "app_id": "12477",
+          "game_title": "Bootleggers",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 16,
+          "app_id": "127096",
+          "game_title": "Metal Adventures",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 17,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 18,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 19,
+          "app_id": "12912",
+          "game_title": "Monopoly: Golf",
+          "score": 2.8826904136108245
+        },
+        {
+          "rank": 20,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 2.8826904136108245
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6763253679091576,
+        "sorting_seconds": 0.0008242369949584827,
+        "total_seconds": 0.6771496049041161,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.3303771269570489
+        },
+        {
+          "rank": 2,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.30037980632057126
+        },
+        {
+          "rank": 3,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2845514670343584
+        },
+        {
+          "rank": 4,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2838008391625808
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.28031190226029734
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.2745604892045994
+        },
+        {
+          "rank": 7,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2723292395998521
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.27072129361466435
+        },
+        {
+          "rank": 9,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2639918120675643
+        },
+        {
+          "rank": 10,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2628057895876109
+        },
+        {
+          "rank": 11,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.2610911517335359
+        },
+        {
+          "rank": 12,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.2547856900058187
+        },
+        {
+          "rank": 13,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.24470499120938632
+        },
+        {
+          "rank": 14,
+          "app_id": "269980",
+          "game_title": "Catan: Big Box",
+          "score": 0.24074677956860335
+        },
+        {
+          "rank": 15,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.23963484343664793
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.23784176549723063
+        },
+        {
+          "rank": 17,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.23630336601407986
+        },
+        {
+          "rank": 18,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.23520328012789482
+        },
+        {
+          "rank": 19,
+          "app_id": "191710",
+          "game_title": "Catan: Big Box",
+          "score": 0.23381112463669945
+        },
+        {
+          "rank": 20,
+          "app_id": "131362",
+          "game_title": "Catan Geographies: Mallorca",
+          "score": 0.2308816674472377
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7479569169227034,
+        "sorting_seconds": 0.0009100769966607913,
+        "total_seconds": 0.7488669939193642,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 3.6842848132416224
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 3.4628177575924193
+        },
+        {
+          "rank": 3,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 3.3093319148358122
+        },
+        {
+          "rank": 4,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 3.218418755766317
+        },
+        {
+          "rank": 5,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 3.2093226498672616
+        },
+        {
+          "rank": 6,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 3.1852942645733147
+        },
+        {
+          "rank": 7,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 3.170425805908312
+        },
+        {
+          "rank": 8,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 3.1545505632347415
+        },
+        {
+          "rank": 9,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 3.1311413002043826
+        },
+        {
+          "rank": 10,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 3.0804459340387367
+        },
+        {
+          "rank": 11,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.06905700548254
+        },
+        {
+          "rank": 12,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 3.0684391811369247
+        },
+        {
+          "rank": 13,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 3.0641183053318377
+        },
+        {
+          "rank": 14,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 3.0503564426760708
+        },
+        {
+          "rank": 15,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 3.0294872602270333
+        },
+        {
+          "rank": 16,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 3.027132721731487
+        },
+        {
+          "rank": 17,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 2.9942641441644433
+        },
+        {
+          "rank": 18,
+          "app_id": "75782",
+          "game_title": "The Phantom League",
+          "score": 2.9539136548411884
+        },
+        {
+          "rank": 19,
+          "app_id": "1824",
+          "game_title": "Trump: The Game",
+          "score": 2.9451981084002146
+        },
+        {
+          "rank": 20,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 2.935589128348325
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7593822642957093,
+        "sorting_seconds": 0.0010912349971476942,
+        "total_seconds": 0.760473499292857,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2924269014588546
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2805100205506965
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.27315705551078906
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2719896936944004
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.25809712831523224
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24577080846342106
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2413419191108211
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.23857789735923263
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.23659089385747664
+        },
+        {
+          "rank": 10,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.23648687519477468
+        },
+        {
+          "rank": 11,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.23322915978924516
+        },
+        {
+          "rank": 12,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.227464828054415
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.22703302239832246
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.225926676312452
+        },
+        {
+          "rank": 15,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.22367801712154217
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.22348132788152425
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.22134757083272763
+        },
+        {
+          "rank": 18,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.21641204789541957
+        },
+        {
+          "rank": 19,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.21583369241868733
+        },
+        {
+          "rank": 20,
+          "app_id": "168452",
+          "game_title": "Bohnanza Schnupperspiel",
+          "score": 0.21068150163383859
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7558146229130216,
+        "sorting_seconds": 0.0008768550032982603,
+        "total_seconds": 0.7566914779163199,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 6.211491120736408
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 5.844926294720157
+        },
+        {
+          "rank": 3,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 5.579342218791751
+        },
+        {
+          "rank": 4,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 5.426576898132143
+        },
+        {
+          "rank": 5,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 5.414396430238382
+        },
+        {
+          "rank": 6,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 5.387240254317906
+        },
+        {
+          "rank": 7,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 5.359128302990355
+        },
+        {
+          "rank": 8,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 5.3299516185206794
+        },
+        {
+          "rank": 9,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 5.265297238947629
+        },
+        {
+          "rank": 10,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 5.201109055705791
+        },
+        {
+          "rank": 11,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 5.19379534174402
+        },
+        {
+          "rank": 12,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 5.16592625468296
+        },
+        {
+          "rank": 13,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 5.162083435844121
+        },
+        {
+          "rank": 14,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 5.156169091132822
+        },
+        {
+          "rank": 15,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 5.103570699731523
+        },
+        {
+          "rank": 16,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 5.096554007410491
+        },
+        {
+          "rank": 17,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 5.037297605946426
+        },
+        {
+          "rank": 18,
+          "app_id": "75782",
+          "game_title": "The Phantom League",
+          "score": 4.987468499349516
+        },
+        {
+          "rank": 19,
+          "app_id": "1824",
+          "game_title": "Trump: The Game",
+          "score": 4.958166957744616
+        },
+        {
+          "rank": 20,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 4.956528868294672
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7763965941412607,
+        "sorting_seconds": 0.0008169030043063685,
+        "total_seconds": 0.7772134971455671,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.3136711235292874
+        },
+        {
+          "rank": 2,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.3015353350173834
+        },
+        {
+          "rank": 3,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.2874674109823795
+        },
+        {
+          "rank": 4,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.2804004728661029
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.2664263574904375
+        },
+        {
+          "rank": 6,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.26235654330938196
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.2607222811622799
+        },
+        {
+          "rank": 8,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2517587440844634
+        },
+        {
+          "rank": 9,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.25084731788312287
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.24964990109581073
+        },
+        {
+          "rank": 11,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24785906233666008
+        },
+        {
+          "rank": 12,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.24739236084032007
+        },
+        {
+          "rank": 13,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.24692264648640133
+        },
+        {
+          "rank": 14,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.24441605737916758
+        },
+        {
+          "rank": 15,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.24060076012690287
+        },
+        {
+          "rank": 16,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.2366169089325791
+        },
+        {
+          "rank": 17,
+          "app_id": "168452",
+          "game_title": "Bohnanza Schnupperspiel",
+          "score": 0.23498589949379922
+        },
+        {
+          "rank": 18,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.2344637525002229
+        },
+        {
+          "rank": 19,
+          "app_id": "163576",
+          "game_title": "Monopoly: The Legend of Zelda",
+          "score": 0.23427704486737713
+        },
+        {
+          "rank": 20,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.23108915217316786
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7799776142637711,
+        "sorting_seconds": 0.000767692006775178,
+        "total_seconds": 0.7807453062705463,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "202426",
+          "game_title": "Sidereal Confluence",
+          "score": 3.645064155313692
+        },
+        {
+          "rank": 2,
+          "app_id": "227254",
+          "game_title": "Hafid's Grand Bazaar",
+          "score": 3.4254898601201176
+        },
+        {
+          "rank": 3,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 3.27410277768136
+        },
+        {
+          "rank": 4,
+          "app_id": "122",
+          "game_title": "Quo Vadis?",
+          "score": 3.1849534257225454
+        },
+        {
+          "rank": 5,
+          "app_id": "140",
+          "game_title": "Pit",
+          "score": 3.1740775447240823
+        },
+        {
+          "rank": 6,
+          "app_id": "103091",
+          "game_title": "Catan Histories: Merchants of Europe",
+          "score": 3.150224895485078
+        },
+        {
+          "rank": 7,
+          "app_id": "38637",
+          "game_title": "Age of Scheme: Routes to Riches",
+          "score": 3.13572236032552
+        },
+        {
+          "rank": 8,
+          "app_id": "147240",
+          "game_title": "Catan: Family Edition",
+          "score": 3.120180611885231
+        },
+        {
+          "rank": 9,
+          "app_id": "368061",
+          "game_title": "Zoo Vadis",
+          "score": 3.098738367553527
+        },
+        {
+          "rank": 10,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 3.047131277445674
+        },
+        {
+          "rank": 11,
+          "app_id": "288933",
+          "game_title": "Zestrea",
+          "score": 3.036533348581106
+        },
+        {
+          "rank": 12,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.0350528630896276
+        },
+        {
+          "rank": 13,
+          "app_id": "12976",
+          "game_title": "The Mutiny on Little Blue",
+          "score": 3.0314995632975084
+        },
+        {
+          "rank": 14,
+          "app_id": "130470",
+          "game_title": "Marauders",
+          "score": 3.016967275006777
+        },
+        {
+          "rank": 15,
+          "app_id": "335864",
+          "game_title": "Gussy Gorillas",
+          "score": 2.99798645230847
+        },
+        {
+          "rank": 16,
+          "app_id": "282853",
+          "game_title": "Catan: Starfarers",
+          "score": 2.9949077057515168
+        },
+        {
+          "rank": 17,
+          "app_id": "279900",
+          "game_title": "Afternova",
+          "score": 2.9631295885249194
+        },
+        {
+          "rank": 18,
+          "app_id": "75782",
+          "game_title": "The Phantom League",
+          "score": 2.921967429806305
+        },
+        {
+          "rank": 19,
+          "app_id": "1824",
+          "game_title": "Trump: The Game",
+          "score": 2.9143409135337683
+        },
+        {
+          "rank": 20,
+          "app_id": "128412",
+          "game_title": "Bohn to Be Wild!",
+          "score": 2.903841080889161
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7910597597510787,
+        "sorting_seconds": 0.0007916869944892824,
+        "total_seconds": 0.791851446745568,
+        "documents_ranked": 1053
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "12873",
+          "game_title": "Monopoly: Night Sky",
+          "score": 0.2927330124636114
+        },
+        {
+          "rank": 2,
+          "app_id": "15046",
+          "game_title": "Monopoly: Star Wars Saga Edition",
+          "score": 0.28166322218894435
+        },
+        {
+          "rank": 3,
+          "app_id": "1298",
+          "game_title": "Monopoly: Star Wars",
+          "score": 0.27419141392853963
+        },
+        {
+          "rank": 4,
+          "app_id": "4251",
+          "game_title": "Globopolis",
+          "score": 0.2711959400139047
+        },
+        {
+          "rank": 5,
+          "app_id": "5758",
+          "game_title": "Monopoly: Pokémon",
+          "score": 0.25893455684769606
+        },
+        {
+          "rank": 6,
+          "app_id": "2807",
+          "game_title": "Catan: 5-6 Player Expansion",
+          "score": 0.24784576352625284
+        },
+        {
+          "rank": 7,
+          "app_id": "185104",
+          "game_title": "Monopoly: Game of Thrones Collector's Edition",
+          "score": 0.24128602765562393
+        },
+        {
+          "rank": 8,
+          "app_id": "5759",
+          "game_title": "Monopoly: Star Trek Limited Edition",
+          "score": 0.2393001402732875
+        },
+        {
+          "rank": 9,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.23717025249166723
+        },
+        {
+          "rank": 10,
+          "app_id": "2929",
+          "game_title": "Monopoly: The .com Edition",
+          "score": 0.2358086062717904
+        },
+        {
+          "rank": 11,
+          "app_id": "200184",
+          "game_title": "Monopoly: Super Mario Bros",
+          "score": 0.2327040804000979
+        },
+        {
+          "rank": 12,
+          "app_id": "2972",
+          "game_title": "Fantasy Business",
+          "score": 0.2268891706318432
+        },
+        {
+          "rank": 13,
+          "app_id": "14174",
+          "game_title": "Monopoly: Chicago",
+          "score": 0.22655124390535616
+        },
+        {
+          "rank": 14,
+          "app_id": "183508",
+          "game_title": "Monopoly: Fallout Collector's Edition",
+          "score": 0.2260015278789448
+        },
+        {
+          "rank": 15,
+          "app_id": "66198",
+          "game_title": "U-Build Monopoly",
+          "score": 0.2238680903094965
+        },
+        {
+          "rank": 16,
+          "app_id": "201890",
+          "game_title": "Monopoly Jackpot",
+          "score": 0.2232409769434196
+        },
+        {
+          "rank": 17,
+          "app_id": "19616",
+          "game_title": "Monopoly: Vintage Game Collection",
+          "score": 0.22146566402888868
+        },
+        {
+          "rank": 18,
+          "app_id": "36611",
+          "game_title": "Monopoly: The Portable Property Trading Game",
+          "score": 0.21646301977487575
+        },
+        {
+          "rank": 19,
+          "app_id": "66213",
+          "game_title": "Monopoly Revolution",
+          "score": 0.21560415870733773
+        },
+        {
+          "rank": 20,
+          "app_id": "38821",
+          "game_title": "Settlers of Catan: Gallery Edition",
+          "score": 0.21060207843285755
+        }
+      ]
+    }
+  }
+}

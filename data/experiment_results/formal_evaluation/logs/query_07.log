@@ -1,0 +1,688 @@
+
+Query: train route building
+Processed terms: {'train': 1, 'route': 1, 'building': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 4446
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 0.9411 seconds
+Document enrichment: 12.4509 seconds
+Complete ranking stage: 98.9917 seconds
+Total experiment: 99.9766 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_logarithmic__idf_classic__norm_none: 2.4637 seconds (4446 documents)
+tf_natural__idf_smoothed__norm_none: 2.4757 seconds (4446 documents)
+tf_logarithmic__idf_smoothed__norm_none: 2.5018 seconds (4446 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 2.5383 seconds (4446 documents)
+tf_natural__idf_smoothed__norm_euclidean: 2.5463 seconds (4446 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 3.3702 seconds (4446 documents)
+tf_maximum__idf_probabilistic__norm_none: 3.3028 seconds (4446 documents)
+tf_maximum__idf_classic__norm_euclidean: 3.2948 seconds (4446 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 3.2775 seconds (4446 documents)
+tf_maximum__idf_smoothed__norm_none: 3.2447 seconds (4446 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [26.164026] 11634 — Mexican Train
+  2. [24.419757] 34127 — Ticket to Ride: The Card Game
+  3. [24.112679] 21790 — Thurn and Taxis
+  4. [20.723873] 283790 — Truck Off: The Food Truck Frenzy Roll And Write
+  5. [20.106136] 202670 — Ticket to Ride: Rails &amp; Sails
+  6. [18.824275] 302755 — Stop the Train!
+  7. [17.442684] 147721 — Karnickel
+  8. [17.442684] 197451 — Rail Raiders Infinite
+  9. [17.212608] 445673 — Lightning Train
+ 10. [15.792515] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 11. [15.205393] 154906 — Isle of Trains
+ 12. [14.873331] 205125 — Ticket to Ride: First Journey (U.S.)
+ 13. [14.873331] 218208 — Ticket to Ride: First Journey (Europe)
+ 14. [14.579770] 180602 — Game of Trains
+ 15. [14.510654] 366488 — Ticket to Ride: Ghost Train
+ 16. [14.217093] 83667 — First Train to Nuremberg
+ 17. [13.954147] 158899 — Colt Express
+ 18. [13.461125] 355224 — Isle of Trains: All Aboard
+ 19. [13.361394] 39927 — Last Train to Wensleydale
+ 20. [13.138086] 58099 — Granada
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.613925] 302755 — Stop the Train!
+  2. [0.605516] 445673 — Lightning Train
+  3. [0.565017] 11634 — Mexican Train
+  4. [0.525866] 180602 — Game of Trains
+  5. [0.478190] 154906 — Isle of Trains
+  6. [0.441304] 317311 — Switch &amp; Signal
+  7. [0.433203] 33967 — Take the Train
+  8. [0.430657] 406454 — En Route
+  9. [0.414628] 21790 — Thurn and Taxis
+ 10. [0.409123] 424753 — Station to Station
+ 11. [0.399840] 147721 — Karnickel
+ 12. [0.396591] 456332 — High Moon
+ 13. [0.392530] 435934 — Mexican Train Dominoes: Double 18
+ 14. [0.366919] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 15. [0.356068] 34127 — Ticket to Ride: The Card Game
+ 16. [0.355425] 39927 — Last Train to Wensleydale
+ 17. [0.339517] 20954 — Alpen Express
+ 18. [0.330238] 83667 — First Train to Nuremberg
+ 19. [0.330106] 552 — Bus
+ 20. [0.329413] 450539 — The Glasgow Train Robbery
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [42.102953] 21790 — Thurn and Taxis
+  2. [41.143941] 11634 — Mexican Train
+  3. [38.401012] 34127 — Ticket to Ride: The Card Game
+  4. [35.715361] 283790 — Truck Off: The Food Truck Frenzy Roll And Write
+  5. [34.136420] 58099 — Granada
+  6. [33.093075] 202670 — Ticket to Ride: Rails &amp; Sails
+  7. [29.810318] 302755 — Stop the Train!
+  8. [29.201091] 445673 — Lightning Train
+  9. [27.785139] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 10. [27.429294] 147721 — Karnickel
+ 11. [27.429294] 197451 — Rail Raiders Infinite
+ 12. [26.008701] 140709 — Alhambra: Family Box
+ 13. [25.194523] 154906 — Isle of Trains
+ 14. [24.864287] 205125 — Ticket to Ride: First Journey (U.S.)
+ 15. [24.864287] 218208 — Ticket to Ride: First Journey (Europe)
+ 16. [24.502382] 366488 — Ticket to Ride: Ghost Train
+ 17. [24.401313] 552 — Bus
+ 18. [23.568979] 180602 — Game of Trains
+ 19. [23.353327] 39927 — Last Train to Wensleydale
+ 20. [23.207074] 83667 — First Train to Nuremberg
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.619107] 445673 — Lightning Train
+  2. [0.564513] 302755 — Stop the Train!
+  3. [0.550304] 11634 — Mexican Train
+  4. [0.499478] 154906 — Isle of Trains
+  5. [0.445908] 180602 — Game of Trains
+  6. [0.433721] 317311 — Switch &amp; Signal
+  7. [0.421136] 424753 — Station to Station
+  8. [0.420761] 456332 — High Moon
+  9. [0.404859] 406454 — En Route
+ 10. [0.397596] 33967 — Take the Train
+ 11. [0.393517] 21790 — Thurn and Taxis
+ 12. [0.382728] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 13. [0.374774] 435934 — Mexican Train Dominoes: Double 18
+ 14. [0.367733] 552 — Bus
+ 15. [0.364675] 175846 — Deck Building: The Deck Building Game
+ 16. [0.356092] 39927 — Last Train to Wensleydale
+ 17. [0.350315] 63829 — Irondale
+ 18. [0.349510] 147721 — Karnickel
+ 19. [0.347054] 283790 — Truck Off: The Food Truck Frenzy Roll And Write
+ 20. [0.338809] 8051 — Attika
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [26.045572] 11634 — Mexican Train
+  2. [24.309200] 34127 — Ticket to Ride: The Card Game
+  3. [23.682119] 21790 — Thurn and Taxis
+  4. [20.447520] 283790 — Truck Off: The Food Truck Frenzy Roll And Write
+  5. [19.851907] 202670 — Ticket to Ride: Rails &amp; Sails
+  6. [18.726882] 302755 — Stop the Train!
+  7. [17.363714] 147721 — Karnickel
+  8. [17.363714] 197451 — Rail Raiders Infinite
+  9. [16.778929] 445673 — Lightning Train
+ 10. [15.394613] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 11. [14.907498] 154906 — Isle of Trains
+ 12. [14.642792] 205125 — Ticket to Ride: First Journey (U.S.)
+ 13. [14.642792] 218208 — Ticket to Ride: First Journey (Europe)
+ 14. [14.399235] 180602 — Game of Trains
+ 15. [14.269589] 366488 — Ticket to Ride: Ghost Train
+ 16. [14.026031] 83667 — First Train to Nuremberg
+ 17. [13.890972] 158899 — Colt Express
+ 18. [13.171126] 355224 — Isle of Trains: All Aboard
+ 19. [12.932982] 39927 — Last Train to Wensleydale
+ 20. [12.776775] 406454 — En Route
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.615673] 302755 — Stop the Train!
+  2. [0.597149] 445673 — Lightning Train
+  3. [0.566691] 11634 — Mexican Train
+  4. [0.532437] 180602 — Game of Trains
+  5. [0.472974] 154906 — Isle of Trains
+  6. [0.440250] 317311 — Switch &amp; Signal
+  7. [0.435141] 33967 — Take the Train
+  8. [0.428090] 406454 — En Route
+  9. [0.415931] 21790 — Thurn and Taxis
+ 10. [0.403293] 147721 — Karnickel
+ 11. [0.399980] 424753 — Station to Station
+ 12. [0.394077] 435934 — Mexican Train Dominoes: Double 18
+ 13. [0.388777] 456332 — High Moon
+ 14. [0.361554] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 15. [0.360797] 34127 — Ticket to Ride: The Card Game
+ 16. [0.349334] 39927 — Last Train to Wensleydale
+ 17. [0.342009] 20954 — Alpen Express
+ 18. [0.330602] 83667 — First Train to Nuremberg
+ 19. [0.329199] 202670 — Ticket to Ride: Rails &amp; Sails
+ 20. [0.327523] 450539 — The Glasgow Train Robbery
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [6.158515] 202670 — Ticket to Ride: Rails &amp; Sails
+  2. [5.802475] 205125 — Ticket to Ride: First Journey (U.S.)
+  3. [5.802475] 218208 — Ticket to Ride: First Journey (Europe)
+  4. [5.767328] 366488 — Ticket to Ride: Ghost Train
+  5. [5.712593] 147938 — Ticket to Ride Map Collection 4: Nederland
+  6. [5.685073] 39927 — Last Train to Wensleydale
+  7. [5.625212] 445673 — Lightning Train
+  8. [5.415512] 9209 — Ticket to Ride
+  9. [5.405869] 1447 — 1841: Railways in Northern Italy
+ 10. [5.242897] 182078 — Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania
+ 11. [5.238929] 168 — Empire Builder
+ 12. [5.225561] 83667 — First Train to Nuremberg
+ 13. [5.217538] 14996 — Ticket to Ride: Europe
+ 14. [5.217538] 559 — Metro
+ 15. [5.204003] 552 — Bus
+ 16. [5.159006] 138704 — Northern Pacific
+ 17. [5.108788] 165876 — Spike
+ 18. [5.108788] 317311 — Switch &amp; Signal
+ 19. [4.999611] 235344 — TOKYO METRO
+ 20. [4.999611] 53383 — Ticket to Ride: Europa 1912
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.418518] 33967 — Take the Train
+  2. [0.318637] 445673 — Lightning Train
+  3. [0.315805] 38364 — Days of Steam
+  4. [0.311860] 424753 — Station to Station
+  5. [0.311704] 205125 — Ticket to Ride: First Journey (U.S.)
+  6. [0.310794] 15999 — 1825 Unit 3
+  7. [0.276962] 76674 — String Railway
+  8. [0.258825] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.247878] 138317 — Trains and Stations
+ 10. [0.244432] 235344 — TOKYO METRO
+ 11. [0.240989] 163841 — 18CZ
+ 12. [0.239079] 155586 — Tchu Tchu Train
+ 13. [0.238222] 317311 — Switch &amp; Signal
+ 14. [0.238034] 53383 — Ticket to Ride: Europa 1912
+ 15. [0.237408] 458230 — Ghosts Galore
+ 16. [0.232534] 475595 — Through The Mountains
+ 17. [0.231392] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 18. [0.230387] 2555 — Vom Kap bis Kairo
+ 19. [0.227616] 302755 — Stop the Train!
+ 20. [0.227321] 278824 — Rollecate
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [10.660129] 202670 — Ticket to Ride: Rails &amp; Sails
+  2. [10.214818] 147938 — Ticket to Ride Map Collection 4: Nederland
+  3. [10.159064] 39927 — Last Train to Wensleydale
+  4. [10.100242] 205125 — Ticket to Ride: First Journey (U.S.)
+  5. [10.100242] 218208 — Ticket to Ride: First Journey (Europe)
+  6. [10.065170] 366488 — Ticket to Ride: Ghost Train
+  7. [10.002191] 445673 — Lightning Train
+  8. [9.678681] 552 — Bus
+  9. [9.607002] 1447 — 1841: Railways in Northern Italy
+ 10. [9.537112] 168 — Empire Builder
+ 11. [9.491727] 9209 — Ticket to Ride
+ 12. [9.194244] 182078 — Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania
+ 13. [9.156060] 138704 — Northern Pacific
+ 14. [9.117665] 14996 — Ticket to Ride: Europe
+ 15. [9.117665] 559 — Metro
+ 16. [9.067542] 83667 — First Train to Nuremberg
+ 17. [8.883911] 165876 — Spike
+ 18. [8.883911] 317311 — Switch &amp; Signal
+ 19. [8.833789] 206941 — First Class: All Aboard the Orient Express!
+ 20. [8.781298] 12750 — 1860: Railways on the Isle of Wight
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.438563] 33967 — Take the Train
+  2. [0.354747] 15999 — 1825 Unit 3
+  3. [0.353375] 38364 — Days of Steam
+  4. [0.347759] 445673 — Lightning Train
+  5. [0.347732] 424753 — Station to Station
+  6. [0.318317] 205125 — Ticket to Ride: First Journey (U.S.)
+  7. [0.310987] 76674 — String Railway
+  8. [0.289955] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.284743] 475595 — Through The Mountains
+ 10. [0.278783] 138317 — Trains and Stations
+ 11. [0.276643] 235344 — TOKYO METRO
+ 12. [0.276101] 458230 — Ghosts Galore
+ 13. [0.274749] 160726 — Switch and Signal
+ 14. [0.271321] 323495 — Labyrinth das Kartenspiel Demo
+ 15. [0.271210] 163841 — 18CZ
+ 16. [0.270191] 317311 — Switch &amp; Signal
+ 17. [0.270078] 53383 — Ticket to Ride: Europa 1912
+ 18. [0.269461] 278824 — Rollecate
+ 19. [0.266731] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 20. [0.263200] 410599 — 1894
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [5.996611] 202670 — Ticket to Ride: Rails &amp; Sails
+  2. [5.642183] 205125 — Ticket to Ride: First Journey (U.S.)
+  3. [5.642183] 218208 — Ticket to Ride: First Journey (Europe)
+  4. [5.606016] 366488 — Ticket to Ride: Ghost Train
+  5. [5.514568] 147938 — Ticket to Ride Map Collection 4: Nederland
+  6. [5.474332] 39927 — Last Train to Wensleydale
+  7. [5.418405] 445673 — Lightning Train
+  8. [5.256971] 9209 — Ticket to Ride
+  9. [5.216559] 1447 — 1841: Railways in Northern Italy
+ 10. [5.086659] 182078 — Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania
+ 11. [5.075207] 83667 — First Train to Nuremberg
+ 12. [5.063557] 14996 — Ticket to Ride: Europe
+ 13. [5.063557] 559 — Metro
+ 14. [5.008463] 168 — Empire Builder
+ 15. [4.974476] 138704 — Northern Pacific
+ 16. [4.958962] 165876 — Spike
+ 17. [4.958962] 317311 — Switch &amp; Signal
+ 18. [4.956121] 552 — Bus
+ 19. [4.846617] 235344 — TOKYO METRO
+ 20. [4.846617] 53383 — Ticket to Ride: Europa 1912
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.413480] 33967 — Take the Train
+  2. [0.310999] 445673 — Lightning Train
+  3. [0.308852] 205125 — Ticket to Ride: First Journey (U.S.)
+  4. [0.308673] 38364 — Days of Steam
+  5. [0.303705] 424753 — Station to Station
+  6. [0.302488] 15999 — 1825 Unit 3
+  7. [0.269290] 76674 — String Railway
+  8. [0.253560] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.241229] 138317 — Trains and Stations
+ 10. [0.239580] 235344 — TOKYO METRO
+ 11. [0.235518] 163841 — 18CZ
+ 12. [0.234929] 155586 — Tchu Tchu Train
+ 13. [0.233568] 317311 — Switch &amp; Signal
+ 14. [0.233054] 53383 — Ticket to Ride: Europa 1912
+ 15. [0.232214] 458230 — Ghosts Galore
+ 16. [0.227824] 302755 — Stop the Train!
+ 17. [0.225989] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 18. [0.225340] 2555 — Vom Kap bis Kairo
+ 19. [0.224120] 24439 — Ticket to Ride: USA 1910
+ 20. [0.222168] 300751 — Mini Express
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [2.951530] 445673 — Lightning Train
+  2. [2.568676] 317311 — Switch &amp; Signal
+  3. [2.391925] 160069 — Ticket to Ride: 10th Anniversary
+  4. [2.389049] 38364 — Days of Steam
+  5. [2.354720] 235344 — TOKYO METRO
+  6. [2.344677] 15999 — 1825 Unit 3
+  7. [2.328243] 33967 — Take the Train
+  8. [2.328243] 458230 — Ghosts Galore
+  9. [2.313452] 66837 — 1862: Railway Mania in the Eastern Counties
+ 10. [2.312722] 424753 — Station to Station
+ 11. [2.306822] 53383 — Ticket to Ride: Europa 1912
+ 12. [2.302525] 366488 — Ticket to Ride: Ghost Train
+ 13. [2.288890] 205125 — Ticket to Ride: First Journey (U.S.)
+ 14. [2.258327] 76674 — String Railway
+ 15. [2.255235] 9209 — Ticket to Ride
+ 16. [2.223185] 15954 — Conquest of Paradise
+ 17. [2.221271] 14996 — Ticket to Ride: Europe
+ 18. [2.219609] 131188 — Ticket to Ride Map Collection 3: The Heart of Africa
+ 19. [2.219057] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 20. [2.215818] 278824 — Rollecate
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.433295] 33967 — Take the Train
+  2. [0.317089] 15999 — 1825 Unit 3
+  3. [0.309599] 38364 — Days of Steam
+  4. [0.308970] 445673 — Lightning Train
+  5. [0.282275] 424753 — Station to Station
+  6. [0.267190] 205125 — Ticket to Ride: First Journey (U.S.)
+  7. [0.260586] 76674 — String Railway
+  8. [0.253855] 138317 — Trains and Stations
+  9. [0.247301] 160726 — Switch and Signal
+ 10. [0.246825] 119637 — Zug um Zug: Deutschland
+ 11. [0.236243] 160069 — Ticket to Ride: 10th Anniversary
+ 12. [0.228126] 6663 — Lunar Rails
+ 13. [0.226030] 458230 — Ghosts Galore
+ 14. [0.225418] 155586 — Tchu Tchu Train
+ 15. [0.224609] 410599 — 1894
+ 16. [0.223845] 94 — Union Pacific
+ 17. [0.223776] 96026 — 18OE: On the Rails of the Orient Express
+ 18. [0.222697] 235344 — TOKYO METRO
+ 19. [0.222617] 328237 — 18SJ: Railways in the Frozen North
+ 20. [0.222099] 317311 — Switch &amp; Signal
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [5.199817] 445673 — Lightning Train
+  2. [4.511646] 317311 — Switch &amp; Signal
+  3. [4.287801] 38364 — Days of Steam
+  4. [4.265653] 160069 — Ticket to Ride: 10th Anniversary
+  5. [4.218436] 15999 — 1825 Unit 3
+  6. [4.212253] 66837 — 1862: Railway Mania in the Eastern Counties
+  7. [4.186770] 235344 — TOKYO METRO
+  8. [4.144799] 424753 — Station to Station
+  9. [4.139458] 33967 — Take the Train
+ 10. [4.139458] 458230 — Ghosts Galore
+ 11. [4.110953] 15954 — Conquest of Paradise
+ 12. [4.105568] 53383 — Ticket to Ride: Europa 1912
+ 13. [4.095407] 366488 — Ticket to Ride: Ghost Train
+ 14. [4.069622] 76674 — String Railway
+ 15. [4.065423] 205125 — Ticket to Ride: First Journey (U.S.)
+ 16. [4.020696] 9209 — Ticket to Ride
+ 17. [3.992414] 278824 — Rollecate
+ 18. [3.984781] 552 — Bus
+ 19. [3.978773] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 20. [3.970381] 206941 — First Class: All Aboard the Orient Express!
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.456963] 33967 — Take the Train
+  2. [0.361933] 15999 — 1825 Unit 3
+  3. [0.349206] 38364 — Days of Steam
+  4. [0.335216] 445673 — Lightning Train
+  5. [0.316108] 424753 — Station to Station
+  6. [0.303393] 160726 — Switch and Signal
+  7. [0.292340] 76674 — String Railway
+  8. [0.287822] 138317 — Trains and Stations
+  9. [0.279221] 205125 — Ticket to Ride: First Journey (U.S.)
+ 10. [0.274811] 119637 — Zug um Zug: Deutschland
+ 11. [0.273590] 328237 — 18SJ: Railways in the Frozen North
+ 12. [0.270963] 6663 — Lunar Rails
+ 13. [0.270880] 323495 — Labyrinth das Kartenspiel Demo
+ 14. [0.268132] 160069 — Ticket to Ride: 10th Anniversary
+ 15. [0.267642] 410599 — 1894
+ 16. [0.265656] 458230 — Ghosts Galore
+ 17. [0.261472] 66837 — 1862: Railway Mania in the Eastern Counties
+ 18. [0.259860] 339464 — Iwari: Floating Lands + The Glaciers
+ 19. [0.257291] 96026 — 18OE: On the Rails of the Orient Express
+ 20. [0.256156] 317311 — Switch &amp; Signal
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [2.852584] 445673 — Lightning Train
+  2. [2.486660] 317311 — Switch &amp; Signal
+  3. [2.308308] 160069 — Ticket to Ride: 10th Anniversary
+  4. [2.300998] 38364 — Days of Steam
+  5. [2.272996] 235344 — TOKYO METRO
+  6. [2.254877] 15999 — 1825 Unit 3
+  7. [2.246435] 33967 — Take the Train
+  8. [2.246435] 458230 — Ghosts Galore
+  9. [2.226087] 53383 — Ticket to Ride: Europa 1912
+ 10. [2.225502] 424753 — Station to Station
+ 11. [2.223595] 366488 — Ticket to Ride: Ghost Train
+ 12. [2.215508] 66837 — 1862: Railway Mania in the Eastern Counties
+ 13. [2.210645] 205125 — Ticket to Ride: First Journey (U.S.)
+ 14. [2.176236] 9209 — Ticket to Ride
+ 15. [2.169679] 76674 — String Railway
+ 16. [2.143237] 14996 — Ticket to Ride: Europe
+ 17. [2.139268] 131188 — Ticket to Ride Map Collection 3: The Heart of Africa
+ 18. [2.138567] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 19. [2.134766] 202670 — Ticket to Ride: Rails &amp; Sails
+ 20. [2.129037] 278824 — Rollecate
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.426967] 33967 — Take the Train
+  2. [0.308644] 15999 — 1825 Unit 3
+  3. [0.302500] 445673 — Lightning Train
+  4. [0.302144] 38364 — Days of Steam
+  5. [0.275023] 424753 — Station to Station
+  6. [0.262903] 205125 — Ticket to Ride: First Journey (U.S.)
+  7. [0.253795] 76674 — String Railway
+  8. [0.246916] 138317 — Trains and Stations
+  9. [0.240741] 119637 — Zug um Zug: Deutschland
+ 10. [0.239777] 160726 — Switch and Signal
+ 11. [0.230529] 160069 — Ticket to Ride: 10th Anniversary
+ 12. [0.221324] 6663 — Lunar Rails
+ 13. [0.220442] 458230 — Ghosts Galore
+ 14. [0.220183] 155586 — Tchu Tchu Train
+ 15. [0.218748] 94 — Union Pacific
+ 16. [0.217898] 410599 — 1894
+ 17. [0.217516] 96026 — 18OE: On the Rails of the Orient Express
+ 18. [0.217389] 235344 — TOKYO METRO
+ 19. [0.217090] 317311 — Switch &amp; Signal
+ 20. [0.215409] 328237 — 18SJ: Railways in the Frozen North
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [3.751483] 100473 — String Railway: Transport
+  2. [3.751483] 102151 — Colorado Midland
+  3. [3.751483] 106637 — Ticket to Ride Map Collection 1: Asia + Legendary Asia
+  4. [3.751483] 111732 — Kings of Air and Steam
+  5. [3.751483] 119637 — Zug um Zug: Deutschland
+  6. [3.751483] 12750 — 1860: Railways on the Isle of Wight
+  7. [3.751483] 131188 — Ticket to Ride Map Collection 3: The Heart of Africa
+  8. [3.751483] 138317 — Trains and Stations
+  9. [3.751483] 138704 — Northern Pacific
+ 10. [3.751483] 1447 — 1841: Railways in Northern Italy
+ 11. [3.751483] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 12. [3.751483] 14996 — Ticket to Ride: Europe
+ 13. [3.751483] 155586 — Tchu Tchu Train
+ 14. [3.751483] 157 — Eurorails
+ 15. [3.751483] 15954 — Conquest of Paradise
+ 16. [3.751483] 15999 — 1825 Unit 3
+ 17. [3.751483] 160069 — Ticket to Ride: 10th Anniversary
+ 18. [3.751483] 160726 — Switch and Signal
+ 19. [3.751483] 162738 — Light Rail
+ 20. [3.751483] 163841 — 18CZ
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.430488] 33967 — Take the Train
+  2. [0.345516] 15999 — 1825 Unit 3
+  3. [0.304544] 38364 — Days of Steam
+  4. [0.259904] 424753 — Station to Station
+  5. [0.258514] 160726 — Switch and Signal
+  6. [0.258206] 76674 — String Railway
+  7. [0.256766] 138317 — Trains and Stations
+  8. [0.255465] 119637 — Zug um Zug: Deutschland
+  9. [0.245530] 205125 — Ticket to Ride: First Journey (U.S.)
+ 10. [0.239844] 339464 — Iwari: Floating Lands + The Glaciers
+ 11. [0.234272] 6663 — Lunar Rails
+ 12. [0.231221] 445673 — Lightning Train
+ 13. [0.229794] 94 — Union Pacific
+ 14. [0.227574] 96026 — 18OE: On the Rails of the Orient Express
+ 15. [0.226878] 410599 — 1894
+ 16. [0.226797] 328237 — 18SJ: Railways in the Frozen North
+ 17. [0.222326] 160069 — Ticket to Ride: 10th Anniversary
+ 18. [0.221811] 323495 — Labyrinth das Kartenspiel Demo
+ 19. [0.220548] 155586 — Tchu Tchu Train
+ 20. [0.218672] 43365 — Kansas Pacific
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [6.749497] 100473 — String Railway: Transport
+  2. [6.749497] 102151 — Colorado Midland
+  3. [6.749497] 106637 — Ticket to Ride Map Collection 1: Asia + Legendary Asia
+  4. [6.749497] 111732 — Kings of Air and Steam
+  5. [6.749497] 119637 — Zug um Zug: Deutschland
+  6. [6.749497] 12750 — 1860: Railways on the Isle of Wight
+  7. [6.749497] 131188 — Ticket to Ride Map Collection 3: The Heart of Africa
+  8. [6.749497] 138317 — Trains and Stations
+  9. [6.749497] 138704 — Northern Pacific
+ 10. [6.749497] 1447 — 1841: Railways in Northern Italy
+ 11. [6.749497] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 12. [6.749497] 14996 — Ticket to Ride: Europe
+ 13. [6.749497] 155586 — Tchu Tchu Train
+ 14. [6.749497] 157 — Eurorails
+ 15. [6.749497] 15954 — Conquest of Paradise
+ 16. [6.749497] 15999 — 1825 Unit 3
+ 17. [6.749497] 160069 — Ticket to Ride: 10th Anniversary
+ 18. [6.749497] 160726 — Switch and Signal
+ 19. [6.749497] 162738 — Light Rail
+ 20. [6.749497] 163841 — 18CZ
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.464361] 33967 — Take the Train
+  2. [0.393377] 15999 — 1825 Unit 3
+  3. [0.349145] 38364 — Days of Steam
+  4. [0.320042] 160726 — Switch and Signal
+  5. [0.293597] 424753 — Station to Station
+  6. [0.293411] 138317 — Trains and Stations
+  7. [0.291713] 339464 — Iwari: Floating Lands + The Glaciers
+  8. [0.288276] 76674 — String Railway
+  9. [0.283854] 119637 — Zug um Zug: Deutschland
+ 10. [0.279929] 6663 — Lunar Rails
+ 11. [0.279265] 323495 — Labyrinth das Kartenspiel Demo
+ 12. [0.279100] 328237 — 18SJ: Railways in the Frozen North
+ 13. [0.272023] 410599 — 1894
+ 14. [0.262041] 96026 — 18OE: On the Rails of the Orient Express
+ 15. [0.260056] 43365 — Kansas Pacific
+ 16. [0.259958] 66837 — 1862: Railway Mania in the Eastern Counties
+ 17. [0.259666] 205125 — Ticket to Ride: First Journey (U.S.)
+ 18. [0.257120] 445673 — Lightning Train
+ 19. [0.254634] 160069 — Ticket to Ride: 10th Anniversary
+ 20. [0.253540] 458230 — Ghosts Galore
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [3.607802] 100473 — String Railway: Transport
+  2. [3.607802] 102151 — Colorado Midland
+  3. [3.607802] 106637 — Ticket to Ride Map Collection 1: Asia + Legendary Asia
+  4. [3.607802] 111732 — Kings of Air and Steam
+  5. [3.607802] 119637 — Zug um Zug: Deutschland
+  6. [3.607802] 12750 — 1860: Railways on the Isle of Wight
+  7. [3.607802] 131188 — Ticket to Ride Map Collection 3: The Heart of Africa
+  8. [3.607802] 138317 — Trains and Stations
+  9. [3.607802] 138704 — Northern Pacific
+ 10. [3.607802] 1447 — 1841: Railways in Northern Italy
+ 11. [3.607802] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 12. [3.607802] 14996 — Ticket to Ride: Europe
+ 13. [3.607802] 155586 — Tchu Tchu Train
+ 14. [3.607802] 157 — Eurorails
+ 15. [3.607802] 15954 — Conquest of Paradise
+ 16. [3.607802] 15999 — 1825 Unit 3
+ 17. [3.607802] 160069 — Ticket to Ride: 10th Anniversary
+ 18. [3.607802] 160726 — Switch and Signal
+ 19. [3.607802] 162738 — Light Rail
+ 20. [3.607802] 163841 — 18CZ
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.422549] 33967 — Take the Train
+  2. [0.336633] 15999 — 1825 Unit 3
+  3. [0.296596] 38364 — Days of Steam
+  4. [0.253052] 424753 — Station to Station
+  5. [0.251945] 76674 — String Railway
+  6. [0.250355] 160726 — Switch and Signal
+  7. [0.249686] 138317 — Trains and Stations
+  8. [0.249311] 119637 — Zug um Zug: Deutschland
+  9. [0.240662] 205125 — Ticket to Ride: First Journey (U.S.)
+ 10. [0.228220] 339464 — Iwari: Floating Lands + The Glaciers
+ 11. [0.227224] 6663 — Lunar Rails
+ 12. [0.225269] 445673 — Lightning Train
+ 13. [0.224545] 94 — Union Pacific
+ 14. [0.221258] 96026 — 18OE: On the Rails of the Orient Express
+ 15. [0.220072] 410599 — 1894
+ 16. [0.219481] 328237 — 18SJ: Railways in the Frozen North
+ 17. [0.216272] 160069 — Ticket to Ride: 10th Anniversary
+ 18. [0.215002] 155586 — Tchu Tchu Train
+ 19. [0.212088] 43365 — Kansas Pacific
+ 20. [0.209325] 323495 — Labyrinth das Kartenspiel Demo
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [4.768238] 445673 — Lightning Train
+  2. [4.606018] 39927 — Last Train to Wensleydale
+  3. [4.512728] 202670 — Ticket to Ride: Rails &amp; Sails
+  4. [4.503293] 366488 — Ticket to Ride: Ghost Train
+  5. [4.492151] 147938 — Ticket to Ride Map Collection 4: Nederland
+  6. [4.413862] 218208 — Ticket to Ride: First Journey (Europe)
+  7. [4.411274] 1447 — 1841: Railways in Northern Italy
+  8. [4.379153] 317311 — Switch &amp; Signal
+  9. [4.322391] 205125 — Ticket to Ride: First Journey (U.S.)
+ 10. [4.295708] 559 — Metro
+ 11. [4.283886] 9209 — Ticket to Ride
+ 12. [4.201779] 235344 — TOKYO METRO
+ 13. [4.197138] 552 — Bus
+ 14. [4.196657] 83667 — First Train to Nuremberg
+ 15. [4.176230] 424753 — Station to Station
+ 16. [4.174958] 14996 — Ticket to Ride: Europe
+ 17. [4.160273] 168 — Empire Builder
+ 18. [4.113895] 160069 — Ticket to Ride: 10th Anniversary
+ 19. [4.100775] 302755 — Stop the Train!
+ 20. [4.060652] 182078 — Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.418518] 33967 — Take the Train
+  2. [0.318637] 445673 — Lightning Train
+  3. [0.315805] 38364 — Days of Steam
+  4. [0.311860] 424753 — Station to Station
+  5. [0.311704] 205125 — Ticket to Ride: First Journey (U.S.)
+  6. [0.310794] 15999 — 1825 Unit 3
+  7. [0.276962] 76674 — String Railway
+  8. [0.258825] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.247878] 138317 — Trains and Stations
+ 10. [0.244432] 235344 — TOKYO METRO
+ 11. [0.240989] 163841 — 18CZ
+ 12. [0.239079] 155586 — Tchu Tchu Train
+ 13. [0.238222] 317311 — Switch &amp; Signal
+ 14. [0.238034] 53383 — Ticket to Ride: Europa 1912
+ 15. [0.237408] 458230 — Ghosts Galore
+ 16. [0.232534] 475595 — Through The Mountains
+ 17. [0.231392] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 18. [0.230387] 2555 — Vom Kap bis Kairo
+ 19. [0.227616] 302755 — Stop the Train!
+ 20. [0.227321] 278824 — Rollecate
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [8.478405] 445673 — Lightning Train
+  2. [8.230823] 39927 — Last Train to Wensleydale
+  3. [8.032517] 147938 — Ticket to Ride Map Collection 4: Nederland
+  4. [7.859169] 366488 — Ticket to Ride: Ghost Train
+  5. [7.839465] 1447 — 1841: Railways in Northern Italy
+  6. [7.811340] 202670 — Ticket to Ride: Rails &amp; Sails
+  7. [7.806060] 552 — Bus
+  8. [7.683113] 218208 — Ticket to Ride: First Journey (Europe)
+  9. [7.615116] 317311 — Switch &amp; Signal
+ 10. [7.573493] 168 — Empire Builder
+ 11. [7.523891] 205125 — Ticket to Ride: First Journey (U.S.)
+ 12. [7.508335] 9209 — Ticket to Ride
+ 13. [7.506765] 559 — Metro
+ 14. [7.480343] 424753 — Station to Station
+ 15. [7.374668] 235344 — TOKYO METRO
+ 16. [7.295753] 14996 — Ticket to Ride: Europe
+ 17. [7.282159] 83667 — First Train to Nuremberg
+ 18. [7.274702] 206941 — First Class: All Aboard the Orient Express!
+ 19. [7.260729] 160069 — Ticket to Ride: 10th Anniversary
+ 20. [7.165088] 360242 — 1822PNW
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.438563] 33967 — Take the Train
+  2. [0.354747] 15999 — 1825 Unit 3
+  3. [0.353375] 38364 — Days of Steam
+  4. [0.347759] 445673 — Lightning Train
+  5. [0.347732] 424753 — Station to Station
+  6. [0.318317] 205125 — Ticket to Ride: First Journey (U.S.)
+  7. [0.310987] 76674 — String Railway
+  8. [0.289955] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.284743] 475595 — Through The Mountains
+ 10. [0.278783] 138317 — Trains and Stations
+ 11. [0.276643] 235344 — TOKYO METRO
+ 12. [0.276101] 458230 — Ghosts Galore
+ 13. [0.274749] 160726 — Switch and Signal
+ 14. [0.271321] 323495 — Labyrinth das Kartenspiel Demo
+ 15. [0.271210] 163841 — 18CZ
+ 16. [0.270191] 317311 — Switch &amp; Signal
+ 17. [0.270078] 53383 — Ticket to Ride: Europa 1912
+ 18. [0.269461] 278824 — Rollecate
+ 19. [0.266731] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 20. [0.263200] 410599 — 1894
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [4.592937] 445673 — Lightning Train
+  2. [4.435276] 39927 — Last Train to Wensleydale
+  3. [4.394090] 202670 — Ticket to Ride: Rails &amp; Sails
+  4. [4.377335] 366488 — Ticket to Ride: Ghost Train
+  5. [4.336432] 147938 — Ticket to Ride Map Collection 4: Nederland
+  6. [4.291930] 218208 — Ticket to Ride: First Journey (Europe)
+  7. [4.256794] 1447 — 1841: Railways in Northern Italy
+  8. [4.250726] 317311 — Switch &amp; Signal
+  9. [4.202985] 205125 — Ticket to Ride: First Journey (U.S.)
+ 10. [4.168933] 559 — Metro
+ 11. [4.158474] 9209 — Ticket to Ride
+ 12. [4.075907] 83667 — First Train to Nuremberg
+ 13. [4.073199] 235344 — TOKYO METRO
+ 14. [4.071963] 302755 — Stop the Train!
+ 15. [4.051745] 14996 — Ticket to Ride: Europe
+ 16. [4.016273] 424753 — Station to Station
+ 17. [3.997216] 552 — Bus
+ 18. [3.984831] 160069 — Ticket to Ride: 10th Anniversary
+ 19. [3.977258] 168 — Empire Builder
+ 20. [3.939644] 182078 — Ticket to Ride Map Collection 5: United Kingdom &amp; Pennsylvania
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.413480] 33967 — Take the Train
+  2. [0.310999] 445673 — Lightning Train
+  3. [0.308852] 205125 — Ticket to Ride: First Journey (U.S.)
+  4. [0.308673] 38364 — Days of Steam
+  5. [0.303705] 424753 — Station to Station
+  6. [0.302488] 15999 — 1825 Unit 3
+  7. [0.269290] 76674 — String Railway
+  8. [0.253560] 160069 — Ticket to Ride: 10th Anniversary
+  9. [0.241229] 138317 — Trains and Stations
+ 10. [0.239580] 235344 — TOKYO METRO
+ 11. [0.235518] 163841 — 18CZ
+ 12. [0.234929] 155586 — Tchu Tchu Train
+ 13. [0.233568] 317311 — Switch &amp; Signal
+ 14. [0.233054] 53383 — Ticket to Ride: Europa 1912
+ 15. [0.232214] 458230 — Ghosts Galore
+ 16. [0.227824] 302755 — Stop the Train!
+ 17. [0.225989] 147938 — Ticket to Ride Map Collection 4: Nederland
+ 18. [0.225340] 2555 — Vom Kap bis Kairo
+ 19. [0.224120] 24439 — Ticket to Ride: USA 1910
+ 20. [0.222168] 300751 — Mini Express
+
+Report saved to: data/experiment_results/formal_evaluation/train_route_building_20261121_025102_091585.json

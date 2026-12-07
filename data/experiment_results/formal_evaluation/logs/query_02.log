@@ -1,0 +1,688 @@
+
+Query: medieval economic strategy
+Processed terms: {'medieval': 1, 'economic': 1, 'strategy': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 5947
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 1.7069 seconds
+Document enrichment: 19.0414 seconds
+Complete ranking stage: 136.2481 seconds
+Total experiment: 138.0029 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_logarithmic__idf_classic__norm_none: 3.3379 seconds (5947 documents)
+tf_natural__idf_smoothed__norm_none: 3.3877 seconds (5947 documents)
+tf_logarithmic__idf_smoothed__norm_none: 3.4207 seconds (5947 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 3.4521 seconds (5947 documents)
+tf_boolean__idf_classic__norm_none: 3.4555 seconds (5947 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 4.5622 seconds (5947 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 4.4835 seconds (5947 documents)
+tf_maximum__idf_probabilistic__norm_none: 4.4739 seconds (5947 documents)
+tf_maximum__idf_classic__norm_euclidean: 4.4272 seconds (5947 documents)
+tf_maximum__idf_smoothed__norm_none: 4.3878 seconds (5947 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [13.682240] 284775 — Funkoverse Strategy Game
+  2. [13.398574] 130960 — Triumph &amp; Tragedy: European Balance of Power 1936-1945
+  3. [10.040212] 209003 — Commands &amp; Colors: Medieval
+  4. [9.355279] 270971 — Era: Medieval Age
+  5. [8.785185] 325628 — Страдающее средневековье (Medieval Suffering)
+  6. [8.785185] 334363 — Vijayanagara: The Deccan Empires of Medieval India, 1290-1398
+  7. [8.777916] 163839 — Feudum
+  8. [8.400277] 255042 — Medieval Realms
+  9. [7.530159] 358987 — Battles of Medieval Britain: A Solitaire Wargame
+ 10. [7.522889] 78733 — Key Market
+ 11. [7.415319] 295195 — Clash of Armies: Medieval
+ 12. [6.845226] 7239 — Medieval
+ 13. [6.652771] 348 — Merchants of the Middle Ages
+ 14. [6.537932] 70149 — Ora et Labora
+ 15. [6.275132] 154386 — Medieval Academy
+ 16. [6.275132] 167819 — Medieval Academy: Expansion «Gallantry» and «Magic»
+ 17. [6.275132] 295103 — Almoravid: Reconquista and Riposte in Spain 1085-1086
+ 18. [6.275132] 296063 — Mortum: Medieval Detective
+ 19. [6.275132] 392448 — Medieval Academy
+ 20. [6.267863] 385610 — Kutná Hora: The City of Silver
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.441759] 255042 — Medieval Realms
+  2. [0.331133] 345520 — EKONOS (Second Edition)
+  3. [0.305135] 17452 — The Black Prince: The Battle of Navarette, 1367
+  4. [0.301504] 325628 — Страдающее средневековье (Medieval Suffering)
+  5. [0.279812] 295195 — Clash of Armies: Medieval
+  6. [0.276359] 270971 — Era: Medieval Age
+  7. [0.261015] 392448 — Medieval Academy
+  8. [0.259494] 86882 — Medieval Mastery
+  9. [0.258072] 296 — Medieval Merchant
+ 10. [0.254717] 163839 — Feudum
+ 11. [0.250824] 358987 — Battles of Medieval Britain: A Solitaire Wargame
+ 12. [0.249808] 847 — Feudal
+ 13. [0.246132] 209003 — Commands &amp; Colors: Medieval
+ 14. [0.242286] 154386 — Medieval Academy
+ 15. [0.234306] 17855 — Castle Keep
+ 16. [0.221525] 348 — Merchants of the Middle Ages
+ 17. [0.220236] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 18. [0.218933] 397099 — The Gilded Realms
+ 19. [0.214244] 78733 — Key Market
+ 20. [0.209366] 7239 — Medieval
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [37.680636] 284775 — Funkoverse Strategy Game
+  2. [27.395518] 130960 — Triumph &amp; Tragedy: European Balance of Power 1936-1945
+  3. [18.036869] 209003 — Commands &amp; Colors: Medieval
+  4. [17.352287] 270971 — Era: Medieval Age
+  5. [16.775399] 163839 — Feudum
+  6. [15.782260] 325628 — Страдающее средневековье (Medieval Suffering)
+  7. [15.782260] 334363 — Vijayanagara: The Deccan Empires of Medieval India, 1290-1398
+  8. [15.397668] 255042 — Medieval Realms
+  9. [14.520790] 78733 — Key Market
+ 10. [14.413096] 295195 — Clash of Armies: Medieval
+ 11. [14.037070] 87890 — Prêt-à-Porter
+ 12. [13.737080] 236457 — Architects of the West Kingdom
+ 13. [13.544784] 161533 — Lisboa
+ 14. [13.544784] 224517 — Brass: Birmingham
+ 15. [13.536218] 70149 — Ora et Labora
+ 16. [13.527652] 358987 — Battles of Medieval Britain: A Solitaire Wargame
+ 17. [13.151626] 37231 — Comuni
+ 18. [13.052498] 251247 — Barrage
+ 19. [13.043932] 164928 — Orléans
+ 20. [12.959330] 321608 — Hegemony: Lead Your Class to Victory
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.425226] 255042 — Medieval Realms
+  2. [0.424173] 345520 — EKONOS (Second Edition)
+  3. [0.334377] 17452 — The Black Prince: The Battle of Navarette, 1367
+  4. [0.325012] 847 — Feudal
+  5. [0.317530] 163839 — Feudum
+  6. [0.317159] 325628 — Страдающее средневековье (Medieval Suffering)
+  7. [0.310678] 26151 — Square Routes
+  8. [0.303263] 295195 — Clash of Armies: Medieval
+  9. [0.301624] 296 — Medieval Merchant
+ 10. [0.297515] 270971 — Era: Medieval Age
+ 11. [0.290951] 284775 — Funkoverse Strategy Game
+ 12. [0.286990] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 13. [0.273263] 86882 — Medieval Mastery
+ 14. [0.270537] 17855 — Castle Keep
+ 15. [0.258484] 210101 — Incorporated
+ 16. [0.256428] 154386 — Medieval Academy
+ 17. [0.250136] 46323 — Warlords of Europe
+ 18. [0.249951] 348 — Merchants of the Middle Ages
+ 19. [0.248013] 397099 — The Gilded Realms
+ 20. [0.246510] 119881 — Medioevo Universale
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [12.557520] 130960 — Triumph &amp; Tragedy: European Balance of Power 1936-1945
+  2. [10.414893] 284775 — Funkoverse Strategy Game
+  3. [9.841507] 209003 — Commands &amp; Colors: Medieval
+  4. [9.045273] 270971 — Era: Medieval Age
+  5. [8.611319] 325628 — Страдающее средневековье (Medieval Suffering)
+  6. [8.611319] 334363 — Vijayanagara: The Deccan Empires of Medieval India, 1290-1398
+  7. [8.424433] 163839 — Feudum
+  8. [8.197426] 255042 — Medieval Realms
+  9. [7.381131] 358987 — Battles of Medieval Britain: A Solitaire Wargame
+ 10. [7.194244] 78733 — Key Market
+ 11. [7.018850] 295195 — Clash of Armies: Medieval
+ 12. [6.584896] 7239 — Medieval
+ 13. [6.377949] 348 — Merchants of the Middle Ages
+ 14. [6.150942] 154386 — Medieval Academy
+ 15. [6.150942] 167819 — Medieval Academy: Expansion «Gallantry» and «Magic»
+ 16. [6.150942] 295103 — Almoravid: Reconquista and Riposte in Spain 1085-1086
+ 17. [6.150942] 296063 — Mortum: Medieval Detective
+ 18. [6.150942] 392448 — Medieval Academy
+ 19. [6.015669] 70149 — Ora et Labora
+ 20. [5.964056] 385610 — Kutná Hora: The City of Silver
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.443593] 255042 — Medieval Realms
+  2. [0.303670] 17452 — The Black Prince: The Battle of Navarette, 1367
+  3. [0.301672] 345520 — EKONOS (Second Edition)
+  4. [0.300118] 325628 — Страдающее средневековье (Medieval Suffering)
+  5. [0.271768] 270971 — Era: Medieval Age
+  6. [0.270347] 295195 — Clash of Armies: Medieval
+  7. [0.260762] 392448 — Medieval Academy
+  8. [0.258976] 86882 — Medieval Mastery
+  9. [0.251265] 358987 — Battles of Medieval Britain: A Solitaire Wargame
+ 10. [0.249320] 296 — Medieval Merchant
+ 11. [0.246739] 163839 — Feudum
+ 12. [0.244608] 209003 — Commands &amp; Colors: Medieval
+ 13. [0.240146] 154386 — Medieval Academy
+ 14. [0.234617] 847 — Feudal
+ 15. [0.225547] 17855 — Castle Keep
+ 16. [0.215294] 397099 — The Gilded Realms
+ 17. [0.214456] 348 — Merchants of the Middle Ages
+ 18. [0.212358] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 19. [0.208188] 78733 — Key Market
+ 20. [0.206062] 7239 — Medieval
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [4.150269] 163839 — Feudum
+  2. [3.993468] 78733 — Key Market
+  3. [3.772468] 385610 — Kutná Hora: The City of Silver
+  4. [3.772468] 911 — Empires of the Middle Ages
+  5. [3.758495] 70149 — Ora et Labora
+  6. [3.666671] 37231 — Comuni
+  7. [3.658107] 119881 — Medioevo Universale
+  8. [3.643293] 348 — Merchants of the Middle Ages
+  9. [3.537496] 212516 — Keyper
+ 10. [3.514691] 255042 — Medieval Realms
+ 11. [3.486492] 296 — Medieval Merchant
+ 12. [3.479562] 303954 — Pax Viking
+ 13. [3.437108] 199383 — Calimala
+ 14. [3.437108] 46323 — Warlords of Europe
+ 15. [3.331311] 236457 — Architects of the West Kingdom
+ 16. [3.265493] 105037 — Tournay
+ 17. [3.265493] 1695 — The Legend of Robin Hood
+ 18. [3.265493] 200511 — After the Empire
+ 19. [3.265493] 20551 — Shogun
+ 20. [3.265493] 295535 — Dark Ages: Heritage of Charlemagne
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.227264] 255042 — Medieval Realms
+  2. [0.216680] 296 — Medieval Merchant
+  3. [0.200279] 216849 — Dominion (Second Edition) Big Box
+  4. [0.193939] 345520 — EKONOS (Second Edition)
+  5. [0.190621] 17855 — Castle Keep
+  6. [0.188083] 1014 — Fief 2
+  7. [0.182179] 56707 — Colonia
+  8. [0.181625] 45319 — Alcazar
+  9. [0.177440] 46323 — Warlords of Europe
+ 10. [0.174765] 8989 — Hansa
+ 11. [0.174129] 27385 — Alchemist
+ 12. [0.171894] 183840 — Oh My Goods!
+ 13. [0.171654] 450923 — The Danes
+ 14. [0.171436] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 15. [0.167720] 21355 — Himalaya: The 5-6 Player Expansion
+ 16. [0.167219] 27173 — Vikings
+ 17. [0.165978] 160608 — Dungeon Bazar
+ 18. [0.165802] 91873 — Strasbourg
+ 19. [0.163977] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 20. [0.162249] 192324 — Rory's Story Cubes: Medieval
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [8.228331] 163839 — Feudum
+  2. [7.946643] 78733 — Key Market
+  3. [7.711762] 70149 — Ora et Labora
+  4. [7.620014] 37231 — Comuni
+  5. [7.549626] 385610 — Kutná Hora: The City of Silver
+  6. [7.549626] 911 — Empires of the Middle Ages
+  7. [7.435294] 119881 — Medioevo Universale
+  8. [7.314746] 212516 — Keyper
+  9. [7.256859] 303954 — Pax Viking
+ 10. [7.244357] 348 — Merchants of the Middle Ages
+ 11. [7.108666] 236457 — Architects of the West Kingdom
+ 12. [7.038278] 199383 — Calimala
+ 13. [7.038278] 46323 — Warlords of Europe
+ 14. [6.962669] 296 — Medieval Merchant
+ 15. [6.832198] 104006 — Village
+ 16. [6.832198] 13122 — Antiquity
+ 17. [6.832198] 171623 — The Voyages of Marco Polo
+ 18. [6.636041] 265188 — Glen More II: Chronicles
+ 19. [6.636041] 371942 — The White Castle
+ 20. [6.636041] 73439 — Troyes
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.272449] 296 — Medieval Merchant
+  2. [0.265092] 345520 — EKONOS (Second Edition)
+  3. [0.260560] 1014 — Fief 2
+  4. [0.255732] 255042 — Medieval Realms
+  5. [0.248955] 21355 — Himalaya: The 5-6 Player Expansion
+  6. [0.243323] 45319 — Alcazar
+  7. [0.240442] 17855 — Castle Keep
+  8. [0.240354] 216849 — Dominion (Second Edition) Big Box
+  9. [0.237839] 56707 — Colonia
+ 10. [0.236142] 46323 — Warlords of Europe
+ 11. [0.227028] 8989 — Hansa
+ 12. [0.225718] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 13. [0.224751] 27385 — Alchemist
+ 14. [0.223556] 91873 — Strasbourg
+ 15. [0.220889] 160608 — Dungeon Bazar
+ 16. [0.216783] 27173 — Vikings
+ 17. [0.213999] 225316 — Discovery: The Era of Voyage
+ 18. [0.213553] 183840 — Oh My Goods!
+ 19. [0.213416] 37231 — Comuni
+ 20. [0.213374] 847 — Feudal
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [3.916242] 163839 — Feudum
+  2. [3.762543] 78733 — Key Market
+  3. [3.545918] 385610 — Kutná Hora: The City of Silver
+  4. [3.545918] 911 — Empires of the Middle Ages
+  5. [3.481382] 70149 — Ora et Labora
+  6. [3.428031] 348 — Merchants of the Middle Ages
+  7. [3.421321] 255042 — Medieval Realms
+  8. [3.404966] 119881 — Medioevo Universale
+  9. [3.382643] 37231 — Comuni
+ 10. [3.274333] 296 — Medieval Merchant
+ 11. [3.264756] 212516 — Keyper
+ 12. [3.202459] 303954 — Pax Viking
+ 13. [3.188341] 199383 — Calimala
+ 14. [3.188341] 46323 — Warlords of Europe
+ 15. [3.111964] 397099 — The Gilded Realms
+ 16. [3.057708] 105037 — Tournay
+ 17. [3.057708] 1695 — The Legend of Robin Hood
+ 18. [3.057708] 200511 — After the Empire
+ 19. [3.057708] 20551 — Shogun
+ 20. [3.057708] 295535 — Dark Ages: Heritage of Charlemagne
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.225260] 255042 — Medieval Realms
+  2. [0.205896] 296 — Medieval Merchant
+  3. [0.186586] 216849 — Dominion (Second Edition) Big Box
+  4. [0.179357] 17855 — Castle Keep
+  5. [0.176399] 1014 — Fief 2
+  6. [0.176044] 345520 — EKONOS (Second Edition)
+  7. [0.172277] 56707 — Colonia
+  8. [0.170941] 45319 — Alcazar
+  9. [0.170318] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 10. [0.169464] 450923 — The Danes
+ 11. [0.166290] 46323 — Warlords of Europe
+ 12. [0.164030] 27385 — Alchemist
+ 13. [0.163343] 8989 — Hansa
+ 14. [0.162625] 183840 — Oh My Goods!
+ 15. [0.160898] 192324 — Rory's Story Cubes: Medieval
+ 16. [0.157989] 27173 — Vikings
+ 17. [0.156277] 248 — Blood Royale
+ 18. [0.155954] 160608 — Dungeon Bazar
+ 19. [0.154531] 91873 — Strasbourg
+ 20. [0.153908] 16471 — Great Medieval Battles Bannockburn and Angorra
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [1.893658] 296 — Medieval Merchant
+  2. [1.809592] 163839 — Feudum
+  3. [1.780475] 46323 — Warlords of Europe
+  4. [1.732615] 1014 — Fief 2
+  5. [1.731995] 8989 — Hansa
+  6. [1.726008] 27173 — Vikings
+  7. [1.650982] 304985 — Dark Ages: Holy Roman Empire
+  8. [1.645240] 73439 — Troyes
+  9. [1.628645] 348 — Merchants of the Middle Ages
+ 10. [1.624327] 225316 — Discovery: The Era of Voyage
+ 11. [1.616735] 40831 — The Pillars of the Earth: Builders Duel
+ 12. [1.615897] 70149 — Ora et Labora
+ 13. [1.609619] 119881 — Medioevo Universale
+ 14. [1.608790] 385610 — Kutná Hora: The City of Silver
+ 15. [1.608790] 911 — Empires of the Middle Ages
+ 16. [1.604273] 160608 — Dungeon Bazar
+ 17. [1.604273] 183840 — Oh My Goods!
+ 18. [1.603181] 295535 — Dark Ages: Heritage of Charlemagne
+ 19. [1.591800] 56707 — Colonia
+ 20. [1.587920] 197376 — Charterstone
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.213203] 216849 — Dominion (Second Edition) Big Box
+  2. [0.210978] 296 — Medieval Merchant
+  3. [0.188944] 1014 — Fief 2
+  4. [0.187098] 255042 — Medieval Realms
+  5. [0.186668] 45319 — Alcazar
+  6. [0.184138] 27385 — Alchemist
+  7. [0.179086] 17855 — Castle Keep
+  8. [0.176780] 183840 — Oh My Goods!
+  9. [0.176232] 56707 — Colonia
+ 10. [0.173506] 8989 — Hansa
+ 11. [0.171927] 160608 — Dungeon Bazar
+ 12. [0.170249] 345520 — EKONOS (Second Edition)
+ 13. [0.167999] 91873 — Strasbourg
+ 14. [0.166994] 225316 — Discovery: The Era of Voyage
+ 15. [0.166929] 21355 — Himalaya: The 5-6 Player Expansion
+ 16. [0.165740] 369869 — The Two Heirs
+ 17. [0.165470] 46323 — Warlords of Europe
+ 18. [0.163043] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 19. [0.161695] 26 — Age of Renaissance
+ 20. [0.160542] 27173 — Vikings
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [3.809821] 296 — Medieval Merchant
+  2. [3.642449] 163839 — Feudum
+  3. [3.637158] 46323 — Warlords of Europe
+  4. [3.564888] 8989 — Hansa
+  5. [3.532169] 1014 — Fief 2
+  6. [3.511278] 27173 — Vikings
+  7. [3.394824] 73439 — Troyes
+  8. [3.350552] 304985 — Dark Ages: Holy Roman Empire
+  9. [3.316323] 40831 — The Pillars of the Earth: Builders Duel
+ 10. [3.311408] 225316 — Discovery: The Era of Voyage
+ 11. [3.299690] 70149 — Ora et Labora
+ 12. [3.294884] 348 — Merchants of the Middle Ages
+ 13. [3.275868] 119881 — Medioevo Universale
+ 14. [3.274631] 104006 — Village
+ 15. [3.270527] 160608 — Dungeon Bazar
+ 16. [3.270527] 183840 — Oh My Goods!
+ 17. [3.266268] 385610 — Kutná Hora: The City of Silver
+ 18. [3.266268] 911 — Empires of the Middle Ages
+ 19. [3.256611] 295535 — Dark Ages: Heritage of Charlemagne
+ 20. [3.255151] 13122 — Antiquity
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.267348] 296 — Medieval Merchant
+  2. [0.262164] 1014 — Fief 2
+  3. [0.258449] 216849 — Dominion (Second Edition) Big Box
+  4. [0.251638] 45319 — Alcazar
+  5. [0.248061] 21355 — Himalaya: The 5-6 Player Expansion
+  6. [0.238742] 27385 — Alchemist
+  7. [0.233206] 345520 — EKONOS (Second Edition)
+  8. [0.232296] 56707 — Colonia
+  9. [0.229599] 160608 — Dungeon Bazar
+ 10. [0.229003] 17855 — Castle Keep
+ 11. [0.224137] 8989 — Hansa
+ 12. [0.223036] 369869 — The Two Heirs
+ 13. [0.221939] 91873 — Strasbourg
+ 14. [0.221153] 183840 — Oh My Goods!
+ 15. [0.220996] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 16. [0.220751] 225316 — Discovery: The Era of Voyage
+ 17. [0.220436] 46323 — Warlords of Europe
+ 18. [0.214084] 255042 — Medieval Realms
+ 19. [0.209968] 27173 — Vikings
+ 20. [0.208334] 26 — Age of Renaissance
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [1.772672] 296 — Medieval Merchant
+  2. [1.694710] 163839 — Feudum
+  3. [1.654515] 46323 — Warlords of Europe
+  4. [1.612430] 1014 — Fief 2
+  5. [1.608737] 27173 — Vikings
+  6. [1.603803] 8989 — Hansa
+  7. [1.539571] 304985 — Dark Ages: Holy Roman Empire
+  8. [1.521457] 73439 — Troyes
+  9. [1.520857] 348 — Merchants of the Middle Ages
+ 10. [1.511653] 225316 — Discovery: The Era of Voyage
+ 11. [1.501999] 70149 — Ora et Labora
+ 12. [1.500641] 385610 — Kutná Hora: The City of Silver
+ 13. [1.500641] 911 — Empires of the Middle Ages
+ 14. [1.499759] 40831 — The Pillars of the Earth: Builders Duel
+ 15. [1.498740] 119881 — Medioevo Universale
+ 16. [1.494368] 295535 — Dark Ages: Heritage of Charlemagne
+ 17. [1.492991] 160608 — Dungeon Bazar
+ 18. [1.492991] 183840 — Oh My Goods!
+ 19. [1.483605] 56707 — Colonia
+ 20. [1.474278] 20551 — Shogun
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.199850] 296 — Medieval Merchant
+  2. [0.198487] 216849 — Dominion (Second Edition) Big Box
+  3. [0.185110] 255042 — Medieval Realms
+  4. [0.177191] 1014 — Fief 2
+  5. [0.175530] 45319 — Alcazar
+  6. [0.173498] 27385 — Alchemist
+  7. [0.167490] 17855 — Castle Keep
+  8. [0.167139] 183840 — Oh My Goods!
+  9. [0.165851] 56707 — Colonia
+ 10. [0.162931] 8989 — Hansa
+ 11. [0.161953] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 12. [0.161497] 160608 — Dungeon Bazar
+ 13. [0.157917] 91873 — Strasbourg
+ 14. [0.156987] 450923 — The Danes
+ 15. [0.156557] 225316 — Discovery: The Era of Voyage
+ 16. [0.155803] 369869 — The Two Heirs
+ 17. [0.155273] 46323 — Warlords of Europe
+ 18. [0.154447] 345520 — EKONOS (Second Edition)
+ 19. [0.152192] 26 — Age of Renaissance
+ 20. [0.151893] 8130 — Die Fugger
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [2.887692] 1014 — Fief 2
+  2. [2.887692] 104006 — Village
+  3. [2.887692] 105037 — Tournay
+  4. [2.887692] 113636 — Edo
+  5. [2.887692] 119881 — Medioevo Universale
+  6. [2.887692] 122515 — Keyflower
+  7. [2.887692] 13122 — Antiquity
+  8. [2.887692] 139033 — Archon: Glory &amp; Machination
+  9. [2.887692] 143693 — Glass Road
+ 10. [2.887692] 145219 — Craftsmen
+ 11. [2.887692] 146221 — Forge War
+ 12. [2.887692] 160608 — Dungeon Bazar
+ 13. [2.887692] 163839 — Feudum
+ 14. [2.887692] 1695 — The Legend of Robin Hood
+ 15. [2.887692] 171623 — The Voyages of Marco Polo
+ 16. [2.887692] 183840 — Oh My Goods!
+ 17. [2.887692] 18602 — Caylus
+ 18. [2.887692] 18932 — Siena
+ 19. [2.887692] 197376 — Charterstone
+ 20. [2.887692] 199383 — Calimala
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.249435] 216849 — Dominion (Second Edition) Big Box
+  2. [0.198306] 1014 — Fief 2
+  3. [0.196340] 296 — Medieval Merchant
+  4. [0.188125] 27385 — Alchemist
+  5. [0.188030] 45319 — Alcazar
+  6. [0.183613] 21355 — Himalaya: The 5-6 Player Expansion
+  7. [0.180363] 183840 — Oh My Goods!
+  8. [0.175061] 56707 — Colonia
+  9. [0.174997] 160608 — Dungeon Bazar
+ 10. [0.172720] 8989 — Hansa
+ 11. [0.170883] 225316 — Discovery: The Era of Voyage
+ 12. [0.168865] 91873 — Strasbourg
+ 13. [0.167255] 369869 — The Two Heirs
+ 14. [0.164010] 26 — Age of Renaissance
+ 15. [0.163862] 8130 — Die Fugger
+ 16. [0.163140] 218703 — Import / Export: Capital Expansion
+ 17. [0.159761] 284818 — Caylus 1303
+ 18. [0.159220] 19363 — Havoc: The Hundred Years War
+ 19. [0.158534] 17855 — Castle Keep
+ 20. [0.158384] 23985 — Midgard
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [5.886948] 1014 — Fief 2
+  2. [5.886948] 104006 — Village
+  3. [5.886948] 105037 — Tournay
+  4. [5.886948] 113636 — Edo
+  5. [5.886948] 119881 — Medioevo Universale
+  6. [5.886948] 122515 — Keyflower
+  7. [5.886948] 13122 — Antiquity
+  8. [5.886948] 139033 — Archon: Glory &amp; Machination
+  9. [5.886948] 143693 — Glass Road
+ 10. [5.886948] 145219 — Craftsmen
+ 11. [5.886948] 146221 — Forge War
+ 12. [5.886948] 160608 — Dungeon Bazar
+ 13. [5.886948] 163839 — Feudum
+ 14. [5.886948] 1695 — The Legend of Robin Hood
+ 15. [5.886948] 171623 — The Voyages of Marco Polo
+ 16. [5.886948] 183840 — Oh My Goods!
+ 17. [5.886948] 18602 — Caylus
+ 18. [5.886948] 18932 — Siena
+ 19. [5.886948] 197376 — Charterstone
+ 20. [5.886948] 199383 — Calimala
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.298360] 216849 — Dominion (Second Edition) Big Box
+  2. [0.272765] 1014 — Fief 2
+  3. [0.269076] 21355 — Himalaya: The 5-6 Player Expansion
+  4. [0.254649] 45319 — Alcazar
+  5. [0.253324] 296 — Medieval Merchant
+  6. [0.244681] 27385 — Alchemist
+  7. [0.234611] 160608 — Dungeon Bazar
+  8. [0.231712] 56707 — Colonia
+  9. [0.227355] 183840 — Oh My Goods!
+ 10. [0.226498] 225316 — Discovery: The Era of Voyage
+ 11. [0.226103] 369869 — The Two Heirs
+ 12. [0.225773] 218703 — Import / Export: Capital Expansion
+ 13. [0.222729] 8989 — Hansa
+ 14. [0.222218] 91873 — Strasbourg
+ 15. [0.214989] 163105 — Alhambra: Big Box Special Edition
+ 16. [0.212914] 218702 — Import / Export: Tokyo Expansion
+ 17. [0.212067] 26 — Age of Renaissance
+ 18. [0.211240] 19363 — Havoc: The Hundred Years War
+ 19. [0.211234] 284818 — Caylus 1303
+ 20. [0.210083] 46323 — Warlords of Europe
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [2.687384] 1014 — Fief 2
+  2. [2.687384] 104006 — Village
+  3. [2.687384] 105037 — Tournay
+  4. [2.687384] 113636 — Edo
+  5. [2.687384] 119881 — Medioevo Universale
+  6. [2.687384] 122515 — Keyflower
+  7. [2.687384] 13122 — Antiquity
+  8. [2.687384] 139033 — Archon: Glory &amp; Machination
+  9. [2.687384] 143693 — Glass Road
+ 10. [2.687384] 145219 — Craftsmen
+ 11. [2.687384] 146221 — Forge War
+ 12. [2.687384] 160608 — Dungeon Bazar
+ 13. [2.687384] 163839 — Feudum
+ 14. [2.687384] 1695 — The Legend of Robin Hood
+ 15. [2.687384] 171623 — The Voyages of Marco Polo
+ 16. [2.687384] 183840 — Oh My Goods!
+ 17. [2.687384] 18602 — Caylus
+ 18. [2.687384] 18932 — Siena
+ 19. [2.687384] 197376 — Charterstone
+ 20. [2.687384] 199383 — Calimala
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.232861] 216849 — Dominion (Second Edition) Big Box
+  2. [0.186081] 1014 — Fief 2
+  3. [0.184881] 296 — Medieval Merchant
+  4. [0.177284] 27385 — Alchemist
+  5. [0.176750] 45319 — Alcazar
+  6. [0.170458] 183840 — Oh My Goods!
+  7. [0.165064] 21355 — Himalaya: The 5-6 Player Expansion
+  8. [0.164499] 56707 — Colonia
+  9. [0.164350] 160608 — Dungeon Bazar
+ 10. [0.162897] 8989 — Hansa
+ 11. [0.160230] 225316 — Discovery: The Era of Voyage
+ 12. [0.159043] 91873 — Strasbourg
+ 13. [0.157200] 369869 — The Two Heirs
+ 14. [0.155997] 255042 — Medieval Realms
+ 15. [0.154968] 8130 — Die Fugger
+ 16. [0.154362] 26 — Age of Renaissance
+ 17. [0.151627] 450923 — The Danes
+ 18. [0.150268] 284818 — Caylus 1303
+ 19. [0.147675] 46323 — Warlords of Europe
+ 20. [0.147545] 218703 — Import / Export: Capital Expansion
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [3.692952] 163839 — Feudum
+  2. [3.228089] 119881 — Medioevo Universale
+  3. [3.187499] 78733 — Key Market
+  4. [3.180543] 385610 — Kutná Hora: The City of Silver
+  5. [3.158633] 911 — Empires of the Middle Ages
+  6. [3.110719] 348 — Merchants of the Middle Ages
+  7. [3.039761] 303954 — Pax Viking
+  8. [3.036568] 296 — Medieval Merchant
+  9. [3.033069] 46323 — Warlords of Europe
+ 10. [2.991614] 70149 — Ora et Labora
+ 11. [2.965715] 37231 — Comuni
+ 12. [2.934263] 255042 — Medieval Realms
+ 13. [2.816878] 199383 — Calimala
+ 14. [2.811122] 13122 — Antiquity
+ 15. [2.801236] 56707 — Colonia
+ 16. [2.791528] 306040 — Merv: The Heart of the Silk Road
+ 17. [2.781603] 27173 — Vikings
+ 18. [2.773650] 36634 — Rice Wars
+ 19. [2.765740] 200511 — After the Empire
+ 20. [2.750450] 397099 — The Gilded Realms
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.227264] 255042 — Medieval Realms
+  2. [0.216680] 296 — Medieval Merchant
+  3. [0.200279] 216849 — Dominion (Second Edition) Big Box
+  4. [0.193939] 345520 — EKONOS (Second Edition)
+  5. [0.190621] 17855 — Castle Keep
+  6. [0.188083] 1014 — Fief 2
+  7. [0.182179] 56707 — Colonia
+  8. [0.181625] 45319 — Alcazar
+  9. [0.177440] 46323 — Warlords of Europe
+ 10. [0.174765] 8989 — Hansa
+ 11. [0.174129] 27385 — Alchemist
+ 12. [0.171894] 183840 — Oh My Goods!
+ 13. [0.171654] 450923 — The Danes
+ 14. [0.171436] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 15. [0.167720] 21355 — Himalaya: The 5-6 Player Expansion
+ 16. [0.167219] 27173 — Vikings
+ 17. [0.165978] 160608 — Dungeon Bazar
+ 18. [0.165802] 91873 — Strasbourg
+ 19. [0.163977] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 20. [0.162249] 192324 — Rory's Story Cubes: Medieval
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [7.321653] 163839 — Feudum
+  2. [6.561261] 119881 — Medioevo Universale
+  3. [6.365039] 385610 — Kutná Hora: The City of Silver
+  4. [6.342837] 78733 — Key Market
+  5. [6.339624] 303954 — Pax Viking
+  6. [6.321192] 911 — Empires of the Middle Ages
+  7. [6.210914] 46323 — Warlords of Europe
+  8. [6.185383] 348 — Merchants of the Middle Ages
+  9. [6.163297] 37231 — Comuni
+ 10. [6.138259] 70149 — Ora et Labora
+ 11. [6.064153] 296 — Medieval Merchant
+ 12. [5.944477] 13122 — Antiquity
+ 13. [5.768214] 199383 — Calimala
+ 14. [5.698206] 236457 — Architects of the West Kingdom
+ 15. [5.680849] 8989 — Hansa
+ 16. [5.663689] 306040 — Merv: The Heart of the Silk Road
+ 17. [5.650851] 73439 — Troyes
+ 18. [5.643552] 27173 — Vikings
+ 19. [5.632210] 56707 — Colonia
+ 20. [5.593547] 212516 — Keyper
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.272449] 296 — Medieval Merchant
+  2. [0.265092] 345520 — EKONOS (Second Edition)
+  3. [0.260560] 1014 — Fief 2
+  4. [0.255732] 255042 — Medieval Realms
+  5. [0.248955] 21355 — Himalaya: The 5-6 Player Expansion
+  6. [0.243323] 45319 — Alcazar
+  7. [0.240442] 17855 — Castle Keep
+  8. [0.240354] 216849 — Dominion (Second Edition) Big Box
+  9. [0.237839] 56707 — Colonia
+ 10. [0.236142] 46323 — Warlords of Europe
+ 11. [0.227028] 8989 — Hansa
+ 12. [0.225718] 16471 — Great Medieval Battles Bannockburn and Angorra
+ 13. [0.224751] 27385 — Alchemist
+ 14. [0.223556] 91873 — Strasbourg
+ 15. [0.220889] 160608 — Dungeon Bazar
+ 16. [0.216783] 27173 — Vikings
+ 17. [0.213999] 225316 — Discovery: The Era of Voyage
+ 18. [0.213553] 183840 — Oh My Goods!
+ 19. [0.213416] 37231 — Comuni
+ 20. [0.213374] 847 — Feudal
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [3.484712] 163839 — Feudum
+  2. [3.004706] 119881 — Medioevo Universale
+  3. [3.003180] 78733 — Key Market
+  4. [2.989540] 385610 — Kutná Hora: The City of Silver
+  5. [2.968946] 911 — Empires of the Middle Ages
+  6. [2.926924] 348 — Merchants of the Middle Ages
+  7. [2.856313] 255042 — Medieval Realms
+  8. [2.851788] 296 — Medieval Merchant
+  9. [2.813545] 46323 — Warlords of Europe
+ 10. [2.797683] 303954 — Pax Viking
+ 11. [2.771043] 70149 — Ora et Labora
+ 12. [2.735984] 37231 — Comuni
+ 13. [2.672798] 397099 — The Gilded Realms
+ 14. [2.622992] 56707 — Colonia
+ 15. [2.613002] 199383 — Calimala
+ 16. [2.606897] 306040 — Merv: The Heart of the Silk Road
+ 17. [2.597628] 27173 — Vikings
+ 18. [2.597161] 36634 — Rice Wars
+ 19. [2.589755] 200511 — After the Empire
+ 20. [2.572089] 295535 — Dark Ages: Heritage of Charlemagne
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.225260] 255042 — Medieval Realms
+  2. [0.205896] 296 — Medieval Merchant
+  3. [0.186586] 216849 — Dominion (Second Edition) Big Box
+  4. [0.179357] 17855 — Castle Keep
+  5. [0.176399] 1014 — Fief 2
+  6. [0.176044] 345520 — EKONOS (Second Edition)
+  7. [0.172277] 56707 — Colonia
+  8. [0.170941] 45319 — Alcazar
+  9. [0.170318] 17452 — The Black Prince: The Battle of Navarette, 1367
+ 10. [0.169464] 450923 — The Danes
+ 11. [0.166290] 46323 — Warlords of Europe
+ 12. [0.164030] 27385 — Alchemist
+ 13. [0.163343] 8989 — Hansa
+ 14. [0.162625] 183840 — Oh My Goods!
+ 15. [0.160898] 192324 — Rory's Story Cubes: Medieval
+ 16. [0.157989] 27173 — Vikings
+ 17. [0.156277] 248 — Blood Royale
+ 18. [0.155954] 160608 — Dungeon Bazar
+ 19. [0.154531] 91873 — Strasbourg
+ 20. [0.153908] 16471 — Great Medieval Battles Bannockburn and Angorra
+
+Report saved to: data/experiment_results/formal_evaluation/medieval_economic_strategy_20261121_024250_759462.json

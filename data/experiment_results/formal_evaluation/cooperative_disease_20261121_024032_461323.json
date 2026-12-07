@@ -1,0 +1,4065 @@
+{
+  "created_at": "2026-11-21T02:40:32.459240+01:00",
+  "query": "cooperative disease",
+  "processed_terms": {
+    "cooperative": 1,
+    "disease": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 2156,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 2.492599014658481e-05,
+    "candidate_retrieval_seconds": 0.7200398910063086,
+    "document_enrichment_seconds": 6.9773676336481,
+    "ranking_wall_seconds": 49.88358635100303,
+    "total_experiment_seconds": 50.633487394006806
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.3832621904148255,
+        "sorting_seconds": 0.0026224409957649186,
+        "total_seconds": 1.3858846314105904,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 23.25543897073087
+        },
+        {
+          "rank": 2,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 16.42296254119703
+        },
+        {
+          "rank": 3,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 10.509822672372978
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 8.671149550953409
+        },
+        {
+          "rank": 5,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 7.751812990243623
+        },
+        {
+          "rank": 6,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 7.751812990243623
+        },
+        {
+          "rank": 7,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 6.435355924968496
+        },
+        {
+          "rank": 8,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 6.087211887538867
+        },
+        {
+          "rank": 9,
+          "app_id": "373106",
+          "game_title": "Sky Team",
+          "score": 5.51601936425871
+        },
+        {
+          "rank": 10,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 5.1678753268290825
+        },
+        {
+          "rank": 11,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 5.1678753268290825
+        },
+        {
+          "rank": 12,
+          "app_id": "15062",
+          "game_title": "Shadows over Camelot",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 13,
+          "app_id": "219100",
+          "game_title": "UBOOT: The Board Game",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 14,
+          "app_id": "256680",
+          "game_title": "Return to Dark Tower",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 15,
+          "app_id": "274525",
+          "game_title": "Soul Raiders",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 16,
+          "app_id": "285774",
+          "game_title": "Marvel Champions: The Card Game",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 17,
+          "app_id": "342372",
+          "game_title": "The Elder Scrolls V: Skyrim – The Adventure Game",
+          "score": 4.5966828035489256
+        },
+        {
+          "rank": 18,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 4.422610784834111
+        },
+        {
+          "rank": 19,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 4.422610784834111
+        },
+        {
+          "rank": 20,
+          "app_id": "209010",
+          "game_title": "Mechs vs. Minions",
+          "score": 3.6773462428391404
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2694220153643982,
+        "sorting_seconds": 0.002767811994999647,
+        "total_seconds": 1.272189827359398,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.4490378194838718
+        },
+        {
+          "rank": 2,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.2946201903349224
+        },
+        {
+          "rank": 3,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.2667252672562674
+        },
+        {
+          "rank": 4,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.25599335065751494
+        },
+        {
+          "rank": 5,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.22878070299053188
+        },
+        {
+          "rank": 6,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.22125319138404545
+        },
+        {
+          "rank": 7,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.21418822238815913
+        },
+        {
+          "rank": 8,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.20625285360226164
+        },
+        {
+          "rank": 9,
+          "app_id": "6932",
+          "game_title": "Hi Ho! Cherry-O",
+          "score": 0.18652483707118123
+        },
+        {
+          "rank": 10,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.1811675669877647
+        },
+        {
+          "rank": 11,
+          "app_id": "448906",
+          "game_title": "Osmosis",
+          "score": 0.17691061325443935
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.17227434747969958
+        },
+        {
+          "rank": 13,
+          "app_id": "440540",
+          "game_title": "Take Time",
+          "score": 0.16231051277858397
+        },
+        {
+          "rank": 14,
+          "app_id": "434141",
+          "game_title": "Flow",
+          "score": 0.15922008642582525
+        },
+        {
+          "rank": 15,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.15764190640519196
+        },
+        {
+          "rank": 16,
+          "app_id": "352179",
+          "game_title": "Astro Knights",
+          "score": 0.157236681655495
+        },
+        {
+          "rank": 17,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 0.15674929057107492
+        },
+        {
+          "rank": 18,
+          "app_id": "373106",
+          "game_title": "Sky Team",
+          "score": 0.15167733494910454
+        },
+        {
+          "rank": 19,
+          "app_id": "354720",
+          "game_title": "Art Thief",
+          "score": 0.14902337395877915
+        },
+        {
+          "rank": 20,
+          "app_id": "285253",
+          "game_title": "Fiesta de los Muertos",
+          "score": 0.14786192328422632
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2032190263271332,
+        "sorting_seconds": 0.002314196011866443,
+        "total_seconds": 1.2055332223389996,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 32.17160020654252
+        },
+        {
+          "rank": 2,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 23.366890313948183
+        },
+        {
+          "rank": 3,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 16.48133726427367
+        },
+        {
+          "rank": 4,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 13.434097900438816
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 12.643023578434006
+        },
+        {
+          "rank": 6,
+          "app_id": "373106",
+          "game_title": "Sky Team",
+          "score": 11.514941057518985
+        },
+        {
+          "rank": 7,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 10.723866735514175
+        },
+        {
+          "rank": 8,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 10.723866735514175
+        },
+        {
+          "rank": 9,
+          "app_id": "15062",
+          "game_title": "Shadows over Camelot",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 10,
+          "app_id": "219100",
+          "game_title": "UBOOT: The Board Game",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 11,
+          "app_id": "256680",
+          "game_title": "Return to Dark Tower",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 12,
+          "app_id": "274525",
+          "game_title": "Soul Raiders",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 13,
+          "app_id": "285774",
+          "game_title": "Marvel Champions: The Card Game",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 14,
+          "app_id": "342372",
+          "game_title": "The Elder Scrolls V: Skyrim – The Adventure Game",
+          "score": 9.595784214599155
+        },
+        {
+          "rank": 15,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 9.068401333262614
+        },
+        {
+          "rank": 16,
+          "app_id": "209010",
+          "game_title": "Mechs vs. Minions",
+          "score": 7.676627371679324
+        },
+        {
+          "rank": 17,
+          "app_id": "231581",
+          "game_title": "AuZtralia",
+          "score": 7.676627371679324
+        },
+        {
+          "rank": 18,
+          "app_id": "244536",
+          "game_title": "Tiny Epic Zombies",
+          "score": 7.676627371679324
+        },
+        {
+          "rank": 19,
+          "app_id": "251661",
+          "game_title": "Oathsworn: Into the Deepwood",
+          "score": 7.676627371679324
+        },
+        {
+          "rank": 20,
+          "app_id": "261393",
+          "game_title": "Dungeon Universalis",
+          "score": 7.676627371679324
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.245279958442552,
+        "sorting_seconds": 0.0029098160011926666,
+        "total_seconds": 1.2481897744437447,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.3912336948965745
+        },
+        {
+          "rank": 2,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.28690658209344516
+        },
+        {
+          "rank": 3,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.2611829092951698
+        },
+        {
+          "rank": 4,
+          "app_id": "6932",
+          "game_title": "Hi Ho! Cherry-O",
+          "score": 0.24760742818138706
+        },
+        {
+          "rank": 5,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.23473633184247122
+        },
+        {
+          "rank": 6,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.22981276603172288
+        },
+        {
+          "rank": 7,
+          "app_id": "448906",
+          "game_title": "Osmosis",
+          "score": 0.22222459550110416
+        },
+        {
+          "rank": 8,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.2213062276221282
+        },
+        {
+          "rank": 9,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.21445533060791724
+        },
+        {
+          "rank": 10,
+          "app_id": "434141",
+          "game_title": "Flow",
+          "score": 0.19210524691135858
+        },
+        {
+          "rank": 11,
+          "app_id": "440540",
+          "game_title": "Take Time",
+          "score": 0.19022154546929876
+        },
+        {
+          "rank": 12,
+          "app_id": "181899",
+          "game_title": "Port Royal: Just One More Contract...",
+          "score": 0.18808519381456448
+        },
+        {
+          "rank": 13,
+          "app_id": "354720",
+          "game_title": "Art Thief",
+          "score": 0.17983035983065693
+        },
+        {
+          "rank": 14,
+          "app_id": "352179",
+          "game_title": "Astro Knights",
+          "score": 0.1792612144289032
+        },
+        {
+          "rank": 15,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 0.17894816435745414
+        },
+        {
+          "rank": 16,
+          "app_id": "285253",
+          "game_title": "Fiesta de los Muertos",
+          "score": 0.17668611940360396
+        },
+        {
+          "rank": 17,
+          "app_id": "180211",
+          "game_title": "Apollo XIII",
+          "score": 0.17631039359818282
+        },
+        {
+          "rank": 18,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.1759393379777496
+        },
+        {
+          "rank": 19,
+          "app_id": "221643",
+          "game_title": "Strawberry Ninja",
+          "score": 0.1734028707923579
+        },
+        {
+          "rank": 20,
+          "app_id": "268252",
+          "game_title": "Colorful",
+          "score": 0.1693650085961222
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2444053029757924,
+        "sorting_seconds": 0.0022984370007179677,
+        "total_seconds": 1.2467037399765104,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 23.245237664769494
+        },
+        {
+          "rank": 2,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 16.36044183294524
+        },
+        {
+          "rank": 3,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 10.339262724219907
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 8.612029278022078
+        },
+        {
+          "rank": 5,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 7.748412554923164
+        },
+        {
+          "rank": 6,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 7.748412554923164
+        },
+        {
+          "rank": 7,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 6.045317061692398
+        },
+        {
+          "rank": 8,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 6.029225093047691
+        },
+        {
+          "rank": 9,
+          "app_id": "373106",
+          "game_title": "Sky Team",
+          "score": 5.181700338593484
+        },
+        {
+          "rank": 10,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 5.165608369948776
+        },
+        {
+          "rank": 11,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 5.165608369948776
+        },
+        {
+          "rank": 12,
+          "app_id": "15062",
+          "game_title": "Shadows over Camelot",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 13,
+          "app_id": "219100",
+          "game_title": "UBOOT: The Board Game",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 14,
+          "app_id": "256680",
+          "game_title": "Return to Dark Tower",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 15,
+          "app_id": "274525",
+          "game_title": "Soul Raiders",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 16,
+          "app_id": "285774",
+          "game_title": "Marvel Champions: The Card Game",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 17,
+          "app_id": "342372",
+          "game_title": "The Elder Scrolls V: Skyrim – The Adventure Game",
+          "score": 4.3180836154945705
+        },
+        {
+          "rank": 18,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 4.310037631172216
+        },
+        {
+          "rank": 19,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 4.310037631172216
+        },
+        {
+          "rank": 20,
+          "app_id": "209010",
+          "game_title": "Mechs vs. Minions",
+          "score": 3.454466892395656
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2766681690700352,
+        "sorting_seconds": 0.0026376689929747954,
+        "total_seconds": 1.27930583806301,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.4542977660205937
+        },
+        {
+          "rank": 2,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.30146646658145393
+        },
+        {
+          "rank": 3,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.269664477546104
+        },
+        {
+          "rank": 4,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.2583667585671046
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.22529127574244506
+        },
+        {
+          "rank": 6,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.21787156539050823
+        },
+        {
+          "rank": 7,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.21289826228388012
+        },
+        {
+          "rank": 8,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.20341713458799007
+        },
+        {
+          "rank": 9,
+          "app_id": "6932",
+          "game_title": "Hi Ho! Cherry-O",
+          "score": 0.1767110078974716
+        },
+        {
+          "rank": 10,
+          "app_id": "436055",
+          "game_title": "Чёрная книга (Black Book: The Board Game)",
+          "score": 0.1732172489236603
+        },
+        {
+          "rank": 11,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.17222589693904342
+        },
+        {
+          "rank": 12,
+          "app_id": "448906",
+          "game_title": "Osmosis",
+          "score": 0.16878842299498217
+        },
+        {
+          "rank": 13,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.15985748760728158
+        },
+        {
+          "rank": 14,
+          "app_id": "440540",
+          "game_title": "Take Time",
+          "score": 0.15683046001258985
+        },
+        {
+          "rank": 15,
+          "app_id": "434141",
+          "game_title": "Flow",
+          "score": 0.1521602844350196
+        },
+        {
+          "rank": 16,
+          "app_id": "352179",
+          "game_title": "Astro Knights",
+          "score": 0.15136435263859402
+        },
+        {
+          "rank": 17,
+          "app_id": "187273",
+          "game_title": "The Dresden Files Cooperative Card Game",
+          "score": 0.14922029455230484
+        },
+        {
+          "rank": 18,
+          "app_id": "373106",
+          "game_title": "Sky Team",
+          "score": 0.14917432437092906
+        },
+        {
+          "rank": 19,
+          "app_id": "354720",
+          "game_title": "Art Thief",
+          "score": 0.1424122132041429
+        },
+        {
+          "rank": 20,
+          "app_id": "285253",
+          "game_title": "Fiesta de los Muertos",
+          "score": 0.1408489904412265
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2124966970004607,
+        "sorting_seconds": 0.0029240229923743755,
+        "total_seconds": 1.215420719992835,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 5.513968547823742
+        },
+        {
+          "rank": 2,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 5.174760817565577
+        },
+        {
+          "rank": 3,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 5.049640823586018
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 4.736125804210065
+        },
+        {
+          "rank": 5,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 4.281116967738003
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 3.81678924350028
+        },
+        {
+          "rank": 7,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 3.81678924350028
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.7800221050085323
+        },
+        {
+          "rank": 9,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.7800221050085323
+        },
+        {
+          "rank": 10,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 11,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 13,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 14,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 15,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 16,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 17,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 18,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 3.3617804070282182
+        },
+        {
+          "rank": 20,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 3.3617804070282182
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2351975578785641,
+        "sorting_seconds": 0.003186503003234975,
+        "total_seconds": 1.238384060881799,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19279750856274724
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.19159880156797285
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.18789760678628742
+        },
+        {
+          "rank": 4,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.1801372819215811
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.17973383770482443
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.17792127366776508
+        },
+        {
+          "rank": 7,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.17279522568922606
+        },
+        {
+          "rank": 8,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.17199899207412694
+        },
+        {
+          "rank": 9,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.16946921089360562
+        },
+        {
+          "rank": 10,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.15900849128486771
+        },
+        {
+          "rank": 11,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.15796019966703143
+        },
+        {
+          "rank": 12,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.15674334343030943
+        },
+        {
+          "rank": 13,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.1545296748838233
+        },
+        {
+          "rank": 14,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.15206023860429327
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.145289114321915
+        },
+        {
+          "rank": 16,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.13122456973816288
+        },
+        {
+          "rank": 17,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.13117392407556683
+        },
+        {
+          "rank": 18,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.1291658841801249
+        },
+        {
+          "rank": 19,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 0.12872346721140424
+        },
+        {
+          "rank": 20,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.12391171094508902
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2318522869900335,
+        "sorting_seconds": 0.0029365869995672256,
+        "total_seconds": 1.2347888739896007,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 8.275375857820528
+        },
+        {
+          "rank": 2,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 8.11497785975395
+        },
+        {
+          "rank": 3,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 7.199307338856213
+        },
+        {
+          "rank": 4,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 6.985678746701373
+        },
+        {
+          "rank": 5,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 6.569847607055538
+        },
+        {
+          "rank": 6,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 6.071502864193879
+        },
+        {
+          "rank": 7,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 6.071502864193879
+        },
+        {
+          "rank": 8,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 9,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 10,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 11,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 12,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 13,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 14,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 15,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 16,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 17,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 5.2801504959363825
+        },
+        {
+          "rank": 18,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 5.2801504959363825
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 4.650690764135707
+        },
+        {
+          "rank": 20,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 4.650690764135707
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2684432098030811,
+        "sorting_seconds": 0.0023041070089675486,
+        "total_seconds": 1.2707473168120487,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.20573931483986807
+        },
+        {
+          "rank": 2,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19463930716956007
+        },
+        {
+          "rank": 3,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.1789123296547538
+        },
+        {
+          "rank": 4,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.17838123834442077
+        },
+        {
+          "rank": 5,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.17801799559546697
+        },
+        {
+          "rank": 6,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.1743984364806015
+        },
+        {
+          "rank": 7,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.17015913107216107
+        },
+        {
+          "rank": 8,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.16998763373075648
+        },
+        {
+          "rank": 9,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.16652399533048817
+        },
+        {
+          "rank": 10,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.16543879115764865
+        },
+        {
+          "rank": 11,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.16389593263355148
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.16379749657948112
+        },
+        {
+          "rank": 13,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.1636314300552311
+        },
+        {
+          "rank": 14,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.1615351776449417
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.16093478857129734
+        },
+        {
+          "rank": 16,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.1572561934395101
+        },
+        {
+          "rank": 17,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.1539830928510656
+        },
+        {
+          "rank": 18,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.14365265499110638
+        },
+        {
+          "rank": 19,
+          "app_id": "467257",
+          "game_title": "Die Crew: Mission Geldanlage",
+          "score": 0.1408677034851348
+        },
+        {
+          "rank": 20,
+          "app_id": "448906",
+          "game_title": "Osmosis",
+          "score": 0.13858044767739178
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2572523003764218,
+        "sorting_seconds": 0.0024171270051738247,
+        "total_seconds": 1.2596694273815956,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 5.456233214107231
+        },
+        {
+          "rank": 2,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 5.090781576025314
+        },
+        {
+          "rank": 3,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 5.047425731834738
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 4.678731681503477
+        },
+        {
+          "rank": 5,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 4.223922440677055
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 3.815114958404563
+        },
+        {
+          "rank": 7,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 3.815114958404563
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.7063954464831097
+        },
+        {
+          "rank": 9,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.7063954464831097
+        },
+        {
+          "rank": 10,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 11,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 13,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 14,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 15,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 16,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 17,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 18,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 3.360305717578141
+        },
+        {
+          "rank": 20,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 3.360305717578141
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2993434981035534,
+        "sorting_seconds": 0.003675375002785586,
+        "total_seconds": 1.303018873106339,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19158082913093588
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.18933262670590495
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.1883716268567459
+        },
+        {
+          "rank": 4,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.18178304604339204
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.17962766262630236
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.17936382134890416
+        },
+        {
+          "rank": 7,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.17194049549888665
+        },
+        {
+          "rank": 8,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.17104845691436618
+        },
+        {
+          "rank": 9,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.1708660516109696
+        },
+        {
+          "rank": 10,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.15825291546382417
+        },
+        {
+          "rank": 11,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.15697520325567865
+        },
+        {
+          "rank": 12,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.15609704776353134
+        },
+        {
+          "rank": 13,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.15275603941008142
+        },
+        {
+          "rank": 14,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.1503749072944436
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.1434923745251855
+        },
+        {
+          "rank": 16,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.13284581830049227
+        },
+        {
+          "rank": 17,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.13031838954770017
+        },
+        {
+          "rank": 18,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 0.12990832242610945
+        },
+        {
+          "rank": 19,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.1298048052952572
+        },
+        {
+          "rank": 20,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.12284402452878443
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5635923559457297,
+        "sorting_seconds": 0.0027033609949285164,
+        "total_seconds": 1.5662957169406582,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 2.0557660480102564
+        },
+        {
+          "rank": 2,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 2.0018709852139005
+        },
+        {
+          "rank": 3,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 1.997337711219614
+        },
+        {
+          "rank": 4,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 1.946263457846848
+        },
+        {
+          "rank": 5,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 1.9379532475609058
+        },
+        {
+          "rank": 6,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 1.9306727558133066
+        },
+        {
+          "rank": 7,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 1.9268008232683795
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 1.90958749723481
+        },
+        {
+          "rank": 9,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 1.9011396905268771
+        },
+        {
+          "rank": 10,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 1.8976068714006766
+        },
+        {
+          "rank": 11,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 1.8976068714006766
+        },
+        {
+          "rank": 12,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 1.8976068714006766
+        },
+        {
+          "rank": 13,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 1.8976068714006766
+        },
+        {
+          "rank": 14,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 1.8863784283746372
+        },
+        {
+          "rank": 15,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 1.82462199173142
+        },
+        {
+          "rank": 16,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 1.7715420792446879
+        },
+        {
+          "rank": 17,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 1.7391888119136336
+        },
+        {
+          "rank": 18,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 1.6149610396340883
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 1.4642313426015734
+        },
+        {
+          "rank": 20,
+          "app_id": "201406",
+          "game_title": "OrganATTACK!",
+          "score": 1.4534649356706795
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5872189518267987,
+        "sorting_seconds": 0.002981530997203663,
+        "total_seconds": 1.5902004828240024,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.2007597519241062
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.19280198843106425
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.1818606168094872
+        },
+        {
+          "rank": 4,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.16502404013898578
+        },
+        {
+          "rank": 5,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.16122331153644817
+        },
+        {
+          "rank": 6,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.16120339665535172
+        },
+        {
+          "rank": 7,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.16076456180836182
+        },
+        {
+          "rank": 8,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.15967714212941148
+        },
+        {
+          "rank": 9,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.14966998427060868
+        },
+        {
+          "rank": 10,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.14875265531293067
+        },
+        {
+          "rank": 11,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.1457112273112553
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.14146405549894764
+        },
+        {
+          "rank": 13,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.13839972171638662
+        },
+        {
+          "rank": 14,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.1381819073231353
+        },
+        {
+          "rank": 15,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.13517914909065282
+        },
+        {
+          "rank": 16,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.1346172172344554
+        },
+        {
+          "rank": 17,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.13239516351644867
+        },
+        {
+          "rank": 18,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.13017670100042814
+        },
+        {
+          "rank": 19,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.1277592657456059
+        },
+        {
+          "rank": 20,
+          "app_id": "42452",
+          "game_title": "Rattus",
+          "score": 0.12415029652951202
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5729736571811372,
+        "sorting_seconds": 0.002413380003417842,
+        "total_seconds": 1.575387037184555,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 3.179609735044652
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.15871931799067
+        },
+        {
+          "rank": 3,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.1393023360521273
+        },
+        {
+          "rank": 4,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 3.052099493384013
+        },
+        {
+          "rank": 5,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.0215784984501726
+        },
+        {
+          "rank": 6,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 3.013607230318041
+        },
+        {
+          "rank": 7,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.0116372558674342
+        },
+        {
+          "rank": 8,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 2.9757970060494117
+        },
+        {
+          "rank": 9,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 2.9757970060494117
+        },
+        {
+          "rank": 10,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 2.9757970060494117
+        },
+        {
+          "rank": 11,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 2.9757970060494117
+        },
+        {
+          "rank": 12,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 2.9648727091910247
+        },
+        {
+          "rank": 13,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 2.958188739741427
+        },
+        {
+          "rank": 14,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 2.8613432750475116
+        },
+        {
+          "rank": 15,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 2.7781041979552206
+        },
+        {
+          "rank": 16,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 2.6809666838785438
+        },
+        {
+          "rank": 17,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 2.405995741942283
+        },
+        {
+          "rank": 18,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 2.2341389032321195
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 2.0256192722637882
+        },
+        {
+          "rank": 20,
+          "app_id": "201406",
+          "game_title": "OrganATTACK!",
+          "score": 2.0107250129089076
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.6077269638917642,
+        "sorting_seconds": 0.002667955996003002,
+        "total_seconds": 1.6103949198877672,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.203624633552425
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.20358009587869783
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.18780723714691272
+        },
+        {
+          "rank": 4,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.17694406131791687
+        },
+        {
+          "rank": 5,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.17521029920988737
+        },
+        {
+          "rank": 6,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.16658079754971813
+        },
+        {
+          "rank": 7,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.16537998073843027
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.16045550129704758
+        },
+        {
+          "rank": 9,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.15685679479348946
+        },
+        {
+          "rank": 10,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.15481413300556518
+        },
+        {
+          "rank": 11,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.15331680612432996
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.14865215588764236
+        },
+        {
+          "rank": 13,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.14842007661964368
+        },
+        {
+          "rank": 14,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.14519257822495923
+        },
+        {
+          "rank": 15,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.1426544326744933
+        },
+        {
+          "rank": 16,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.13862423058637224
+        },
+        {
+          "rank": 17,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.13557602584156048
+        },
+        {
+          "rank": 18,
+          "app_id": "467257",
+          "game_title": "Die Crew: Mission Geldanlage",
+          "score": 0.13285909811810356
+        },
+        {
+          "rank": 19,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.12625403138166744
+        },
+        {
+          "rank": 20,
+          "app_id": "268252",
+          "game_title": "Colorful",
+          "score": 0.12564637760109373
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.6013345562678296,
+        "sorting_seconds": 0.0030632629932370037,
+        "total_seconds": 1.6043978192610666,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 2.026181599091193
+        },
+        {
+          "rank": 2,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 1.9693833760418868
+        },
+        {
+          "rank": 3,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 1.9626569891017742
+        },
+        {
+          "rank": 4,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 1.937103138730791
+        },
+        {
+          "rank": 5,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 1.9146782822629458
+        },
+        {
+          "rank": 6,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 1.9005406038321713
+        },
+        {
+          "rank": 7,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 1.8955314994403163
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 1.8771403694356588
+        },
+        {
+          "rank": 9,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 1.871693717450825
+        },
+        {
+          "rank": 10,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 1.8668113252063718
+        },
+        {
+          "rank": 11,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 1.8668113252063718
+        },
+        {
+          "rank": 12,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 1.8668113252063718
+        },
+        {
+          "rank": 13,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 1.8668113252063718
+        },
+        {
+          "rank": 14,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 1.8557651043471628
+        },
+        {
+          "rank": 15,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 1.7950108896215116
+        },
+        {
+          "rank": 16,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 1.7427923910143406
+        },
+        {
+          "rank": 17,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 1.7384258937327615
+        },
+        {
+          "rank": 18,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 1.6142526156089927
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 1.4635890381521532
+        },
+        {
+          "rank": 20,
+          "app_id": "201406",
+          "game_title": "OrganATTACK!",
+          "score": 1.4528273540480934
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.6306357049179496,
+        "sorting_seconds": 0.0022790410002926365,
+        "total_seconds": 1.6329147459182423,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19944057642981367
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.19098761794458713
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.18067002071810068
+        },
+        {
+          "rank": 4,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.16416737027887618
+        },
+        {
+          "rank": 5,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.1609265485731033
+        },
+        {
+          "rank": 6,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.16015907642207675
+        },
+        {
+          "rank": 7,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.15942683746500608
+        },
+        {
+          "rank": 8,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.15894563319284333
+        },
+        {
+          "rank": 9,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.1488497853757472
+        },
+        {
+          "rank": 10,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.14733038282541738
+        },
+        {
+          "rank": 11,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.14518245542745678
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.14041776725367405
+        },
+        {
+          "rank": 13,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.1399856658139126
+        },
+        {
+          "rank": 14,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.13942169113594163
+        },
+        {
+          "rank": 15,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.1342692775933204
+        },
+        {
+          "rank": 16,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.13349362963770356
+        },
+        {
+          "rank": 17,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.13313547541533763
+        },
+        {
+          "rank": 18,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.12937737510197395
+        },
+        {
+          "rank": 19,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.1290586842192801
+        },
+        {
+          "rank": 20,
+          "app_id": "42452",
+          "game_title": "Rattus",
+          "score": 0.1252770146693526
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2456988722551614,
+        "sorting_seconds": 0.0021739549993071705,
+        "total_seconds": 1.2478728272544686,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 2,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 4,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 5,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 6,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 7,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 8,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 9,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 10,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 11,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 12,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 13,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 14,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 15,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 3.5032742241243264
+        },
+        {
+          "rank": 16,
+          "app_id": "12692",
+          "game_title": "Gloom",
+          "score": 2.5839376634145412
+        },
+        {
+          "rank": 17,
+          "app_id": "131904",
+          "game_title": "Heart of Crown",
+          "score": 2.5839376634145412
+        },
+        {
+          "rank": 18,
+          "app_id": "156266",
+          "game_title": "Apex Theropod Deck-Building Game",
+          "score": 2.5839376634145412
+        },
+        {
+          "rank": 19,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 2.5839376634145412
+        },
+        {
+          "rank": 20,
+          "app_id": "159059",
+          "game_title": "The King's Abbey",
+          "score": 2.5839376634145412
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2686349919531494,
+        "sorting_seconds": 0.0026848970010178164,
+        "total_seconds": 1.2713198889541673,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.20607066066860452
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.20064718088653025
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.18570464318265933
+        },
+        {
+          "rank": 4,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.16810047322390892
+        },
+        {
+          "rank": 5,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.16782968099199502
+        },
+        {
+          "rank": 6,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.16513825581725955
+        },
+        {
+          "rank": 7,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.16439791540333043
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.15005206340035246
+        },
+        {
+          "rank": 9,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.1442399218367113
+        },
+        {
+          "rank": 10,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.1424703728067118
+        },
+        {
+          "rank": 11,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.13753998386829197
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.13649235092741044
+        },
+        {
+          "rank": 13,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.1348485121638723
+        },
+        {
+          "rank": 14,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.1309325551992998
+        },
+        {
+          "rank": 15,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.13029741057179242
+        },
+        {
+          "rank": 16,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.12953069574270637
+        },
+        {
+          "rank": 17,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.1279775762840979
+        },
+        {
+          "rank": 18,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 0.1258924397113546
+        },
+        {
+          "rank": 19,
+          "app_id": "42452",
+          "game_title": "Rattus",
+          "score": 0.1254087623291169
+        },
+        {
+          "rank": 20,
+          "app_id": "214000",
+          "game_title": "In the Year of the Dragon: 10th Anniversary",
+          "score": 0.1238572638580176
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2528996155888308,
+        "sorting_seconds": 0.0020672359969466925,
+        "total_seconds": 1.2549668515857775,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 2,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 4,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 5,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 6,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 7,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 8,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 9,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 10,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 11,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 12,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 13,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 14,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 15,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 5.493779088091222
+        },
+        {
+          "rank": 16,
+          "app_id": "12692",
+          "game_title": "Gloom",
+          "score": 3.5746222451713914
+        },
+        {
+          "rank": 17,
+          "app_id": "131904",
+          "game_title": "Heart of Crown",
+          "score": 3.5746222451713914
+        },
+        {
+          "rank": 18,
+          "app_id": "156266",
+          "game_title": "Apex Theropod Deck-Building Game",
+          "score": 3.5746222451713914
+        },
+        {
+          "rank": 19,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 3.5746222451713914
+        },
+        {
+          "rank": 20,
+          "app_id": "159059",
+          "game_title": "The King's Abbey",
+          "score": 3.5746222451713914
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2867062614823226,
+        "sorting_seconds": 0.0022641119867330417,
+        "total_seconds": 1.2889703734690556,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.20959576829869164
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.20953711376997042
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.19229641980705392
+        },
+        {
+          "rank": 4,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.18464913019021265
+        },
+        {
+          "rank": 5,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.1796025240555991
+        },
+        {
+          "rank": 6,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.17038671924061413
+        },
+        {
+          "rank": 7,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.1692740675354283
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.16062635635519074
+        },
+        {
+          "rank": 9,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.15105514423799088
+        },
+        {
+          "rank": 10,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.15060560177162316
+        },
+        {
+          "rank": 11,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.1453921616368542
+        },
+        {
+          "rank": 12,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.14048239009799232
+        },
+        {
+          "rank": 13,
+          "app_id": "445432",
+          "game_title": "Escape Room: The Game",
+          "score": 0.13487363926078175
+        },
+        {
+          "rank": 14,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.1330580512460653
+        },
+        {
+          "rank": 15,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.13211967705904137
+        },
+        {
+          "rank": 16,
+          "app_id": "237114",
+          "game_title": "Cthulhu: The Horror in Dunwich",
+          "score": 0.1300479614541717
+        },
+        {
+          "rank": 17,
+          "app_id": "241611",
+          "game_title": "We Are the Word",
+          "score": 0.12963622112228507
+        },
+        {
+          "rank": 18,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.12752353414700293
+        },
+        {
+          "rank": 19,
+          "app_id": "291440",
+          "game_title": "Rory's Story Cubes: Astro",
+          "score": 0.12749509007940138
+        },
+        {
+          "rank": 20,
+          "app_id": "357956",
+          "game_title": "The Wizard of Oz Adventure Book Game",
+          "score": 0.12638172709796475
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.2888308363035321,
+        "sorting_seconds": 0.004266196003300138,
+        "total_seconds": 1.2930970323068323,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 2,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 4,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 5,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 6,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 7,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 8,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 9,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 10,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 11,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 12,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 13,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 14,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 15,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 3.446420908073302
+        },
+        {
+          "rank": 16,
+          "app_id": "12692",
+          "game_title": "Gloom",
+          "score": 2.582804184974388
+        },
+        {
+          "rank": 17,
+          "app_id": "131904",
+          "game_title": "Heart of Crown",
+          "score": 2.582804184974388
+        },
+        {
+          "rank": 18,
+          "app_id": "156266",
+          "game_title": "Apex Theropod Deck-Building Game",
+          "score": 2.582804184974388
+        },
+        {
+          "rank": 19,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 2.582804184974388
+        },
+        {
+          "rank": 20,
+          "app_id": "159059",
+          "game_title": "The King's Abbey",
+          "score": 2.582804184974388
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.3136589098867262,
+        "sorting_seconds": 0.0028947289974894375,
+        "total_seconds": 1.3165536388842156,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.20473001902710264
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.19911728727875092
+        },
+        {
+          "rank": 3,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.1844690323302129
+        },
+        {
+          "rank": 4,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.1668585374207434
+        },
+        {
+          "rank": 5,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.16625151935742488
+        },
+        {
+          "rank": 6,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.163321635288463
+        },
+        {
+          "rank": 7,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.16329720807226766
+        },
+        {
+          "rank": 8,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.1487503590350997
+        },
+        {
+          "rank": 9,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.14402704276240202
+        },
+        {
+          "rank": 10,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.14329237238000858
+        },
+        {
+          "rank": 11,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.13642536024793514
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.13495889464484936
+        },
+        {
+          "rank": 13,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 0.13370924206885448
+        },
+        {
+          "rank": 14,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.13127506299833902
+        },
+        {
+          "rank": 15,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.13111358715407112
+        },
+        {
+          "rank": 16,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.13013582076709762
+        },
+        {
+          "rank": 17,
+          "app_id": "325628",
+          "game_title": "Страдающее средневековье (Medieval Suffering)",
+          "score": 0.12706365138999456
+        },
+        {
+          "rank": 18,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.12702270578792096
+        },
+        {
+          "rank": 19,
+          "app_id": "42452",
+          "game_title": "Rattus",
+          "score": 0.12655324339543889
+        },
+        {
+          "rank": 20,
+          "app_id": "214000",
+          "game_title": "In the Year of the Dragon: 10th Anniversary",
+          "score": 0.12546114270081804
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.4632683383242693,
+        "sorting_seconds": 0.0022944889933569357,
+        "total_seconds": 1.4655628273176262,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 4.216418857134053
+        },
+        {
+          "rank": 2,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 3.964161281809113
+        },
+        {
+          "rank": 3,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 3.952210084848854
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 3.7662866934176686
+        },
+        {
+          "rank": 5,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 3.748951272423658
+        },
+        {
+          "rank": 6,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.3038626387463728
+        },
+        {
+          "rank": 7,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 3.2640880219095103
+        },
+        {
+          "rank": 8,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.230065595825113
+        },
+        {
+          "rank": 9,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 3.184630723666223
+        },
+        {
+          "rank": 10,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.183981360370628
+        },
+        {
+          "rank": 11,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.0786280994879527
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 3.0237119203733718
+        },
+        {
+          "rank": 13,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 3.0192909648682766
+        },
+        {
+          "rank": 14,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 2.9787435261930346
+        },
+        {
+          "rank": 15,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 2.9578812692372134
+        },
+        {
+          "rank": 16,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 2.9077790216802963
+        },
+        {
+          "rank": 17,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 2.828589772436879
+        },
+        {
+          "rank": 18,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 2.6923494530153955
+        },
+        {
+          "rank": 19,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 2.6884497344089233
+        },
+        {
+          "rank": 20,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 2.5723304107750393
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.4918264221778372,
+        "sorting_seconds": 0.0022812239913037047,
+        "total_seconds": 1.494107646169141,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19279750856274722
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.19159880156797285
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.18789760678628736
+        },
+        {
+          "rank": 4,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.18013728192158104
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.17973383770482443
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.17792127366776506
+        },
+        {
+          "rank": 7,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.172795225689226
+        },
+        {
+          "rank": 8,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.1719989920741269
+        },
+        {
+          "rank": 9,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.16946921089360562
+        },
+        {
+          "rank": 10,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.15900849128486766
+        },
+        {
+          "rank": 11,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.15796019966703145
+        },
+        {
+          "rank": 12,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.1567433434303094
+        },
+        {
+          "rank": 13,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.15452967488382333
+        },
+        {
+          "rank": 14,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.1520602386042933
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.14528911432191494
+        },
+        {
+          "rank": 16,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.13122456973816288
+        },
+        {
+          "rank": 17,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.13117392407556686
+        },
+        {
+          "rank": 18,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.1291658841801249
+        },
+        {
+          "rank": 19,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 0.12872346721140418
+        },
+        {
+          "rank": 20,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.12391171094508903
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.4770137350569712,
+        "sorting_seconds": 0.002206195000326261,
+        "total_seconds": 1.4792199300572975,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 6.328010490839261
+        },
+        {
+          "rank": 2,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 6.216534863829411
+        },
+        {
+          "rank": 3,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 5.753180474093437
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 5.725070775792188
+        },
+        {
+          "rank": 5,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 5.467491838879135
+        },
+        {
+          "rank": 6,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 5.306691579256379
+        },
+        {
+          "rank": 7,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 5.1881581566946995
+        },
+        {
+          "rank": 8,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 4.993069082066705
+        },
+        {
+          "rank": 9,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 4.827855768899896
+        },
+        {
+          "rank": 10,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 4.7417370875988425
+        },
+        {
+          "rank": 11,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 4.734804215277281
+        },
+        {
+          "rank": 12,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 4.671218364893164
+        },
+        {
+          "rank": 13,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 4.638502504340477
+        },
+        {
+          "rank": 14,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 4.55993295417534
+        },
+        {
+          "rank": 15,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 4.5155430096160725
+        },
+        {
+          "rank": 16,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 4.405621694615639
+        },
+        {
+          "rank": 17,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 4.215984243703323
+        },
+        {
+          "rank": 18,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 4.033887761643719
+        },
+        {
+          "rank": 19,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 3.9130742456285876
+        },
+        {
+          "rank": 20,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 3.7245992358058917
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5077520469640149,
+        "sorting_seconds": 0.02335532699362375,
+        "total_seconds": 1.5311073739576386,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.20573931483986813
+        },
+        {
+          "rank": 2,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.19463930716956007
+        },
+        {
+          "rank": 3,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.17891232965475365
+        },
+        {
+          "rank": 4,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.17838123834442074
+        },
+        {
+          "rank": 5,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.178017995595467
+        },
+        {
+          "rank": 6,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.1743984364806015
+        },
+        {
+          "rank": 7,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.1701591310721611
+        },
+        {
+          "rank": 8,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.16998763373075637
+        },
+        {
+          "rank": 9,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.16652399533048817
+        },
+        {
+          "rank": 10,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.1654387911576487
+        },
+        {
+          "rank": 11,
+          "app_id": "451578",
+          "game_title": "Schätz it: Junior",
+          "score": 0.1638959326335515
+        },
+        {
+          "rank": 12,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.16379749657948106
+        },
+        {
+          "rank": 13,
+          "app_id": "300765",
+          "game_title": "Quiz Club",
+          "score": 0.16363143005523106
+        },
+        {
+          "rank": 14,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.16153517764494174
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.16093478857129728
+        },
+        {
+          "rank": 16,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.15725619343951014
+        },
+        {
+          "rank": 17,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.1539830928510656
+        },
+        {
+          "rank": 18,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.14365265499110638
+        },
+        {
+          "rank": 19,
+          "app_id": "467257",
+          "game_title": "Die Crew: Mission Geldanlage",
+          "score": 0.14086770348513483
+        },
+        {
+          "rank": 20,
+          "app_id": "448906",
+          "game_title": "Osmosis",
+          "score": 0.13858044767739178
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5223533120006323,
+        "sorting_seconds": 0.0025917029997799546,
+        "total_seconds": 1.5249450150004122,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 4.17226982949745
+        },
+        {
+          "rank": 2,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 3.9504763956095355
+        },
+        {
+          "rank": 3,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 3.8998284035320037
+        },
+        {
+          "rank": 4,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 3.720645439454767
+        },
+        {
+          "rank": 5,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 3.698866330429162
+        },
+        {
+          "rank": 6,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 3.2626561865165824
+        },
+        {
+          "rank": 7,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 3.2395105372082442
+        },
+        {
+          "rank": 8,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 3.183233743268346
+        },
+        {
+          "rank": 9,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 3.16715090114028
+        },
+        {
+          "rank": 10,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 3.132309727777559
+        },
+        {
+          "rank": 11,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 3.0286662052295887
+        },
+        {
+          "rank": 12,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 2.974641240073086
+        },
+        {
+          "rank": 13,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 2.9702920305874283
+        },
+        {
+          "rank": 14,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 2.9304026210011425
+        },
+        {
+          "rank": 15,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 2.909878929744826
+        },
+        {
+          "rank": 16,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 2.860589772666411
+        },
+        {
+          "rank": 17,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 2.8273489741124886
+        },
+        {
+          "rank": 18,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 2.691168418309505
+        },
+        {
+          "rank": 19,
+          "app_id": "415036",
+          "game_title": "Medical Mysteries: NYC Emergency Room",
+          "score": 2.6448198976735906
+        },
+        {
+          "rank": 20,
+          "app_id": "198985",
+          "game_title": "Day Night Z",
+          "score": 2.530585030746158
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 1.5462610927206697,
+        "sorting_seconds": 0.0023376999888569117,
+        "total_seconds": 1.5485987927095266,
+        "documents_ranked": 2156
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "207310",
+          "game_title": "Infected",
+          "score": 0.1915808291309358
+        },
+        {
+          "rank": 2,
+          "app_id": "301919",
+          "game_title": "Pandemic: Hot Zone – North America",
+          "score": 0.1893326267059049
+        },
+        {
+          "rank": 3,
+          "app_id": "161936",
+          "game_title": "Pandemic Legacy: Season 1",
+          "score": 0.1883716268567459
+        },
+        {
+          "rank": 4,
+          "app_id": "157789",
+          "game_title": "Pandemic: Contagion",
+          "score": 0.18178304604339207
+        },
+        {
+          "rank": 5,
+          "app_id": "150658",
+          "game_title": "Pandemic: The Cure",
+          "score": 0.1796276626263024
+        },
+        {
+          "rank": 6,
+          "app_id": "230765",
+          "game_title": "Side Effects",
+          "score": 0.17936382134890416
+        },
+        {
+          "rank": 7,
+          "app_id": "30549",
+          "game_title": "Pandemic",
+          "score": 0.17194049549888668
+        },
+        {
+          "rank": 8,
+          "app_id": "35047",
+          "game_title": "Black Death v1.01",
+          "score": 0.17104845691436618
+        },
+        {
+          "rank": 9,
+          "app_id": "420863",
+          "game_title": "Warhammer 40,000: Darktide – The Miniatures Game",
+          "score": 0.1708660516109696
+        },
+        {
+          "rank": 10,
+          "app_id": "175095",
+          "game_title": "Dawn of the Zeds (Third Edition)",
+          "score": 0.15825291546382422
+        },
+        {
+          "rank": 11,
+          "app_id": "144826",
+          "game_title": "Zombie 15'",
+          "score": 0.15697520325567865
+        },
+        {
+          "rank": 12,
+          "app_id": "228452",
+          "game_title": "Adamastor",
+          "score": 0.1560970477635313
+        },
+        {
+          "rank": 13,
+          "app_id": "419293",
+          "game_title": "Medical Mysteries: Miami Flatline",
+          "score": 0.15275603941008142
+        },
+        {
+          "rank": 14,
+          "app_id": "335541",
+          "game_title": "We Care: A Grizzled Game",
+          "score": 0.1503749072944436
+        },
+        {
+          "rank": 15,
+          "app_id": "198928",
+          "game_title": "Iberia",
+          "score": 0.1434923745251856
+        },
+        {
+          "rank": 16,
+          "app_id": "270971",
+          "game_title": "Era: Medieval Age",
+          "score": 0.1328458183004923
+        },
+        {
+          "rank": 17,
+          "app_id": "195162",
+          "game_title": "Plague Inc.: The Board Game",
+          "score": 0.13031838954770011
+        },
+        {
+          "rank": 18,
+          "app_id": "200057",
+          "game_title": "Pioneer Days",
+          "score": 0.12990832242610947
+        },
+        {
+          "rank": 19,
+          "app_id": "205716",
+          "game_title": "New Angeles",
+          "score": 0.12980480529525726
+        },
+        {
+          "rank": 20,
+          "app_id": "31594",
+          "game_title": "In the Year of the Dragon",
+          "score": 0.12284402452878447
+        }
+      ]
+    }
+  }
+}

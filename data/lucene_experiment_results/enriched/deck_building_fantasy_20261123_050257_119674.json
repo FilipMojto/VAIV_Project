@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-11-23T05:02:57.116459+01:00",
+  "query": {
+    "id": "Q04",
+    "text": "deck building fantasy"
+  },
+  "dataset": {
+    "document_count": 17648
+  },
+  "index": {
+    "type": "enriched",
+    "path": "data/indexes/lucene_aligned/lucene_enriched",
+    "field": "bgg_all_text",
+    "analyzer": {
+      "type": "CustomAnalyzer",
+      "tokenizer": "PatternTokenizer",
+      "pattern": "\\b[a-zA-Z]{3,}\\b",
+      "token_filter": "LowerCaseFilter"
+    },
+    "similarity": {
+      "type": "BM25",
+      "k1": 1.2,
+      "b": 0.75
+    }
+  },
+  "experiment": {
+    "operator": "OR",
+    "top_k": 20,
+    "total_hits": 1235
+  },
+  "timings": {
+    "index_open_seconds": 1.8531905400013784,
+    "search_seconds": 0.01700283100217348
+  },
+  "top_results": [
+    {
+      "rank": 1,
+      "app_id": "188178",
+      "game_title": "Draconis Invasion",
+      "score": 3.9737
+    },
+    {
+      "rank": 2,
+      "app_id": "94362",
+      "game_title": "Rune Age",
+      "score": 3.7897
+    },
+    {
+      "rank": 3,
+      "app_id": "174518",
+      "game_title": "Ylandyss",
+      "score": 3.7619
+    },
+    {
+      "rank": 4,
+      "app_id": "127839",
+      "game_title": "Mage Tower, A Tower Defense Card Game",
+      "score": 3.7518
+    },
+    {
+      "rank": 5,
+      "app_id": "138104",
+      "game_title": "Warmachine: High Command",
+      "score": 3.7009
+    },
+    {
+      "rank": 6,
+      "app_id": "325810",
+      "game_title": "Ascension: Fourth Edition",
+      "score": 3.6554
+    },
+    {
+      "rank": 7,
+      "app_id": "254992",
+      "game_title": "Battle of the Bards",
+      "score": 3.6545
+    },
+    {
+      "rank": 8,
+      "app_id": "412268",
+      "game_title": "Aeon's End: The Descent",
+      "score": 3.6515
+    },
+    {
+      "rank": 9,
+      "app_id": "142555",
+      "game_title": "The Lord of the Rings: The Two Towers Deck-Building Game",
+      "score": 3.6415
+    },
+    {
+      "rank": 10,
+      "app_id": "95064",
+      "game_title": "Ascension: Return of the Fallen",
+      "score": 3.5943
+    },
+    {
+      "rank": 11,
+      "app_id": "304531",
+      "game_title": "Ascension Tactics: Miniatures Deckbuilding Game",
+      "score": 3.5793
+    },
+    {
+      "rank": 12,
+      "app_id": "145633",
+      "game_title": "Ascension: Apprentice Edition",
+      "score": 3.5694
+    },
+    {
+      "rank": 13,
+      "app_id": "69789",
+      "game_title": "Ascension: Deckbuilding Game",
+      "score": 3.5672
+    },
+    {
+      "rank": 14,
+      "app_id": "122690",
+      "game_title": "Star Trek Deck Building Game: The Original Series",
+      "score": 3.5511
+    },
+    {
+      "rank": 15,
+      "app_id": "254375",
+      "game_title": "Ascension: Gift of the Elements – Lirys, Skirmish Seer Promo Card",
+      "score": 3.5417
+    },
+    {
+      "rank": 16,
+      "app_id": "185123",
+      "game_title": "Ascension: Dreamscape",
+      "score": 3.536
+    },
+    {
+      "rank": 17,
+      "app_id": "230273",
+      "game_title": "Ascension: Valley of the Ancients",
+      "score": 3.536
+    },
+    {
+      "rank": 18,
+      "app_id": "179427",
+      "game_title": "Ascension: Archival Expert Promo Card",
+      "score": 3.5138
+    },
+    {
+      "rank": 19,
+      "app_id": "179428",
+      "game_title": "Ascension: Lunar Matriarch Promo Card",
+      "score": 3.5138
+    },
+    {
+      "rank": 20,
+      "app_id": "308755",
+      "game_title": "Ascension: Eternal",
+      "score": 3.5107
+    }
+  ]
+}

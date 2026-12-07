@@ -1,0 +1,688 @@
+
+Query: cooperative disease
+Processed terms: {'cooperative': 1, 'disease': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 2156
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 0.7200 seconds
+Document enrichment: 6.9774 seconds
+Complete ranking stage: 49.8836 seconds
+Total experiment: 50.6335 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_natural__idf_smoothed__norm_none: 1.2055 seconds (2156 documents)
+tf_logarithmic__idf_classic__norm_none: 1.2154 seconds (2156 documents)
+tf_logarithmic__idf_smoothed__norm_none: 1.2348 seconds (2156 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 1.2384 seconds (2156 documents)
+tf_natural__idf_probabilistic__norm_none: 1.2467 seconds (2156 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 1.6329 seconds (2156 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 1.6104 seconds (2156 documents)
+tf_maximum__idf_probabilistic__norm_none: 1.6044 seconds (2156 documents)
+tf_maximum__idf_classic__norm_euclidean: 1.5902 seconds (2156 documents)
+tf_maximum__idf_smoothed__norm_none: 1.5754 seconds (2156 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [23.255439] 157789 — Pandemic: Contagion
+  2. [16.422963] 161936 — Pandemic Legacy: Season 1
+  3. [10.509823] 30549 — Pandemic
+  4. [8.671150] 150658 — Pandemic: The Cure
+  5. [7.751813] 230765 — Side Effects
+  6. [7.751813] 35047 — Black Death v1.01
+  7. [6.435356] 187273 — The Dresden Files Cooperative Card Game
+  8. [6.087212] 175095 — Dawn of the Zeds (Third Edition)
+  9. [5.516019] 373106 — Sky Team
+ 10. [5.167875] 195162 — Plague Inc.: The Board Game
+ 11. [5.167875] 200057 — Pioneer Days
+ 12. [4.596683] 15062 — Shadows over Camelot
+ 13. [4.596683] 219100 — UBOOT: The Board Game
+ 14. [4.596683] 256680 — Return to Dark Tower
+ 15. [4.596683] 274525 — Soul Raiders
+ 16. [4.596683] 285774 — Marvel Champions: The Card Game
+ 17. [4.596683] 342372 — The Elder Scrolls V: Skyrim – The Adventure Game
+ 18. [4.422611] 198928 — Iberia
+ 19. [4.422611] 301919 — Pandemic: Hot Zone – North America
+ 20. [3.677346] 209010 — Mechs vs. Minions
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.449038] 157789 — Pandemic: Contagion
+  2. [0.294620] 161936 — Pandemic Legacy: Season 1
+  3. [0.266725] 35047 — Black Death v1.01
+  4. [0.255993] 230765 — Side Effects
+  5. [0.228781] 300765 — Quiz Club
+  6. [0.221253] 150658 — Pandemic: The Cure
+  7. [0.214188] 451578 — Schätz it: Junior
+  8. [0.206253] 30549 — Pandemic
+  9. [0.186525] 6932 — Hi Ho! Cherry-O
+ 10. [0.181168] 436055 — Чёрная книга (Black Book: The Board Game)
+ 11. [0.176911] 448906 — Osmosis
+ 12. [0.172274] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.162311] 440540 — Take Time
+ 14. [0.159220] 434141 — Flow
+ 15. [0.157642] 195162 — Plague Inc.: The Board Game
+ 16. [0.157237] 352179 — Astro Knights
+ 17. [0.156749] 187273 — The Dresden Files Cooperative Card Game
+ 18. [0.151677] 373106 — Sky Team
+ 19. [0.149023] 354720 — Art Thief
+ 20. [0.147862] 285253 — Fiesta de los Muertos
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [32.171600] 157789 — Pandemic: Contagion
+  2. [23.366890] 161936 — Pandemic Legacy: Season 1
+  3. [16.481337] 30549 — Pandemic
+  4. [13.434098] 187273 — The Dresden Files Cooperative Card Game
+  5. [12.643024] 150658 — Pandemic: The Cure
+  6. [11.514941] 373106 — Sky Team
+  7. [10.723867] 230765 — Side Effects
+  8. [10.723867] 35047 — Black Death v1.01
+  9. [9.595784] 15062 — Shadows over Camelot
+ 10. [9.595784] 219100 — UBOOT: The Board Game
+ 11. [9.595784] 256680 — Return to Dark Tower
+ 12. [9.595784] 274525 — Soul Raiders
+ 13. [9.595784] 285774 — Marvel Champions: The Card Game
+ 14. [9.595784] 342372 — The Elder Scrolls V: Skyrim – The Adventure Game
+ 15. [9.068401] 175095 — Dawn of the Zeds (Third Edition)
+ 16. [7.676627] 209010 — Mechs vs. Minions
+ 17. [7.676627] 231581 — AuZtralia
+ 18. [7.676627] 244536 — Tiny Epic Zombies
+ 19. [7.676627] 251661 — Oathsworn: Into the Deepwood
+ 20. [7.676627] 261393 — Dungeon Universalis
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.391234] 157789 — Pandemic: Contagion
+  2. [0.286907] 300765 — Quiz Club
+  3. [0.261183] 451578 — Schätz it: Junior
+  4. [0.247607] 6932 — Hi Ho! Cherry-O
+  5. [0.234736] 230765 — Side Effects
+  6. [0.229813] 161936 — Pandemic Legacy: Season 1
+  7. [0.222225] 448906 — Osmosis
+  8. [0.221306] 35047 — Black Death v1.01
+  9. [0.214455] 436055 — Чёрная книга (Black Book: The Board Game)
+ 10. [0.192105] 434141 — Flow
+ 11. [0.190222] 440540 — Take Time
+ 12. [0.188085] 181899 — Port Royal: Just One More Contract...
+ 13. [0.179830] 354720 — Art Thief
+ 14. [0.179261] 352179 — Astro Knights
+ 15. [0.178948] 187273 — The Dresden Files Cooperative Card Game
+ 16. [0.176686] 285253 — Fiesta de los Muertos
+ 17. [0.176310] 180211 — Apollo XIII
+ 18. [0.175939] 150658 — Pandemic: The Cure
+ 19. [0.173403] 221643 — Strawberry Ninja
+ 20. [0.169365] 268252 — Colorful
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [23.245238] 157789 — Pandemic: Contagion
+  2. [16.360442] 161936 — Pandemic Legacy: Season 1
+  3. [10.339263] 30549 — Pandemic
+  4. [8.612029] 150658 — Pandemic: The Cure
+  5. [7.748413] 230765 — Side Effects
+  6. [7.748413] 35047 — Black Death v1.01
+  7. [6.045317] 187273 — The Dresden Files Cooperative Card Game
+  8. [6.029225] 175095 — Dawn of the Zeds (Third Edition)
+  9. [5.181700] 373106 — Sky Team
+ 10. [5.165608] 195162 — Plague Inc.: The Board Game
+ 11. [5.165608] 200057 — Pioneer Days
+ 12. [4.318084] 15062 — Shadows over Camelot
+ 13. [4.318084] 219100 — UBOOT: The Board Game
+ 14. [4.318084] 256680 — Return to Dark Tower
+ 15. [4.318084] 274525 — Soul Raiders
+ 16. [4.318084] 285774 — Marvel Champions: The Card Game
+ 17. [4.318084] 342372 — The Elder Scrolls V: Skyrim – The Adventure Game
+ 18. [4.310038] 198928 — Iberia
+ 19. [4.310038] 301919 — Pandemic: Hot Zone – North America
+ 20. [3.454467] 209010 — Mechs vs. Minions
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.454298] 157789 — Pandemic: Contagion
+  2. [0.301466] 161936 — Pandemic Legacy: Season 1
+  3. [0.269664] 35047 — Black Death v1.01
+  4. [0.258367] 230765 — Side Effects
+  5. [0.225291] 150658 — Pandemic: The Cure
+  6. [0.217872] 300765 — Quiz Club
+  7. [0.212898] 30549 — Pandemic
+  8. [0.203417] 451578 — Schätz it: Junior
+  9. [0.176711] 6932 — Hi Ho! Cherry-O
+ 10. [0.173217] 436055 — Чёрная книга (Black Book: The Board Game)
+ 11. [0.172226] 175095 — Dawn of the Zeds (Third Edition)
+ 12. [0.168788] 448906 — Osmosis
+ 13. [0.159857] 195162 — Plague Inc.: The Board Game
+ 14. [0.156830] 440540 — Take Time
+ 15. [0.152160] 434141 — Flow
+ 16. [0.151364] 352179 — Astro Knights
+ 17. [0.149220] 187273 — The Dresden Files Cooperative Card Game
+ 18. [0.149174] 373106 — Sky Team
+ 19. [0.142412] 354720 — Art Thief
+ 20. [0.140849] 285253 — Fiesta de los Muertos
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [5.513969] 161936 — Pandemic Legacy: Season 1
+  2. [5.174761] 30549 — Pandemic
+  3. [5.049641] 157789 — Pandemic: Contagion
+  4. [4.736126] 150658 — Pandemic: The Cure
+  5. [4.281117] 175095 — Dawn of the Zeds (Third Edition)
+  6. [3.816789] 230765 — Side Effects
+  7. [3.816789] 35047 — Black Death v1.01
+  8. [3.780022] 198928 — Iberia
+  9. [3.780022] 301919 — Pandemic: Hot Zone – North America
+ 10. [3.503274] 144826 — Zombie 15'
+ 11. [3.503274] 198985 — Day Night Z
+ 12. [3.503274] 205716 — New Angeles
+ 13. [3.503274] 207310 — Infected
+ 14. [3.503274] 228452 — Adamastor
+ 15. [3.503274] 335541 — We Care: A Grizzled Game
+ 16. [3.503274] 415036 — Medical Mysteries: NYC Emergency Room
+ 17. [3.503274] 419293 — Medical Mysteries: Miami Flatline
+ 18. [3.503274] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 19. [3.361780] 195162 — Plague Inc.: The Board Game
+ 20. [3.361780] 200057 — Pioneer Days
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.192798] 207310 — Infected
+  2. [0.191599] 301919 — Pandemic: Hot Zone – North America
+  3. [0.187898] 161936 — Pandemic Legacy: Season 1
+  4. [0.180137] 157789 — Pandemic: Contagion
+  5. [0.179734] 150658 — Pandemic: The Cure
+  6. [0.177921] 230765 — Side Effects
+  7. [0.172795] 30549 — Pandemic
+  8. [0.171999] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  9. [0.169469] 35047 — Black Death v1.01
+ 10. [0.159008] 175095 — Dawn of the Zeds (Third Edition)
+ 11. [0.157960] 144826 — Zombie 15'
+ 12. [0.156743] 228452 — Adamastor
+ 13. [0.154530] 419293 — Medical Mysteries: Miami Flatline
+ 14. [0.152060] 335541 — We Care: A Grizzled Game
+ 15. [0.145289] 198928 — Iberia
+ 16. [0.131225] 270971 — Era: Medieval Age
+ 17. [0.131174] 205716 — New Angeles
+ 18. [0.129166] 195162 — Plague Inc.: The Board Game
+ 19. [0.128723] 200057 — Pioneer Days
+ 20. [0.123912] 451578 — Schätz it: Junior
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [8.275376] 161936 — Pandemic Legacy: Season 1
+  2. [8.114978] 30549 — Pandemic
+  3. [7.199307] 150658 — Pandemic: The Cure
+  4. [6.985679] 157789 — Pandemic: Contagion
+  5. [6.569848] 175095 — Dawn of the Zeds (Third Edition)
+  6. [6.071503] 198928 — Iberia
+  7. [6.071503] 301919 — Pandemic: Hot Zone – North America
+  8. [5.493779] 144826 — Zombie 15'
+  9. [5.493779] 198985 — Day Night Z
+ 10. [5.493779] 205716 — New Angeles
+ 11. [5.493779] 207310 — Infected
+ 12. [5.493779] 228452 — Adamastor
+ 13. [5.493779] 335541 — We Care: A Grizzled Game
+ 14. [5.493779] 415036 — Medical Mysteries: NYC Emergency Room
+ 15. [5.493779] 419293 — Medical Mysteries: Miami Flatline
+ 16. [5.493779] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 17. [5.280150] 230765 — Side Effects
+ 18. [5.280150] 35047 — Black Death v1.01
+ 19. [4.650691] 195162 — Plague Inc.: The Board Game
+ 20. [4.650691] 200057 — Pioneer Days
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.205739] 301919 — Pandemic: Hot Zone – North America
+  2. [0.194639] 207310 — Infected
+  3. [0.178912] 150658 — Pandemic: The Cure
+  4. [0.178381] 161936 — Pandemic Legacy: Season 1
+  5. [0.178018] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  6. [0.174398] 30549 — Pandemic
+  7. [0.170159] 419293 — Medical Mysteries: Miami Flatline
+  8. [0.169988] 230765 — Side Effects
+  9. [0.166524] 157789 — Pandemic: Contagion
+ 10. [0.165439] 335541 — We Care: A Grizzled Game
+ 11. [0.163896] 451578 — Schätz it: Junior
+ 12. [0.163797] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.163631] 300765 — Quiz Club
+ 14. [0.161535] 144826 — Zombie 15'
+ 15. [0.160935] 198928 — Iberia
+ 16. [0.157256] 228452 — Adamastor
+ 17. [0.153983] 35047 — Black Death v1.01
+ 18. [0.143653] 205716 — New Angeles
+ 19. [0.140868] 467257 — Die Crew: Mission Geldanlage
+ 20. [0.138580] 448906 — Osmosis
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [5.456233] 161936 — Pandemic Legacy: Season 1
+  2. [5.090782] 30549 — Pandemic
+  3. [5.047426] 157789 — Pandemic: Contagion
+  4. [4.678732] 150658 — Pandemic: The Cure
+  5. [4.223922] 175095 — Dawn of the Zeds (Third Edition)
+  6. [3.815115] 230765 — Side Effects
+  7. [3.815115] 35047 — Black Death v1.01
+  8. [3.706395] 198928 — Iberia
+  9. [3.706395] 301919 — Pandemic: Hot Zone – North America
+ 10. [3.446421] 144826 — Zombie 15'
+ 11. [3.446421] 198985 — Day Night Z
+ 12. [3.446421] 205716 — New Angeles
+ 13. [3.446421] 207310 — Infected
+ 14. [3.446421] 228452 — Adamastor
+ 15. [3.446421] 335541 — We Care: A Grizzled Game
+ 16. [3.446421] 415036 — Medical Mysteries: NYC Emergency Room
+ 17. [3.446421] 419293 — Medical Mysteries: Miami Flatline
+ 18. [3.446421] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 19. [3.360306] 195162 — Plague Inc.: The Board Game
+ 20. [3.360306] 200057 — Pioneer Days
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.191581] 207310 — Infected
+  2. [0.189333] 301919 — Pandemic: Hot Zone – North America
+  3. [0.188372] 161936 — Pandemic Legacy: Season 1
+  4. [0.181783] 157789 — Pandemic: Contagion
+  5. [0.179628] 150658 — Pandemic: The Cure
+  6. [0.179364] 230765 — Side Effects
+  7. [0.171940] 30549 — Pandemic
+  8. [0.171048] 35047 — Black Death v1.01
+  9. [0.170866] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 10. [0.158253] 175095 — Dawn of the Zeds (Third Edition)
+ 11. [0.156975] 144826 — Zombie 15'
+ 12. [0.156097] 228452 — Adamastor
+ 13. [0.152756] 419293 — Medical Mysteries: Miami Flatline
+ 14. [0.150375] 335541 — We Care: A Grizzled Game
+ 15. [0.143492] 198928 — Iberia
+ 16. [0.132846] 270971 — Era: Medieval Age
+ 17. [0.130318] 195162 — Plague Inc.: The Board Game
+ 18. [0.129908] 200057 — Pioneer Days
+ 19. [0.129805] 205716 — New Angeles
+ 20. [0.122844] 31594 — In the Year of the Dragon
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [2.055766] 161936 — Pandemic Legacy: Season 1
+  2. [2.001871] 144826 — Zombie 15'
+  3. [1.997338] 301919 — Pandemic: Hot Zone – North America
+  4. [1.946263] 30549 — Pandemic
+  5. [1.937953] 230765 — Side Effects
+  6. [1.930673] 175095 — Dawn of the Zeds (Third Edition)
+  7. [1.926801] 419293 — Medical Mysteries: Miami Flatline
+  8. [1.909587] 198928 — Iberia
+  9. [1.901140] 150658 — Pandemic: The Cure
+ 10. [1.897607] 205716 — New Angeles
+ 11. [1.897607] 207310 — Infected
+ 12. [1.897607] 335541 — We Care: A Grizzled Game
+ 13. [1.897607] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 14. [1.886378] 228452 — Adamastor
+ 15. [1.824622] 415036 — Medical Mysteries: NYC Emergency Room
+ 16. [1.771542] 198985 — Day Night Z
+ 17. [1.739189] 157789 — Pandemic: Contagion
+ 18. [1.614961] 35047 — Black Death v1.01
+ 19. [1.464231] 195162 — Plague Inc.: The Board Game
+ 20. [1.453465] 201406 — OrganATTACK!
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.200760] 207310 — Infected
+  2. [0.192802] 301919 — Pandemic: Hot Zone – North America
+  3. [0.181861] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.165024] 228452 — Adamastor
+  5. [0.161223] 335541 — We Care: A Grizzled Game
+  6. [0.161203] 144826 — Zombie 15'
+  7. [0.160765] 419293 — Medical Mysteries: Miami Flatline
+  8. [0.159677] 230765 — Side Effects
+  9. [0.149670] 150658 — Pandemic: The Cure
+ 10. [0.148753] 198928 — Iberia
+ 11. [0.145711] 161936 — Pandemic Legacy: Season 1
+ 12. [0.141464] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.138400] 270971 — Era: Medieval Age
+ 14. [0.138182] 35047 — Black Death v1.01
+ 15. [0.135179] 30549 — Pandemic
+ 16. [0.134617] 205716 — New Angeles
+ 17. [0.132395] 157789 — Pandemic: Contagion
+ 18. [0.130177] 415036 — Medical Mysteries: NYC Emergency Room
+ 19. [0.127759] 31594 — In the Year of the Dragon
+ 20. [0.124150] 42452 — Rattus
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [3.179610] 161936 — Pandemic Legacy: Season 1
+  2. [3.158719] 301919 — Pandemic: Hot Zone – North America
+  3. [3.139302] 144826 — Zombie 15'
+  4. [3.052099] 30549 — Pandemic
+  5. [3.021578] 419293 — Medical Mysteries: Miami Flatline
+  6. [3.013607] 175095 — Dawn of the Zeds (Third Edition)
+  7. [3.011637] 198928 — Iberia
+  8. [2.975797] 205716 — New Angeles
+  9. [2.975797] 207310 — Infected
+ 10. [2.975797] 335541 — We Care: A Grizzled Game
+ 11. [2.975797] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 12. [2.964873] 150658 — Pandemic: The Cure
+ 13. [2.958189] 228452 — Adamastor
+ 14. [2.861343] 415036 — Medical Mysteries: NYC Emergency Room
+ 15. [2.778104] 198985 — Day Night Z
+ 16. [2.680967] 230765 — Side Effects
+ 17. [2.405996] 157789 — Pandemic: Contagion
+ 18. [2.234139] 35047 — Black Death v1.01
+ 19. [2.025619] 195162 — Plague Inc.: The Board Game
+ 20. [2.010725] 201406 — OrganATTACK!
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.203625] 207310 — Infected
+  2. [0.203580] 301919 — Pandemic: Hot Zone – North America
+  3. [0.187807] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.176944] 419293 — Medical Mysteries: Miami Flatline
+  5. [0.175210] 335541 — We Care: A Grizzled Game
+  6. [0.166581] 228452 — Adamastor
+  7. [0.165380] 144826 — Zombie 15'
+  8. [0.160456] 198928 — Iberia
+  9. [0.156857] 300765 — Quiz Club
+ 10. [0.154814] 150658 — Pandemic: The Cure
+ 11. [0.153317] 230765 — Side Effects
+ 12. [0.148652] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.148420] 205716 — New Angeles
+ 14. [0.145193] 161936 — Pandemic Legacy: Season 1
+ 15. [0.142654] 451578 — Schätz it: Junior
+ 16. [0.138624] 30549 — Pandemic
+ 17. [0.135576] 415036 — Medical Mysteries: NYC Emergency Room
+ 18. [0.132859] 467257 — Die Crew: Mission Geldanlage
+ 19. [0.126254] 35047 — Black Death v1.01
+ 20. [0.125646] 268252 — Colorful
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [2.026182] 161936 — Pandemic Legacy: Season 1
+  2. [1.969383] 144826 — Zombie 15'
+  3. [1.962657] 301919 — Pandemic: Hot Zone – North America
+  4. [1.937103] 230765 — Side Effects
+  5. [1.914678] 30549 — Pandemic
+  6. [1.900541] 175095 — Dawn of the Zeds (Third Edition)
+  7. [1.895531] 419293 — Medical Mysteries: Miami Flatline
+  8. [1.877140] 198928 — Iberia
+  9. [1.871694] 150658 — Pandemic: The Cure
+ 10. [1.866811] 205716 — New Angeles
+ 11. [1.866811] 207310 — Infected
+ 12. [1.866811] 335541 — We Care: A Grizzled Game
+ 13. [1.866811] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 14. [1.855765] 228452 — Adamastor
+ 15. [1.795011] 415036 — Medical Mysteries: NYC Emergency Room
+ 16. [1.742792] 198985 — Day Night Z
+ 17. [1.738426] 157789 — Pandemic: Contagion
+ 18. [1.614253] 35047 — Black Death v1.01
+ 19. [1.463589] 195162 — Plague Inc.: The Board Game
+ 20. [1.452827] 201406 — OrganATTACK!
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.199441] 207310 — Infected
+  2. [0.190988] 301919 — Pandemic: Hot Zone – North America
+  3. [0.180670] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.164167] 228452 — Adamastor
+  5. [0.160927] 230765 — Side Effects
+  6. [0.160159] 144826 — Zombie 15'
+  7. [0.159427] 335541 — We Care: A Grizzled Game
+  8. [0.158946] 419293 — Medical Mysteries: Miami Flatline
+  9. [0.148850] 150658 — Pandemic: The Cure
+ 10. [0.147330] 198928 — Iberia
+ 11. [0.145182] 161936 — Pandemic Legacy: Season 1
+ 12. [0.140418] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.139986] 270971 — Era: Medieval Age
+ 14. [0.139422] 35047 — Black Death v1.01
+ 15. [0.134269] 30549 — Pandemic
+ 16. [0.133494] 157789 — Pandemic: Contagion
+ 17. [0.133135] 205716 — New Angeles
+ 18. [0.129377] 31594 — In the Year of the Dragon
+ 19. [0.129059] 415036 — Medical Mysteries: NYC Emergency Room
+ 20. [0.125277] 42452 — Rattus
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [3.503274] 144826 — Zombie 15'
+  2. [3.503274] 150658 — Pandemic: The Cure
+  3. [3.503274] 161936 — Pandemic Legacy: Season 1
+  4. [3.503274] 175095 — Dawn of the Zeds (Third Edition)
+  5. [3.503274] 198928 — Iberia
+  6. [3.503274] 198985 — Day Night Z
+  7. [3.503274] 205716 — New Angeles
+  8. [3.503274] 207310 — Infected
+  9. [3.503274] 228452 — Adamastor
+ 10. [3.503274] 301919 — Pandemic: Hot Zone – North America
+ 11. [3.503274] 30549 — Pandemic
+ 12. [3.503274] 335541 — We Care: A Grizzled Game
+ 13. [3.503274] 415036 — Medical Mysteries: NYC Emergency Room
+ 14. [3.503274] 419293 — Medical Mysteries: Miami Flatline
+ 15. [3.503274] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 16. [2.583938] 12692 — Gloom
+ 17. [2.583938] 131904 — Heart of Crown
+ 18. [2.583938] 156266 — Apex Theropod Deck-Building Game
+ 19. [2.583938] 157789 — Pandemic: Contagion
+ 20. [2.583938] 159059 — The King's Abbey
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.206071] 207310 — Infected
+  2. [0.200647] 301919 — Pandemic: Hot Zone – North America
+  3. [0.185705] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.168100] 419293 — Medical Mysteries: Miami Flatline
+  5. [0.167830] 228452 — Adamastor
+  6. [0.165138] 335541 — We Care: A Grizzled Game
+  7. [0.164398] 144826 — Zombie 15'
+  8. [0.150052] 198928 — Iberia
+  9. [0.144240] 150658 — Pandemic: The Cure
+ 10. [0.142470] 270971 — Era: Medieval Age
+ 11. [0.137540] 175095 — Dawn of the Zeds (Third Edition)
+ 12. [0.136492] 205716 — New Angeles
+ 13. [0.134849] 415036 — Medical Mysteries: NYC Emergency Room
+ 14. [0.130933] 161936 — Pandemic Legacy: Season 1
+ 15. [0.130297] 230765 — Side Effects
+ 16. [0.129531] 31594 — In the Year of the Dragon
+ 17. [0.127978] 30549 — Pandemic
+ 18. [0.125892] 325628 — Страдающее средневековье (Medieval Suffering)
+ 19. [0.125409] 42452 — Rattus
+ 20. [0.123857] 214000 — In the Year of the Dragon: 10th Anniversary
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [5.493779] 144826 — Zombie 15'
+  2. [5.493779] 150658 — Pandemic: The Cure
+  3. [5.493779] 161936 — Pandemic Legacy: Season 1
+  4. [5.493779] 175095 — Dawn of the Zeds (Third Edition)
+  5. [5.493779] 198928 — Iberia
+  6. [5.493779] 198985 — Day Night Z
+  7. [5.493779] 205716 — New Angeles
+  8. [5.493779] 207310 — Infected
+  9. [5.493779] 228452 — Adamastor
+ 10. [5.493779] 301919 — Pandemic: Hot Zone – North America
+ 11. [5.493779] 30549 — Pandemic
+ 12. [5.493779] 335541 — We Care: A Grizzled Game
+ 13. [5.493779] 415036 — Medical Mysteries: NYC Emergency Room
+ 14. [5.493779] 419293 — Medical Mysteries: Miami Flatline
+ 15. [5.493779] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 16. [3.574622] 12692 — Gloom
+ 17. [3.574622] 131904 — Heart of Crown
+ 18. [3.574622] 156266 — Apex Theropod Deck-Building Game
+ 19. [3.574622] 157789 — Pandemic: Contagion
+ 20. [3.574622] 159059 — The King's Abbey
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.209596] 207310 — Infected
+  2. [0.209537] 301919 — Pandemic: Hot Zone – North America
+  3. [0.192296] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.184649] 419293 — Medical Mysteries: Miami Flatline
+  5. [0.179603] 335541 — We Care: A Grizzled Game
+  6. [0.170387] 228452 — Adamastor
+  7. [0.169274] 144826 — Zombie 15'
+  8. [0.160626] 198928 — Iberia
+  9. [0.151055] 205716 — New Angeles
+ 10. [0.150606] 150658 — Pandemic: The Cure
+ 11. [0.145392] 175095 — Dawn of the Zeds (Third Edition)
+ 12. [0.140482] 415036 — Medical Mysteries: NYC Emergency Room
+ 13. [0.134874] 445432 — Escape Room: The Game
+ 14. [0.133058] 161936 — Pandemic Legacy: Season 1
+ 15. [0.132120] 30549 — Pandemic
+ 16. [0.130048] 237114 — Cthulhu: The Horror in Dunwich
+ 17. [0.129636] 241611 — We Are the Word
+ 18. [0.127524] 270971 — Era: Medieval Age
+ 19. [0.127495] 291440 — Rory's Story Cubes: Astro
+ 20. [0.126382] 357956 — The Wizard of Oz Adventure Book Game
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [3.446421] 144826 — Zombie 15'
+  2. [3.446421] 150658 — Pandemic: The Cure
+  3. [3.446421] 161936 — Pandemic Legacy: Season 1
+  4. [3.446421] 175095 — Dawn of the Zeds (Third Edition)
+  5. [3.446421] 198928 — Iberia
+  6. [3.446421] 198985 — Day Night Z
+  7. [3.446421] 205716 — New Angeles
+  8. [3.446421] 207310 — Infected
+  9. [3.446421] 228452 — Adamastor
+ 10. [3.446421] 301919 — Pandemic: Hot Zone – North America
+ 11. [3.446421] 30549 — Pandemic
+ 12. [3.446421] 335541 — We Care: A Grizzled Game
+ 13. [3.446421] 415036 — Medical Mysteries: NYC Emergency Room
+ 14. [3.446421] 419293 — Medical Mysteries: Miami Flatline
+ 15. [3.446421] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 16. [2.582804] 12692 — Gloom
+ 17. [2.582804] 131904 — Heart of Crown
+ 18. [2.582804] 156266 — Apex Theropod Deck-Building Game
+ 19. [2.582804] 157789 — Pandemic: Contagion
+ 20. [2.582804] 159059 — The King's Abbey
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.204730] 207310 — Infected
+  2. [0.199117] 301919 — Pandemic: Hot Zone – North America
+  3. [0.184469] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  4. [0.166859] 228452 — Adamastor
+  5. [0.166252] 419293 — Medical Mysteries: Miami Flatline
+  6. [0.163322] 144826 — Zombie 15'
+  7. [0.163297] 335541 — We Care: A Grizzled Game
+  8. [0.148750] 198928 — Iberia
+  9. [0.144027] 270971 — Era: Medieval Age
+ 10. [0.143292] 150658 — Pandemic: The Cure
+ 11. [0.136425] 175095 — Dawn of the Zeds (Third Edition)
+ 12. [0.134959] 205716 — New Angeles
+ 13. [0.133709] 415036 — Medical Mysteries: NYC Emergency Room
+ 14. [0.131275] 230765 — Side Effects
+ 15. [0.131114] 31594 — In the Year of the Dragon
+ 16. [0.130136] 161936 — Pandemic Legacy: Season 1
+ 17. [0.127064] 325628 — Страдающее средневековье (Medieval Suffering)
+ 18. [0.127023] 30549 — Pandemic
+ 19. [0.126553] 42452 — Rattus
+ 20. [0.125461] 214000 — In the Year of the Dragon: 10th Anniversary
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [4.216419] 161936 — Pandemic Legacy: Season 1
+  2. [3.964161] 30549 — Pandemic
+  3. [3.952210] 157789 — Pandemic: Contagion
+  4. [3.766287] 150658 — Pandemic: The Cure
+  5. [3.748951] 175095 — Dawn of the Zeds (Third Edition)
+  6. [3.303863] 198928 — Iberia
+  7. [3.264088] 35047 — Black Death v1.01
+  8. [3.230066] 301919 — Pandemic: Hot Zone – North America
+  9. [3.184631] 230765 — Side Effects
+ 10. [3.183981] 144826 — Zombie 15'
+ 11. [3.078628] 419293 — Medical Mysteries: Miami Flatline
+ 12. [3.023712] 205716 — New Angeles
+ 13. [3.019291] 335541 — We Care: A Grizzled Game
+ 14. [2.978744] 207310 — Infected
+ 15. [2.957881] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 16. [2.907779] 228452 — Adamastor
+ 17. [2.828590] 195162 — Plague Inc.: The Board Game
+ 18. [2.692349] 200057 — Pioneer Days
+ 19. [2.688450] 415036 — Medical Mysteries: NYC Emergency Room
+ 20. [2.572330] 198985 — Day Night Z
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.192798] 207310 — Infected
+  2. [0.191599] 301919 — Pandemic: Hot Zone – North America
+  3. [0.187898] 161936 — Pandemic Legacy: Season 1
+  4. [0.180137] 157789 — Pandemic: Contagion
+  5. [0.179734] 150658 — Pandemic: The Cure
+  6. [0.177921] 230765 — Side Effects
+  7. [0.172795] 30549 — Pandemic
+  8. [0.171999] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  9. [0.169469] 35047 — Black Death v1.01
+ 10. [0.159008] 175095 — Dawn of the Zeds (Third Edition)
+ 11. [0.157960] 144826 — Zombie 15'
+ 12. [0.156743] 228452 — Adamastor
+ 13. [0.154530] 419293 — Medical Mysteries: Miami Flatline
+ 14. [0.152060] 335541 — We Care: A Grizzled Game
+ 15. [0.145289] 198928 — Iberia
+ 16. [0.131225] 270971 — Era: Medieval Age
+ 17. [0.131174] 205716 — New Angeles
+ 18. [0.129166] 195162 — Plague Inc.: The Board Game
+ 19. [0.128723] 200057 — Pioneer Days
+ 20. [0.123912] 451578 — Schätz it: Junior
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [6.328010] 161936 — Pandemic Legacy: Season 1
+  2. [6.216535] 30549 — Pandemic
+  3. [5.753180] 175095 — Dawn of the Zeds (Third Edition)
+  4. [5.725071] 150658 — Pandemic: The Cure
+  5. [5.467492] 157789 — Pandemic: Contagion
+  6. [5.306692] 198928 — Iberia
+  7. [5.188158] 301919 — Pandemic: Hot Zone – North America
+  8. [4.993069] 144826 — Zombie 15'
+  9. [4.827856] 419293 — Medical Mysteries: Miami Flatline
+ 10. [4.741737] 205716 — New Angeles
+ 11. [4.734804] 335541 — We Care: A Grizzled Game
+ 12. [4.671218] 207310 — Infected
+ 13. [4.638503] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 14. [4.559933] 228452 — Adamastor
+ 15. [4.515543] 35047 — Black Death v1.01
+ 16. [4.405622] 230765 — Side Effects
+ 17. [4.215984] 415036 — Medical Mysteries: NYC Emergency Room
+ 18. [4.033888] 198985 — Day Night Z
+ 19. [3.913074] 195162 — Plague Inc.: The Board Game
+ 20. [3.724599] 200057 — Pioneer Days
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.205739] 301919 — Pandemic: Hot Zone – North America
+  2. [0.194639] 207310 — Infected
+  3. [0.178912] 150658 — Pandemic: The Cure
+  4. [0.178381] 161936 — Pandemic Legacy: Season 1
+  5. [0.178018] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+  6. [0.174398] 30549 — Pandemic
+  7. [0.170159] 419293 — Medical Mysteries: Miami Flatline
+  8. [0.169988] 230765 — Side Effects
+  9. [0.166524] 157789 — Pandemic: Contagion
+ 10. [0.165439] 335541 — We Care: A Grizzled Game
+ 11. [0.163896] 451578 — Schätz it: Junior
+ 12. [0.163797] 175095 — Dawn of the Zeds (Third Edition)
+ 13. [0.163631] 300765 — Quiz Club
+ 14. [0.161535] 144826 — Zombie 15'
+ 15. [0.160935] 198928 — Iberia
+ 16. [0.157256] 228452 — Adamastor
+ 17. [0.153983] 35047 — Black Death v1.01
+ 18. [0.143653] 205716 — New Angeles
+ 19. [0.140868] 467257 — Die Crew: Mission Geldanlage
+ 20. [0.138580] 448906 — Osmosis
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [4.172270] 161936 — Pandemic Legacy: Season 1
+  2. [3.950476] 157789 — Pandemic: Contagion
+  3. [3.899828] 30549 — Pandemic
+  4. [3.720645] 150658 — Pandemic: The Cure
+  5. [3.698866] 175095 — Dawn of the Zeds (Third Edition)
+  6. [3.262656] 35047 — Black Death v1.01
+  7. [3.239511] 198928 — Iberia
+  8. [3.183234] 230765 — Side Effects
+  9. [3.167151] 301919 — Pandemic: Hot Zone – North America
+ 10. [3.132310] 144826 — Zombie 15'
+ 11. [3.028666] 419293 — Medical Mysteries: Miami Flatline
+ 12. [2.974641] 205716 — New Angeles
+ 13. [2.970292] 335541 — We Care: A Grizzled Game
+ 14. [2.930403] 207310 — Infected
+ 15. [2.909879] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 16. [2.860590] 228452 — Adamastor
+ 17. [2.827349] 195162 — Plague Inc.: The Board Game
+ 18. [2.691168] 200057 — Pioneer Days
+ 19. [2.644820] 415036 — Medical Mysteries: NYC Emergency Room
+ 20. [2.530585] 198985 — Day Night Z
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.191581] 207310 — Infected
+  2. [0.189333] 301919 — Pandemic: Hot Zone – North America
+  3. [0.188372] 161936 — Pandemic Legacy: Season 1
+  4. [0.181783] 157789 — Pandemic: Contagion
+  5. [0.179628] 150658 — Pandemic: The Cure
+  6. [0.179364] 230765 — Side Effects
+  7. [0.171940] 30549 — Pandemic
+  8. [0.171048] 35047 — Black Death v1.01
+  9. [0.170866] 420863 — Warhammer 40,000: Darktide – The Miniatures Game
+ 10. [0.158253] 175095 — Dawn of the Zeds (Third Edition)
+ 11. [0.156975] 144826 — Zombie 15'
+ 12. [0.156097] 228452 — Adamastor
+ 13. [0.152756] 419293 — Medical Mysteries: Miami Flatline
+ 14. [0.150375] 335541 — We Care: A Grizzled Game
+ 15. [0.143492] 198928 — Iberia
+ 16. [0.132846] 270971 — Era: Medieval Age
+ 17. [0.130318] 195162 — Plague Inc.: The Board Game
+ 18. [0.129908] 200057 — Pioneer Days
+ 19. [0.129805] 205716 — New Angeles
+ 20. [0.122844] 31594 — In the Year of the Dragon
+
+Report saved to: data/experiment_results/formal_evaluation/cooperative_disease_20261121_024032_461323.json

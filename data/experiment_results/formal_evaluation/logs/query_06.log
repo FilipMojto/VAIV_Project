@@ -1,0 +1,688 @@
+
+Query: civilization development
+Processed terms: {'civilization': 1, 'development': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 850
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 0.2674 seconds
+Document enrichment: 2.4226 seconds
+Complete ranking stage: 24.4303 seconds
+Total experiment: 24.7152 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_natural__idf_smoothed__norm_none: 0.6063 seconds (850 documents)
+tf_logarithmic__idf_classic__norm_none: 0.6098 seconds (850 documents)
+tf_logarithmic__idf_smoothed__norm_none: 0.6221 seconds (850 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 0.6235 seconds (850 documents)
+tf_natural__idf_classic__norm_euclidean: 0.6236 seconds (850 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 0.8277 seconds (850 documents)
+tf_maximum__idf_probabilistic__norm_none: 0.8065 seconds (850 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 0.8045 seconds (850 documents)
+tf_maximum__idf_classic__norm_euclidean: 0.7995 seconds (850 documents)
+tf_maximum__idf_classic__norm_none: 0.7914 seconds (850 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [37.797392] 77130 — Sid Meier's Civilization: The Board Game
+  2. [29.211802] 31745 — Utopia
+  3. [26.026083] 184424 — Mega Civilization
+  4. [19.654644] 3633 — Sid Meier's Civilization: The Boardgame
+  5. [18.142748] 233247 — Civilization: A New Dawn
+  6. [18.142748] 329551 — Mosaic: A Story of Civilization
+  7. [15.442813] 71 — Civilization
+  8. [15.118957] 264647 — Age of Civilization
+  9. [13.930917] 267304 — Mega Empires: The West
+ 10. [13.607061] 143347 — Civilization Central America
+ 11. [13.607061] 210663 — Tribes: Early Civilization
+ 12. [12.257094] 385680 — Path of Civilization
+ 13. [12.095165] 115944 — another damn Civilization game
+ 14. [12.095165] 352596 — Ancient Realm
+ 15. [12.095165] 462479 — Timespan
+ 16. [10.907126] 334537 — Altay: Dawn of Civilization
+ 17. [10.745198] 157096 — Historia
+ 18. [10.745198] 30658 — Rise of Empires
+ 19. [10.583270] 131240 — Civilization: The New World
+ 20. [10.583270] 182028 — Through the Ages: A New Story of Civilization
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.588620] 264647 — Age of Civilization
+  2. [0.531390] 131240 — Civilization: The New World
+  3. [0.491803] 77130 — Sid Meier's Civilization: The Board Game
+  4. [0.480296] 385680 — Path of Civilization
+  5. [0.466719] 210663 — Tribes: Early Civilization
+  6. [0.447027] 60 — Vinci
+  7. [0.437588] 115944 — another damn Civilization game
+  8. [0.430354] 71 — Civilization
+  9. [0.428032] 3633 — Sid Meier's Civilization: The Boardgame
+ 10. [0.416919] 143347 — Civilization Central America
+ 11. [0.398388] 248125 — Monumental
+ 12. [0.388150] 329551 — Mosaic: A Story of Civilization
+ 13. [0.380624] 157096 — Historia
+ 14. [0.374002] 3870 — 7 Ages
+ 15. [0.370348] 352596 — Ancient Realm
+ 16. [0.368489] 233247 — Civilization: A New Dawn
+ 17. [0.353863] 462479 — Timespan
+ 18. [0.346769] 420517 — Monumental Duel: Exploration
+ 19. [0.333411] 249106 — SPQF
+ 20. [0.329497] 184424 — Mega Civilization
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [62.778030] 77130 — Sid Meier's Civilization: The Board Game
+  2. [48.196006] 31745 — Utopia
+  3. [43.012196] 184424 — Mega Civilization
+  4. [32.644576] 3633 — Sid Meier's Civilization: The Boardgame
+  5. [30.133454] 233247 — Civilization: A New Dawn
+  6. [30.133454] 329551 — Mosaic: A Story of Civilization
+  7. [25.434347] 71 — Civilization
+  8. [25.111212] 264647 — Age of Civilization
+  9. [22.923226] 267304 — Mega Empires: The West
+ 10. [22.600091] 143347 — Civilization Central America
+ 11. [22.600091] 210663 — Tribes: Early Civilization
+ 12. [20.250537] 385680 — Path of Civilization
+ 13. [20.088970] 115944 — another damn Civilization game
+ 14. [20.088970] 352596 — Ancient Realm
+ 15. [20.088970] 462479 — Timespan
+ 16. [17.900984] 334537 — Altay: Dawn of Civilization
+ 17. [17.739416] 157096 — Historia
+ 18. [17.739416] 30658 — Rise of Empires
+ 19. [17.577848] 131240 — Civilization: The New World
+ 20. [17.577848] 182028 — Through the Ages: A New Story of Civilization
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.580750] 264647 — Age of Civilization
+  2. [0.499112] 77130 — Sid Meier's Civilization: The Board Game
+  3. [0.490693] 131240 — Civilization: The New World
+  4. [0.465998] 3633 — Sid Meier's Civilization: The Boardgame
+  5. [0.443868] 143347 — Civilization Central America
+  6. [0.439375] 210663 — Tribes: Early Civilization
+  7. [0.420455] 60 — Vinci
+  8. [0.417240] 329551 — Mosaic: A Story of Civilization
+  9. [0.412949] 385680 — Path of Civilization
+ 10. [0.408778] 233247 — Civilization: A New Dawn
+ 11. [0.402886] 71 — Civilization
+ 12. [0.382914] 115944 — another damn Civilization game
+ 13. [0.369974] 157096 — Historia
+ 14. [0.362560] 249106 — SPQF
+ 15. [0.340751] 352596 — Ancient Realm
+ 16. [0.328963] 248125 — Monumental
+ 17. [0.327637] 420517 — Monumental Duel: Exploration
+ 18. [0.323453] 3870 — 7 Ages
+ 19. [0.317707] 400817 — Epochs: Course of Cultures
+ 20. [0.310683] 462479 — Timespan
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [37.458081] 77130 — Sid Meier's Civilization: The Board Game
+  2. [28.966736] 31745 — Utopia
+  3. [25.803891] 184424 — Mega Civilization
+  4. [19.478202] 3633 — Sid Meier's Civilization: The Boardgame
+  5. [17.979879] 233247 — Civilization: A New Dawn
+  6. [17.979879] 329551 — Mosaic: A Story of Civilization
+  7. [15.315629] 71 — Civilization
+  8. [14.983232] 264647 — Age of Civilization
+  9. [13.817305] 267304 — Mega Empires: The West
+ 10. [13.484909] 143347 — Civilization Central America
+ 11. [13.484909] 210663 — Tribes: Early Civilization
+ 12. [12.152784] 385680 — Path of Civilization
+ 13. [11.986586] 115944 — another damn Civilization game
+ 14. [11.986586] 352596 — Ancient Realm
+ 15. [11.986586] 462479 — Timespan
+ 16. [10.820659] 334537 — Altay: Dawn of Civilization
+ 17. [10.654461] 157096 — Historia
+ 18. [10.654461] 30658 — Rise of Empires
+ 19. [10.488263] 131240 — Civilization: The New World
+ 20. [10.488263] 182028 — Through the Ages: A New Story of Civilization
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.590984] 264647 — Age of Civilization
+  2. [0.541833] 131240 — Civilization: The New World
+  3. [0.492592] 77130 — Sid Meier's Civilization: The Board Game
+  4. [0.487920] 385680 — Path of Civilization
+  5. [0.468662] 210663 — Tribes: Early Civilization
+  6. [0.450698] 60 — Vinci
+  7. [0.443097] 115944 — another damn Civilization game
+  8. [0.432433] 71 — Civilization
+  9. [0.426595] 3633 — Sid Meier's Civilization: The Boardgame
+ 10. [0.416181] 143347 — Civilization Central America
+ 11. [0.409887] 248125 — Monumental
+ 12. [0.387716] 329551 — Mosaic: A Story of Civilization
+ 13. [0.382575] 157096 — Historia
+ 14. [0.380754] 3870 — 7 Ages
+ 15. [0.374590] 352596 — Ancient Realm
+ 16. [0.367887] 233247 — Civilization: A New Dawn
+ 17. [0.356863] 462479 — Timespan
+ 18. [0.350922] 420517 — Monumental Duel: Exploration
+ 19. [0.334035] 249106 — SPQF
+ 20. [0.333420] 184424 — Mega Civilization
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [5.804840] 31745 — Utopia
+  2. [5.467718] 184424 — Mega Civilization
+  3. [5.054969] 71 — Civilization
+  4. [4.967291] 267304 — Mega Empires: The West
+  5. [4.746360] 334537 — Altay: Dawn of Civilization
+  6. [4.463420] 385680 — Path of Civilization
+  7. [4.410948] 176334 — Guns &amp; Steel
+  8. [4.410948] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [4.362203] 157096 — Historia
+ 10. [4.362203] 30658 — Rise of Empires
+ 11. [4.242489] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [4.144717] 197269 — Guns &amp; Steel: Renaissance
+ 13. [4.144717] 28143 — Race for the Galaxy
+ 14. [4.144717] 421310 — Beyond the Horizon
+ 15. [4.144717] 92319 — Olympos
+ 16. [4.095971] 111341 — The Great Zimbabwe
+ 17. [4.095971] 25420 — Ur
+ 18. [4.095971] 299659 — Clash of Cultures: Monumental Edition
+ 19. [4.095971] 400817 — Epochs: Course of Cultures
+ 20. [3.984337] 6778 — The Settlers of Zarahemla
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.247549] 420523 — Monumental Duel: Trade
+  2. [0.239074] 421310 — Beyond the Horizon
+  3. [0.232350] 197269 — Guns &amp; Steel: Renaissance
+  4. [0.222735] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  5. [0.217571] 157096 — Historia
+  6. [0.217484] 176334 — Guns &amp; Steel
+  7. [0.215863] 250754 — Trade on the Tigris
+  8. [0.211134] 385680 — Path of Civilization
+  9. [0.203272] 400817 — Epochs: Course of Cultures
+ 10. [0.198826] 24511 — Simply Catan
+ 11. [0.197799] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.194456] 154182 — Helios
+ 13. [0.191752] 131240 — Civilization: The New World
+ 14. [0.184329] 152959 — The Settlers of Catan
+ 15. [0.177374] 31745 — Utopia
+ 16. [0.176436] 115944 — another damn Civilization game
+ 17. [0.175716] 334537 — Altay: Dawn of Civilization
+ 18. [0.175670] 272756 — Tides of Time: Demo Deck
+ 19. [0.174430] 420517 — Monumental Duel: Exploration
+ 20. [0.173646] 167590 — New Earth
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [9.482698] 31745 — Utopia
+  2. [8.941677] 184424 — Mega Civilization
+  3. [8.256138] 71 — Civilization
+  4. [8.110513] 267304 — Mega Empires: The West
+  5. [7.743568] 334537 — Altay: Dawn of Civilization
+  6. [7.305954] 385680 — Path of Civilization
+  7. [7.186479] 176334 — Guns &amp; Steel
+  8. [7.186479] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [7.137842] 157096 — Historia
+ 10. [7.137842] 30658 — Rise of Empires
+ 11. [6.939008] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [6.744292] 197269 — Guns &amp; Steel: Renaissance
+ 13. [6.744292] 28143 — Race for the Galaxy
+ 14. [6.744292] 421310 — Beyond the Horizon
+ 15. [6.744292] 92319 — Olympos
+ 16. [6.695656] 111341 — The Great Zimbabwe
+ 17. [6.695656] 25420 — Ur
+ 18. [6.695656] 299659 — Clash of Cultures: Monumental Edition
+ 19. [6.695656] 400817 — Epochs: Course of Cultures
+ 20. [6.459007] 6778 — The Settlers of Zarahemla
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.254355] 421310 — Beyond the Horizon
+  2. [0.253138] 420523 — Monumental Duel: Trade
+  3. [0.238402] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  4. [0.232216] 197269 — Guns &amp; Steel: Renaissance
+  5. [0.225706] 157096 — Historia
+  6. [0.225364] 250754 — Trade on the Tigris
+  7. [0.222279] 176334 — Guns &amp; Steel
+  8. [0.222235] 385680 — Path of Civilization
+  9. [0.220376] 400817 — Epochs: Course of Cultures
+ 10. [0.209061] 299659 — Clash of Cultures: Monumental Edition
+ 11. [0.206140] 154182 — Helios
+ 12. [0.202490] 24511 — Simply Catan
+ 13. [0.200999] 131240 — Civilization: The New World
+ 14. [0.193966] 152959 — The Settlers of Catan
+ 15. [0.188067] 25420 — Ur
+ 16. [0.186603] 334537 — Altay: Dawn of Civilization
+ 17. [0.186104] 71 — Civilization
+ 18. [0.185892] 217576 — Hellenica: Story of Greece
+ 19. [0.184523] 31745 — Utopia
+ 20. [0.184270] 40 — Borderlands
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [5.761184] 31745 — Utopia
+  2. [5.426080] 184424 — Mega Civilization
+  3. [5.017036] 71 — Civilization
+  4. [4.930145] 267304 — Mega Empires: The West
+  5. [4.711198] 334537 — Altay: Dawn of Civilization
+  6. [4.429075] 385680 — Path of Civilization
+  7. [4.378797] 176334 — Guns &amp; Steel
+  8. [4.378797] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [4.328767] 157096 — Historia
+ 10. [4.328767] 30658 — Rise of Empires
+ 11. [4.210128] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [4.114956] 197269 — Guns &amp; Steel: Renaissance
+ 13. [4.114956] 28143 — Race for the Galaxy
+ 14. [4.114956] 421310 — Beyond the Horizon
+ 15. [4.114956] 92319 — Olympos
+ 16. [4.064925] 111341 — The Great Zimbabwe
+ 17. [4.064925] 25420 — Ur
+ 18. [4.064925] 299659 — Clash of Cultures: Monumental Edition
+ 19. [4.064925] 400817 — Epochs: Course of Cultures
+ 20. [3.957023] 6778 — The Settlers of Zarahemla
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.248804] 420523 — Monumental Duel: Trade
+  2. [0.239773] 421310 — Beyond the Horizon
+  3. [0.234272] 197269 — Guns &amp; Steel: Renaissance
+  4. [0.223212] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  5. [0.218853] 176334 — Guns &amp; Steel
+  6. [0.218436] 157096 — Historia
+  7. [0.216820] 250754 — Trade on the Tigris
+  8. [0.211923] 385680 — Path of Civilization
+  9. [0.203609] 400817 — Epochs: Course of Cultures
+ 10. [0.200010] 24511 — Simply Catan
+ 11. [0.198237] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.195069] 154182 — Helios
+ 13. [0.192787] 131240 — Civilization: The New World
+ 14. [0.184677] 152959 — The Settlers of Catan
+ 15. [0.178196] 31745 — Utopia
+ 16. [0.178188] 272756 — Tides of Time: Demo Deck
+ 17. [0.177829] 115944 — another damn Civilization game
+ 18. [0.176217] 334537 — Altay: Dawn of Civilization
+ 19. [0.176028] 420517 — Monumental Duel: Exploration
+ 20. [0.174177] 167590 — New Earth
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [2.144389] 400817 — Epochs: Course of Cultures
+  2. [2.040576] 157096 — Historia
+  3. [2.030823] 176334 — Guns &amp; Steel
+  4. [2.021827] 299659 — Clash of Cultures: Monumental Edition
+  5. [1.980954] 217576 — Hellenica: Story of Greece
+  6. [1.980954] 420523 — Monumental Duel: Trade
+  7. [1.978930] 71 — Civilization
+  8. [1.953363] 385680 — Path of Civilization
+  9. [1.911432] 197269 — Guns &amp; Steel: Renaissance
+ 10. [1.911432] 29256 — Origins: How We Became Human
+ 11. [1.900637] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [1.879889] 334537 — Altay: Dawn of Civilization
+ 13. [1.858336] 146115 — StarForce Trilogy
+ 14. [1.858336] 421310 — Beyond the Horizon
+ 15. [1.855638] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 16. [1.826451] 30658 — Rise of Empires
+ 17. [1.820411] 40 — Borderlands
+ 18. [1.820411] 92319 — Olympos
+ 19. [1.819960] 25420 — Ur
+ 20. [1.813748] 167590 — New Earth
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.232599] 420523 — Monumental Duel: Trade
+  2. [0.204567] 24511 — Simply Catan
+  3. [0.203854] 421310 — Beyond the Horizon
+  4. [0.203568] 250754 — Trade on the Tigris
+  5. [0.202438] 197269 — Guns &amp; Steel: Renaissance
+  6. [0.198544] 154182 — Helios
+  7. [0.197057] 157096 — Historia
+  8. [0.190098] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [0.189421] 400817 — Epochs: Course of Cultures
+ 10. [0.185314] 299659 — Clash of Cultures: Monumental Edition
+ 11. [0.184833] 176334 — Guns &amp; Steel
+ 12. [0.178845] 385680 — Path of Civilization
+ 13. [0.177227] 194097 — Catan: Big Game Event Kit
+ 14. [0.176288] 272756 — Tides of Time: Demo Deck
+ 15. [0.172591] 131240 — Civilization: The New World
+ 16. [0.172000] 152959 — The Settlers of Catan
+ 17. [0.170342] 40 — Borderlands
+ 18. [0.166157] 255507 — Orbis
+ 19. [0.165650] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 20. [0.164896] 207330 — Hellas
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [3.500275] 400817 — Epochs: Course of Cultures
+  2. [3.331047] 157096 — Historia
+  3. [3.307391] 176334 — Guns &amp; Steel
+  4. [3.298415] 299659 — Clash of Cultures: Monumental Edition
+  5. [3.229783] 217576 — Hellenica: Story of Greece
+  6. [3.229783] 420523 — Monumental Duel: Trade
+  7. [3.227764] 71 — Civilization
+  8. [3.187509] 385680 — Path of Civilization
+  9. [3.110286] 197269 — Guns &amp; Steel: Renaissance
+ 10. [3.110286] 29256 — Origins: How We Became Human
+ 11. [3.099515] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [3.062984] 334537 — Altay: Dawn of Civilization
+ 13. [3.023889] 146115 — StarForce Trilogy
+ 14. [3.023889] 421310 — Beyond the Horizon
+ 15. [3.021196] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 16. [2.977544] 30658 — Rise of Empires
+ 17. [2.965940] 25420 — Ur
+ 18. [2.962177] 40 — Borderlands
+ 19. [2.962177] 92319 — Olympos
+ 20. [2.949019] 167590 — New Earth
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.237336] 420523 — Monumental Duel: Trade
+  2. [0.218736] 421310 — Beyond the Horizon
+  3. [0.213277] 250754 — Trade on the Tigris
+  4. [0.211091] 154182 — Helios
+  5. [0.208679] 24511 — Simply Catan
+  6. [0.205658] 157096 — Historia
+  7. [0.205653] 400817 — Epochs: Course of Cultures
+  8. [0.204534] 197269 — Guns &amp; Steel: Renaissance
+  9. [0.202835] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 10. [0.196861] 299659 — Clash of Cultures: Monumental Edition
+ 11. [0.191426] 40 — Borderlands
+ 12. [0.190947] 176334 — Guns &amp; Steel
+ 13. [0.190519] 385680 — Path of Civilization
+ 14. [0.182524] 131240 — Civilization: The New World
+ 15. [0.182367] 152959 — The Settlers of Catan
+ 16. [0.181803] 29256 — Origins: How We Became Human
+ 17. [0.180334] 194097 — Catan: Big Game Event Kit
+ 18. [0.176293] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 19. [0.175526] 255507 — Orbis
+ 20. [0.174050] 146115 — StarForce Trilogy
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [2.128409] 400817 — Epochs: Course of Cultures
+  2. [2.025358] 157096 — Historia
+  3. [2.016090] 176334 — Guns &amp; Steel
+  4. [2.006856] 299659 — Clash of Cultures: Monumental Edition
+  5. [1.966390] 217576 — Hellenica: Story of Greece
+  6. [1.966390] 420523 — Monumental Duel: Trade
+  7. [1.964313] 71 — Civilization
+  8. [1.938857] 385680 — Path of Civilization
+  9. [1.897707] 197269 — Guns &amp; Steel: Renaissance
+ 10. [1.897707] 29256 — Origins: How We Became Human
+ 11. [1.886627] 164027 — Uruk II: Die Entwicklung geht weiter
+ 12. [1.866176] 334537 — Altay: Dawn of Civilization
+ 13. [1.844993] 146115 — StarForce Trilogy
+ 14. [1.844993] 421310 — Beyond the Horizon
+ 15. [1.842223] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 16. [1.813041] 30658 — Rise of Empires
+ 17. [1.807340] 40 — Borderlands
+ 18. [1.807340] 92319 — Olympos
+ 19. [1.806652] 25420 — Ur
+ 20. [1.800848] 167590 — New Earth
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.233848] 420523 — Monumental Duel: Trade
+  2. [0.205784] 24511 — Simply Catan
+  3. [0.204435] 250754 — Trade on the Tigris
+  4. [0.204341] 421310 — Beyond the Horizon
+  5. [0.203864] 197269 — Guns &amp; Steel: Renaissance
+  6. [0.199096] 154182 — Helios
+  7. [0.197741] 157096 — Historia
+  8. [0.190599] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [0.189740] 400817 — Epochs: Course of Cultures
+ 10. [0.185759] 176334 — Guns &amp; Steel
+ 11. [0.185672] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.179334] 385680 — Path of Civilization
+ 13. [0.178827] 272756 — Tides of Time: Demo Deck
+ 14. [0.178172] 194097 — Catan: Big Game Event Kit
+ 15. [0.173411] 131240 — Civilization: The New World
+ 16. [0.172229] 152959 — The Settlers of Catan
+ 17. [0.170116] 40 — Borderlands
+ 18. [0.166890] 255507 — Orbis
+ 19. [0.165862] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 20. [0.165747] 207330 — Hellas
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [3.185720] 111341 — The Great Zimbabwe
+  2. [3.185720] 119881 — Medioevo Universale
+  3. [3.185720] 145371 — Three Kingdoms Redux
+  4. [3.185720] 146115 — StarForce Trilogy
+  5. [3.185720] 152846 — The Convicted
+  6. [3.185720] 152959 — The Settlers of Catan
+  7. [3.185720] 154182 — Helios
+  8. [3.185720] 157096 — Historia
+  9. [3.185720] 164027 — Uruk II: Die Entwicklung geht weiter
+ 10. [3.185720] 167590 — New Earth
+ 11. [3.185720] 173346 — 7 Wonders Duel
+ 12. [3.185720] 174785 — Mare Nostrum: Empires
+ 13. [3.185720] 176334 — Guns &amp; Steel
+ 14. [3.185720] 178944 — BATTALIA: The Creation
+ 15. [3.185720] 184424 — Mega Civilization
+ 16. [3.185720] 193322 — Master of Orion: The Board Game
+ 17. [3.185720] 194097 — Catan: Big Game Event Kit
+ 18. [3.185720] 197269 — Guns &amp; Steel: Renaissance
+ 19. [3.185720] 199792 — Everdell
+ 20. [3.185720] 202583 — Rise of Tribes
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.215694] 420523 — Monumental Duel: Trade
+  2. [0.212052] 24511 — Simply Catan
+  3. [0.200469] 250754 — Trade on the Tigris
+  4. [0.200103] 154182 — Helios
+  5. [0.194635] 272756 — Tides of Time: Demo Deck
+  6. [0.191059] 421310 — Beyond the Horizon
+  7. [0.189622] 197269 — Guns &amp; Steel: Renaissance
+  8. [0.180766] 194097 — Catan: Big Game Event Kit
+  9. [0.179638] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 10. [0.178729] 40 — Borderlands
+ 11. [0.171358] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.170391] 157096 — Historia
+ 13. [0.170295] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 14. [0.168811] 255507 — Orbis
+ 15. [0.168671] 152959 — The Settlers of Catan
+ 16. [0.167737] 207330 — Hellas
+ 17. [0.164480] 400817 — Epochs: Course of Cultures
+ 18. [0.163498] 176334 — Guns &amp; Steel
+ 19. [0.163032] 193322 — Master of Orion: The Board Game
+ 20. [0.161507] 37919 — Ascending Empires
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [5.183810] 111341 — The Great Zimbabwe
+  2. [5.183810] 119881 — Medioevo Universale
+  3. [5.183810] 145371 — Three Kingdoms Redux
+  4. [5.183810] 146115 — StarForce Trilogy
+  5. [5.183810] 152846 — The Convicted
+  6. [5.183810] 152959 — The Settlers of Catan
+  7. [5.183810] 154182 — Helios
+  8. [5.183810] 157096 — Historia
+  9. [5.183810] 164027 — Uruk II: Die Entwicklung geht weiter
+ 10. [5.183810] 167590 — New Earth
+ 11. [5.183810] 173346 — 7 Wonders Duel
+ 12. [5.183810] 174785 — Mare Nostrum: Empires
+ 13. [5.183810] 176334 — Guns &amp; Steel
+ 14. [5.183810] 178944 — BATTALIA: The Creation
+ 15. [5.183810] 184424 — Mega Civilization
+ 16. [5.183810] 193322 — Master of Orion: The Board Game
+ 17. [5.183810] 194097 — Catan: Big Game Event Kit
+ 18. [5.183810] 197269 — Guns &amp; Steel: Renaissance
+ 19. [5.183810] 199792 — Everdell
+ 20. [5.183810] 202583 — Rise of Tribes
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.220668] 420523 — Monumental Duel: Trade
+  2. [0.216493] 24511 — Simply Catan
+  3. [0.213544] 154182 — Helios
+  4. [0.210646] 250754 — Trade on the Tigris
+  5. [0.206111] 421310 — Beyond the Horizon
+  6. [0.200104] 40 — Borderlands
+  7. [0.193382] 197269 — Guns &amp; Steel: Renaissance
+  8. [0.191920] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  9. [0.184948] 29256 — Origins: How We Became Human
+ 10. [0.184675] 194097 — Catan: Big Game Event Kit
+ 11. [0.184158] 272756 — Tides of Time: Demo Deck
+ 12. [0.182425] 299659 — Clash of Cultures: Monumental Edition
+ 13. [0.181889] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 14. [0.179447] 152959 — The Settlers of Catan
+ 15. [0.178619] 255507 — Orbis
+ 16. [0.178574] 400817 — Epochs: Course of Cultures
+ 17. [0.178236] 157096 — Historia
+ 18. [0.177381] 146115 — StarForce Trilogy
+ 19. [0.175012] 193322 — Master of Orion: The Board Game
+ 20. [0.174249] 207330 — Hellas
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [3.162845] 111341 — The Great Zimbabwe
+  2. [3.162845] 119881 — Medioevo Universale
+  3. [3.162845] 145371 — Three Kingdoms Redux
+  4. [3.162845] 146115 — StarForce Trilogy
+  5. [3.162845] 152846 — The Convicted
+  6. [3.162845] 152959 — The Settlers of Catan
+  7. [3.162845] 154182 — Helios
+  8. [3.162845] 157096 — Historia
+  9. [3.162845] 164027 — Uruk II: Die Entwicklung geht weiter
+ 10. [3.162845] 167590 — New Earth
+ 11. [3.162845] 173346 — 7 Wonders Duel
+ 12. [3.162845] 174785 — Mare Nostrum: Empires
+ 13. [3.162845] 176334 — Guns &amp; Steel
+ 14. [3.162845] 178944 — BATTALIA: The Creation
+ 15. [3.162845] 184424 — Mega Civilization
+ 16. [3.162845] 193322 — Master of Orion: The Board Game
+ 17. [3.162845] 194097 — Catan: Big Game Event Kit
+ 18. [3.162845] 197269 — Guns &amp; Steel: Renaissance
+ 19. [3.162845] 199792 — Everdell
+ 20. [3.162845] 202583 — Rise of Tribes
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.216852] 420523 — Monumental Duel: Trade
+  2. [0.213416] 24511 — Simply Catan
+  3. [0.201324] 250754 — Trade on the Tigris
+  4. [0.200627] 154182 — Helios
+  5. [0.198039] 272756 — Tides of Time: Demo Deck
+  6. [0.191478] 421310 — Beyond the Horizon
+  7. [0.190798] 197269 — Guns &amp; Steel: Renaissance
+  8. [0.181726] 194097 — Catan: Big Game Event Kit
+  9. [0.180153] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 10. [0.178562] 40 — Borderlands
+ 11. [0.171744] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.170983] 157096 — Historia
+ 13. [0.170503] 64159 — Die Siedler von Catan: Einsteiger-Variante
+ 14. [0.169536] 255507 — Orbis
+ 15. [0.168882] 152959 — The Settlers of Catan
+ 16. [0.168558] 207330 — Hellas
+ 17. [0.164803] 400817 — Epochs: Course of Cultures
+ 18. [0.164140] 176334 — Guns &amp; Steel
+ 19. [0.163318] 193322 — Master of Orion: The Board Game
+ 20. [0.161927] 37919 — Ascending Empires
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [4.295802] 71 — Civilization
+  2. [3.896160] 31745 — Utopia
+  3. [3.875050] 184424 — Mega Civilization
+  4. [3.861245] 334537 — Altay: Dawn of Civilization
+  5. [3.744301] 176334 — Guns &amp; Steel
+  6. [3.730188] 385680 — Path of Civilization
+  7. [3.687744] 400817 — Epochs: Course of Cultures
+  8. [3.662908] 164027 — Uruk II: Die Entwicklung geht weiter
+  9. [3.645439] 25420 — Ur
+ 10. [3.640121] 157096 — Historia
+ 11. [3.612335] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 12. [3.601835] 421310 — Beyond the Horizon
+ 13. [3.529358] 30658 — Rise of Empires
+ 14. [3.526243] 267304 — Mega Empires: The West
+ 15. [3.476910] 92319 — Olympos
+ 16. [3.457289] 197269 — Guns &amp; Steel: Renaissance
+ 17. [3.410923] 420523 — Monumental Duel: Trade
+ 18. [3.350580] 111341 — The Great Zimbabwe
+ 19. [3.329405] 299659 — Clash of Cultures: Monumental Edition
+ 20. [3.306650] 217576 — Hellenica: Story of Greece
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.247549] 420523 — Monumental Duel: Trade
+  2. [0.239074] 421310 — Beyond the Horizon
+  3. [0.232350] 197269 — Guns &amp; Steel: Renaissance
+  4. [0.222735] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  5. [0.217571] 157096 — Historia
+  6. [0.217484] 176334 — Guns &amp; Steel
+  7. [0.215863] 250754 — Trade on the Tigris
+  8. [0.211134] 385680 — Path of Civilization
+  9. [0.203272] 400817 — Epochs: Course of Cultures
+ 10. [0.198826] 24511 — Simply Catan
+ 11. [0.197799] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.194456] 154182 — Helios
+ 13. [0.191752] 131240 — Civilization: The New World
+ 14. [0.184329] 152959 — The Settlers of Catan
+ 15. [0.177374] 31745 — Utopia
+ 16. [0.176436] 115944 — another damn Civilization game
+ 17. [0.175716] 334537 — Altay: Dawn of Civilization
+ 18. [0.175670] 272756 — Tides of Time: Demo Deck
+ 19. [0.174430] 420517 — Monumental Duel: Exploration
+ 20. [0.173646] 167590 — New Earth
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [7.016212] 71 — Civilization
+  2. [6.364708] 31745 — Utopia
+  3. [6.337095] 184424 — Mega Civilization
+  4. [6.299524] 334537 — Altay: Dawn of Civilization
+  5. [6.105763] 385680 — Path of Civilization
+  6. [6.100353] 176334 — Guns &amp; Steel
+  7. [6.028330] 400817 — Epochs: Course of Cultures
+  8. [5.991046] 164027 — Uruk II: Die Entwicklung geht weiter
+  9. [5.959174] 25420 — Ur
+ 10. [5.956304] 157096 — Historia
+ 11. [5.885349] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 12. [5.860913] 421310 — Beyond the Horizon
+ 13. [5.775064] 30658 — Rise of Empires
+ 14. [5.757593] 267304 — Mega Empires: The West
+ 15. [5.657636] 92319 — Olympos
+ 16. [5.625708] 197269 — Guns &amp; Steel: Renaissance
+ 17. [5.571488] 420523 — Monumental Duel: Trade
+ 18. [5.477169] 111341 — The Great Zimbabwe
+ 19. [5.442555] 299659 — Clash of Cultures: Monumental Edition
+ 20. [5.401166] 217576 — Hellenica: Story of Greece
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.254355] 421310 — Beyond the Horizon
+  2. [0.253138] 420523 — Monumental Duel: Trade
+  3. [0.238402] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  4. [0.232216] 197269 — Guns &amp; Steel: Renaissance
+  5. [0.225706] 157096 — Historia
+  6. [0.225364] 250754 — Trade on the Tigris
+  7. [0.222279] 176334 — Guns &amp; Steel
+  8. [0.222235] 385680 — Path of Civilization
+  9. [0.220376] 400817 — Epochs: Course of Cultures
+ 10. [0.209061] 299659 — Clash of Cultures: Monumental Edition
+ 11. [0.206140] 154182 — Helios
+ 12. [0.202490] 24511 — Simply Catan
+ 13. [0.200999] 131240 — Civilization: The New World
+ 14. [0.193966] 152959 — The Settlers of Catan
+ 15. [0.188067] 25420 — Ur
+ 16. [0.186603] 334537 — Altay: Dawn of Civilization
+ 17. [0.186104] 71 — Civilization
+ 18. [0.185892] 217576 — Hellenica: Story of Greece
+ 19. [0.184523] 31745 — Utopia
+ 20. [0.184270] 40 — Borderlands
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [4.263566] 71 — Civilization
+  2. [3.866859] 31745 — Utopia
+  3. [3.845541] 184424 — Mega Civilization
+  4. [3.832640] 334537 — Altay: Dawn of Civilization
+  5. [3.717009] 176334 — Guns &amp; Steel
+  6. [3.701485] 385680 — Path of Civilization
+  7. [3.659792] 400817 — Epochs: Course of Cultures
+  8. [3.634967] 164027 — Uruk II: Die Entwicklung geht weiter
+  9. [3.617808] 25420 — Ur
+ 10. [3.612219] 157096 — Historia
+ 11. [3.586005] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+ 12. [3.575972] 421310 — Beyond the Horizon
+ 13. [3.502306] 30658 — Rise of Empires
+ 14. [3.499874] 267304 — Mega Empires: The West
+ 15. [3.451944] 92319 — Olympos
+ 16. [3.432464] 197269 — Guns &amp; Steel: Renaissance
+ 17. [3.385299] 420523 — Monumental Duel: Trade
+ 18. [3.325183] 111341 — The Great Zimbabwe
+ 19. [3.304169] 299659 — Clash of Cultures: Monumental Edition
+ 20. [3.281810] 217576 — Hellenica: Story of Greece
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.248804] 420523 — Monumental Duel: Trade
+  2. [0.239773] 421310 — Beyond the Horizon
+  3. [0.234272] 197269 — Guns &amp; Steel: Renaissance
+  4. [0.223212] 380109 — Gibberers: The Word Game of Language Invention and Civilization Development
+  5. [0.218853] 176334 — Guns &amp; Steel
+  6. [0.218436] 157096 — Historia
+  7. [0.216820] 250754 — Trade on the Tigris
+  8. [0.211923] 385680 — Path of Civilization
+  9. [0.203609] 400817 — Epochs: Course of Cultures
+ 10. [0.200010] 24511 — Simply Catan
+ 11. [0.198237] 299659 — Clash of Cultures: Monumental Edition
+ 12. [0.195069] 154182 — Helios
+ 13. [0.192787] 131240 — Civilization: The New World
+ 14. [0.184677] 152959 — The Settlers of Catan
+ 15. [0.178196] 31745 — Utopia
+ 16. [0.178188] 272756 — Tides of Time: Demo Deck
+ 17. [0.177829] 115944 — another damn Civilization game
+ 18. [0.176217] 334537 — Altay: Dawn of Civilization
+ 19. [0.176028] 420517 — Monumental Duel: Exploration
+ 20. [0.174177] 167590 — New Earth
+
+Report saved to: data/experiment_results/formal_evaluation/civilization_development_20261121_024921_790072.json

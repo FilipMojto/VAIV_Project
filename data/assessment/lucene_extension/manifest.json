@@ -1,0 +1,99 @@
+{
+  "description": "Additional relevance-assessment documents retrieved by the Lucene experiments but absent from the original TF-IDF assessment pools.",
+  "source": {
+    "filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "systems": [
+    "bgg_only",
+    "enriched"
+  ],
+  "top_k_per_system": 20,
+  "random_seed": 20261123,
+  "assessment_scale": {
+    "0": "Not relevant",
+    "1": "Partially relevant",
+    "2": "Highly relevant"
+  },
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "cooperative disease",
+      "unique_new_documents": 1,
+      "assessment_file": "Q01_cooperative_disease.tsv",
+      "provenance_file": "provenance/Q01_provenance.json",
+      "reports": {
+        "bgg_only": "cooperative_disease_20261123_050243_806693.json",
+        "enriched": "cooperative_disease_20261123_050257_033035.json"
+      }
+    },
+    {
+      "query_id": "Q02",
+      "query": "medieval economic strategy",
+      "unique_new_documents": 1,
+      "assessment_file": "Q02_medieval_economic_strategy.tsv",
+      "provenance_file": "provenance/Q02_provenance.json",
+      "reports": {
+        "bgg_only": "medieval_economic_strategy_20261123_050243_842434.json",
+        "enriched": "medieval_economic_strategy_20261123_050257_070782.json"
+      }
+    },
+    {
+      "query_id": "Q03",
+      "query": "space exploration",
+      "unique_new_documents": 2,
+      "assessment_file": "Q03_space_exploration.tsv",
+      "provenance_file": "provenance/Q03_provenance.json",
+      "reports": {
+        "bgg_only": "space_exploration_20261123_050243_861523.json",
+        "enriched": "space_exploration_20261123_050257_092947.json"
+      }
+    },
+    {
+      "query_id": "Q05",
+      "query": "hidden role deduction",
+      "unique_new_documents": 1,
+      "assessment_file": "Q05_hidden_role_deduction.tsv",
+      "provenance_file": "provenance/Q05_provenance.json",
+      "reports": {
+        "bgg_only": "hidden_role_deduction_20261123_050243_908534.json",
+        "enriched": "hidden_role_deduction_20261123_050257_149068.json"
+      }
+    },
+    {
+      "query_id": "Q07",
+      "query": "train route building",
+      "unique_new_documents": 1,
+      "assessment_file": "Q07_train_route_building.tsv",
+      "provenance_file": "provenance/Q07_provenance.json",
+      "reports": {
+        "bgg_only": "train_route_building_20261123_050243_939409.json",
+        "enriched": "train_route_building_20261123_050257_186307.json"
+      }
+    },
+    {
+      "query_id": "Q08",
+      "query": "negotiation trading",
+      "unique_new_documents": 1,
+      "assessment_file": "Q08_negotiation_trading.tsv",
+      "provenance_file": "provenance/Q08_provenance.json",
+      "reports": {
+        "bgg_only": "negotiation_trading_20261123_050243_953390.json",
+        "enriched": "negotiation_trading_20261123_050257_204494.json"
+      }
+    },
+    {
+      "query_id": "Q09",
+      "query": "solo adventure campaign",
+      "unique_new_documents": 1,
+      "assessment_file": "Q09_solo_adventure_campaign.tsv",
+      "provenance_file": "provenance/Q09_provenance.json",
+      "reports": {
+        "bgg_only": "solo_adventure_campaign_20261123_050243_975570.json",
+        "enriched": "solo_adventure_campaign_20261123_050257_228086.json"
+      }
+    }
+  ],
+  "total_new_documents_across_queries": 8
+}

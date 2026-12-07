@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-11-23T17:32:47.893812+01:00",
+  "query": {
+    "id": "Q01",
+    "text": "cooperative disease"
+  },
+  "evaluation": {
+    "systems_evaluated": 31,
+    "tfidf_configurations": 30,
+    "lucene_system": "lucene_bgg_only",
+    "top_k": 10,
+    "metrics": {
+      "ndcg_at_10": "Graded relevance; gain = 2^grade - 1; logarithmic discount; ideal ranking based on all judged Q01 documents.",
+      "precision_at_10": "Number of top-10 results with relevance grade greater than zero, divided by 10.",
+      "recall_at_10": "Number of relevant top-10 results divided by the number of relevant documents in the combined Q01 assessment pool."
+    },
+    "binary_relevance_threshold": 1,
+    "relevance_grades": {
+      "0": "Not relevant",
+      "1": "Partially relevant",
+      "2": "Highly relevant"
+    },
+    "scope_limitation": "Recall is assessment-pool recall, not collection-wide recall. Results are evaluated against the 64 judged documents in the combined Q01 assessment pool."
+  },
+  "judgments": {
+    "document_count": 64,
+    "grade_distribution": {
+      "0": 12,
+      "1": 41,
+      "2": 11
+    },
+    "relevant_document_count": 52,
+    "source_files": [
+      {
+        "path": "data/assessment/completed/Q01_cooperative_disease.tsv",
+        "sha256": "9e3e31002309673ad885f32df02f50876d9c6a2d2c7de5f7de74e687a0e5b1d9",
+        "row_count": 63
+      },
+      {
+        "path": "data/assessment/lucene_extension_completed/Q01_cooperative_disease.tsv",
+        "sha256": "fa50d33c88f4dfada9e7ab0ebe5915bb7246cea11998ca533b12cc2d92724e95",
+        "row_count": 1
+      }
+    ]
+  },
+  "ranking_input": {
+    "path": "data/comparison_results/tfidf_vs_lucene/rankings_long.tsv",
+    "sha256": "7e3acdc68c9c90c1001194d9df0038f9e57519eed3f2e678390664ec94c3ccdb"
+  },
+  "outputs": [
+    "data/comparison_results/tfidf_vs_lucene/q01_relevance_metrics.tsv",
+    "data/comparison_results/tfidf_vs_lucene/q01_top10_judgments.tsv",
+    "data/comparison_results/tfidf_vs_lucene/q01_relevance_manifest.json"
+  ]
+}

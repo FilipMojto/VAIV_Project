@@ -1,0 +1,688 @@
+
+Query: hidden role deduction
+Processed terms: {'hidden': 1, 'role': 1, 'deduction': 1}
+
+=== EXPERIMENT SUMMARY ===
+Candidates retrieved: 3438
+Configurations: 30
+Query processing: 0.0000 seconds
+Candidate retrieval: 0.9079 seconds
+Document enrichment: 9.3882 seconds
+Complete ranking stage: 77.6741 seconds
+Total experiment: 78.6197 seconds
+
+=== FIVE FASTEST CONFIGURATIONS ===
+tf_logarithmic__idf_classic__norm_none: 1.9377 seconds (3438 documents)
+tf_natural__idf_smoothed__norm_none: 1.9633 seconds (3438 documents)
+tf_logarithmic__idf_classic__norm_euclidean: 1.9905 seconds (3438 documents)
+tf_logarithmic__idf_smoothed__norm_none: 1.9941 seconds (3438 documents)
+tf_natural__idf_probabilistic__norm_none: 1.9965 seconds (3438 documents)
+
+=== FIVE SLOWEST CONFIGURATIONS ===
+tf_maximum__idf_probabilistic__norm_euclidean: 2.6517 seconds (3438 documents)
+tf_maximum__idf_smoothed__norm_euclidean: 2.5988 seconds (3438 documents)
+tf_maximum__idf_probabilistic__norm_none: 2.5933 seconds (3438 documents)
+tf_maximum__idf_classic__norm_euclidean: 2.5732 seconds (3438 documents)
+tf_maximum__idf_smoothed__norm_none: 2.5526 seconds (3438 documents)
+
+=== tf_natural__idf_classic__norm_none ===
+  1. [15.531527] 309917 — Hidden Games Crime Scene: The Midnight Crown
+  2. [15.531527] 324157 — Hidden Games Crime Scene: Green Poison
+  3. [13.148620] 27682 — Ultimate Werewolf: Whitebox Edition
+  4. [12.965497] 359235 — Death Note: Le Jeu d'Enquête
+  5. [11.638647] 359527 — Hidden Leaders (Kickstarter Edition)
+  6. [11.217526] 367272 — Puerto Rico 1897
+  7. [11.013011] 292912 — Puerto Rico: Buccaneer
+  8. [10.708736] 370436 — Hidden Games Tatort: Ein perfekter Plan
+  9. [10.708736] 370438 — Hidden Games Tatort: Reif für die Insel
+ 10. [10.566192] 378395 — One Card: Cereal Killer
+ 11. [10.432949] 320718 — Hidden Leaders
+ 12. [10.216343] 3076 — Puerto Rico
+ 13. [10.216343] 318985 — Puerto Rico
+ 14. [10.023919] 470193 — Possess Me, Satan
+ 15. [9.503038] 332606 — Hidden Games Tatort: Ein Drahtseilakt
+ 16. [9.503038] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 17. [9.215160] 94365 — Sultans of Karaya
+ 18. [9.165280] 287258 — Secret Night at Davis Manor
+ 19. [9.094008] 192927 — Last Friday
+ 20. [9.010645] 165332 — Puerto Rico
+
+=== tf_natural__idf_classic__norm_euclidean ===
+  1. [0.499348] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [0.488235] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.370054] 193213 — Millions of Dollars
+  4. [0.364753] 320718 — Hidden Leaders
+  5. [0.361077] 192927 — Last Friday
+  6. [0.341977] 313262 — Shamans
+  7. [0.334924] 324157 — Hidden Games Crime Scene: Green Poison
+  8. [0.332822] 409869 — Last Code Standing
+  9. [0.331791] 370436 — Hidden Games Tatort: Ein perfekter Plan
+ 10. [0.330647] 370438 — Hidden Games Tatort: Reif für die Insel
+ 11. [0.321195] 376791 — Casino Popular
+ 12. [0.296166] 134352 — Two Rooms and a Boom
+ 13. [0.287730] 405374 — Hedbanz: Food
+ 14. [0.285981] 281206 — Agatha Christie: Death on the Cards
+ 15. [0.283775] 225167 — Human Punishment: Social Deduction 2.0
+ 16. [0.283529] 472060 — The Seekers
+ 17. [0.282405] 400489 — Galactic Heroes
+ 18. [0.281777] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 19. [0.281493] 309917 — Hidden Games Crime Scene: The Midnight Crown
+ 20. [0.277604] 32969 — Innsmouth Escape
+
+=== tf_natural__idf_smoothed__norm_none ===
+  1. [28.526832] 309917 — Hidden Games Crime Scene: The Midnight Crown
+  2. [28.526832] 324157 — Hidden Games Crime Scene: Green Poison
+  3. [26.145644] 27682 — Ultimate Werewolf: Whitebox Edition
+  4. [24.962150] 359235 — Death Note: Le Jeu d'Enquête
+  5. [22.214935] 367272 — Puerto Rico 1897
+  6. [22.010568] 292912 — Puerto Rico: Buccaneer
+  7. [21.635271] 359527 — Hidden Leaders (Kickstarter Edition)
+  8. [20.213974] 3076 — Puerto Rico
+  9. [20.213974] 318985 — Puerto Rico
+ 10. [19.705522] 370436 — Hidden Games Tatort: Ein perfekter Plan
+ 11. [19.705522] 370438 — Hidden Games Tatort: Reif für die Insel
+ 12. [19.563097] 378395 — One Card: Cereal Killer
+ 13. [19.429943] 320718 — Hidden Leaders
+ 14. [19.021210] 470193 — Possess Me, Satan
+ 15. [18.213013] 94365 — Sultans of Karaya
+ 16. [18.008647] 165332 — Puerto Rico
+ 17. [17.500195] 332606 — Hidden Games Tatort: Ein Drahtseilakt
+ 18. [17.500195] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 19. [17.162674] 287258 — Secret Night at Davis Manor
+ 20. [17.091461] 192927 — Last Friday
+
+=== tf_natural__idf_smoothed__norm_euclidean ===
+  1. [0.519425] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [0.503630] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.451002] 193213 — Millions of Dollars
+  4. [0.408653] 409869 — Last Code Standing
+  5. [0.384652] 313262 — Shamans
+  6. [0.383987] 192927 — Last Friday
+  7. [0.378596] 324157 — Hidden Games Crime Scene: Green Poison
+  8. [0.359906] 370436 — Hidden Games Tatort: Ein perfekter Plan
+  9. [0.359195] 320718 — Hidden Leaders
+ 10. [0.358215] 370438 — Hidden Games Tatort: Reif für die Insel
+ 11. [0.356091] 405374 — Hedbanz: Food
+ 12. [0.341424] 225167 — Human Punishment: Social Deduction 2.0
+ 13. [0.331878] 281206 — Agatha Christie: Death on the Cards
+ 14. [0.331474] 309917 — Hidden Games Crime Scene: The Midnight Crown
+ 15. [0.329028] 378395 — One Card: Cereal Killer
+ 16. [0.327160] 292912 — Puerto Rico: Buccaneer
+ 17. [0.324043] 472060 — The Seekers
+ 18. [0.319427] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 19. [0.316286] 448740 — Orapa Space
+ 20. [0.311333] 400489 — Galactic Heroes
+
+=== tf_natural__idf_probabilistic__norm_none ===
+  1. [15.158170] 309917 — Hidden Games Crime Scene: The Midnight Crown
+  2. [15.158170] 324157 — Hidden Games Crime Scene: Green Poison
+  3. [12.568006] 27682 — Ultimate Werewolf: Whitebox Edition
+  4. [12.501320] 359235 — Death Note: Le Jeu d'Enquête
+  5. [11.326184] 359527 — Hidden Leaders (Kickstarter Edition)
+  6. [10.733340] 367272 — Puerto Rico 1897
+  7. [10.511122] 292912 — Puerto Rico: Buccaneer
+  8. [10.447074] 370436 — Hidden Games Tatort: Ein perfekter Plan
+  9. [10.447074] 370438 — Hidden Games Tatort: Reif für die Insel
+ 10. [10.294181] 378395 — One Card: Cereal Killer
+ 11. [10.148410] 320718 — Hidden Leaders
+ 12. [9.777783] 3076 — Puerto Rico
+ 13. [9.777783] 318985 — Puerto Rico
+ 14. [9.703975] 470193 — Possess Me, Satan
+ 15. [9.269300] 332606 — Hidden Games Tatort: Ein Drahtseilakt
+ 16. [9.269300] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 17. [8.901311] 287258 — Secret Night at Davis Manor
+ 18. [8.824865] 192927 — Last Friday
+ 19. [8.822227] 94365 — Sultans of Karaya
+ 20. [8.600009] 165332 — Puerto Rico
+
+=== tf_natural__idf_probabilistic__norm_euclidean ===
+  1. [0.494315] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [0.478854] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.361148] 320718 — Hidden Leaders
+  4. [0.360936] 193213 — Millions of Dollars
+  5. [0.354110] 192927 — Last Friday
+  6. [0.336976] 313262 — Shamans
+  7. [0.330096] 324157 — Hidden Games Crime Scene: Green Poison
+  8. [0.327987] 370436 — Hidden Games Tatort: Ein perfekter Plan
+  9. [0.326760] 370438 — Hidden Games Tatort: Reif für die Insel
+ 10. [0.326176] 409869 — Last Code Standing
+ 11. [0.318492] 376791 — Casino Popular
+ 12. [0.293850] 134352 — Two Rooms and a Boom
+ 13. [0.281766] 405374 — Hedbanz: Food
+ 14. [0.281412] 281206 — Agatha Christie: Death on the Cards
+ 15. [0.277950] 400489 — Galactic Heroes
+ 16. [0.277642] 472060 — The Seekers
+ 17. [0.277604] 225167 — Human Punishment: Social Deduction 2.0
+ 18. [0.277193] 348973 — Hidden Games Tatort: Winterkrimi – Eiskaltes Verbrechen
+ 19. [0.276722] 309917 — Hidden Games Crime Scene: The Midnight Crown
+ 20. [0.276139] 32969 — Innsmouth Escape
+
+=== tf_logarithmic__idf_classic__norm_none ===
+  1. [4.935515] 470193 — Possess Me, Satan
+  2. [4.913306] 359235 — Death Note: Le Jeu d'Enquête
+  3. [4.820780] 359527 — Hidden Leaders (Kickstarter Edition)
+  4. [4.725312] 320718 — Hidden Leaders
+  5. [4.710091] 192927 — Last Friday
+  6. [4.546902] 271601 — Feed the Kraken
+  7. [4.523439] 171131 — Captain Sonar
+  8. [4.485439] 287258 — Secret Night at Davis Manor
+  9. [4.485337] 156129 — Deception: Murder in Hong Kong
+ 10. [4.394256] 176361 — One Night Revolution
+ 11. [4.347140] 367379 — Deal with the Devil
+ 12. [4.325685] 1275 — 221B Baker Street: The Master Detective Game
+ 13. [4.325685] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 14. [4.258067] 313262 — Shamans
+ 15. [4.258067] 346773 — The Stifling Dark
+ 16. [4.258067] 460363 — Тайный Ритуал (Secret Ritual)
+ 17. [4.245516] 134352 — Two Rooms and a Boom
+ 18. [4.245516] 225167 — Human Punishment: Social Deduction 2.0
+ 19. [4.245516] 437139 — Ouija Manor
+ 20. [4.245516] 437168 — Paradox Island
+
+=== tf_logarithmic__idf_classic__norm_euclidean ===
+  1. [0.295435] 204431 — One Night Ultimate Alien
+  2. [0.278703] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.267651] 225167 — Human Punishment: Social Deduction 2.0
+  4. [0.263632] 193213 — Millions of Dollars
+  5. [0.262911] 359527 — Hidden Leaders (Kickstarter Edition)
+  6. [0.255226] 134352 — Two Rooms and a Boom
+  7. [0.249642] 32969 — Innsmouth Escape
+  8. [0.246366] 313262 — Shamans
+  9. [0.241617] 373709 — Werwölfe: Schnupperpack
+ 10. [0.237534] 339647 — One Night Ultimate Werewolf: Epic Battle
+ 11. [0.236214] 370597 — Fugitive (Second Edition)
+ 12. [0.235832] 192927 — Last Friday
+ 13. [0.230196] 425442 — Time Bomb: Undercover
+ 14. [0.222442] 152241 — Ultimate Werewolf
+ 15. [0.222056] 409869 — Last Code Standing
+ 16. [0.220996] 1533 — Ghost Chase
+ 17. [0.215427] 176361 — One Night Revolution
+ 18. [0.214999] 153064 — Good Cop Bad Cop
+ 19. [0.213044] 281206 — Agatha Christie: Death on the Cards
+ 20. [0.209510] 400489 — Galactic Heroes
+
+=== tf_logarithmic__idf_smoothed__norm_none ===
+  1. [9.365544] 470193 — Possess Me, Satan
+  2. [9.359151] 359235 — Death Note: Le Jeu d'Enquête
+  3. [9.074713] 359527 — Hidden Leaders (Kickstarter Edition)
+  4. [8.912925] 192927 — Last Friday
+  5. [8.900093] 320718 — Hidden Leaders
+  6. [8.624854] 271601 — Feed the Kraken
+  7. [8.601407] 171131 — Captain Sonar
+  8. [8.563333] 156129 — Deception: Murder in Hong Kong
+  9. [8.484210] 287258 — Secret Night at Davis Manor
+ 10. [8.347313] 176361 — One Night Revolution
+ 11. [8.249055] 367379 — Deal with the Devil
+ 12. [8.227618] 1275 — 221B Baker Street: The Master Detective Game
+ 13. [8.227618] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 14. [8.035045] 313262 — Shamans
+ 15. [8.035045] 346773 — The Stifling Dark
+ 16. [8.035045] 460363 — Тайный Ритуал (Secret Ritual)
+ 17. [8.022505] 134352 — Two Rooms and a Boom
+ 18. [8.022505] 225167 — Human Punishment: Social Deduction 2.0
+ 19. [8.022505] 437139 — Ouija Manor
+ 20. [8.022505] 437168 — Paradox Island
+
+=== tf_logarithmic__idf_smoothed__norm_euclidean ===
+  1. [0.337143] 193213 — Millions of Dollars
+  2. [0.336417] 204431 — One Night Ultimate Alien
+  3. [0.329149] 359235 — Death Note: Le Jeu d'Enquête
+  4. [0.324849] 225167 — Human Punishment: Social Deduction 2.0
+  5. [0.317671] 339647 — One Night Ultimate Werewolf: Epic Battle
+  6. [0.313743] 359527 — Hidden Leaders (Kickstarter Edition)
+  7. [0.310597] 373709 — Werwölfe: Schnupperpack
+  8. [0.304762] 134352 — Two Rooms and a Boom
+  9. [0.298877] 313262 — Shamans
+ 10. [0.293051] 192927 — Last Friday
+ 11. [0.289885] 32969 — Innsmouth Escape
+ 12. [0.289509] 409869 — Last Code Standing
+ 13. [0.281194] 425442 — Time Bomb: Undercover
+ 14. [0.280997] 370597 — Fugitive (Second Edition)
+ 15. [0.274782] 153064 — Good Cop Bad Cop
+ 16. [0.265649] 1533 — Ghost Chase
+ 17. [0.264262] 30879 — Police 07
+ 18. [0.262082] 176361 — One Night Revolution
+ 19. [0.259382] 152241 — Ultimate Werewolf
+ 20. [0.257819] 281206 — Agatha Christie: Death on the Cards
+
+=== tf_logarithmic__idf_probabilistic__norm_none ===
+  1. [4.777983] 470193 — Possess Me, Satan
+  2. [4.751288] 359235 — Death Note: Le Jeu d'Enquête
+  3. [4.676611] 359527 — Hidden Leaders (Kickstarter Edition)
+  4. [4.583354] 320718 — Hidden Leaders
+  5. [4.562933] 192927 — Last Friday
+  6. [4.402322] 271601 — Feed the Kraken
+  7. [4.376653] 171131 — Captain Sonar
+  8. [4.345538] 287258 — Secret Night at Davis Manor
+  9. [4.335428] 156129 — Deception: Murder in Hong Kong
+ 10. [4.252516] 176361 — One Night Revolution
+ 11. [4.208387] 367379 — Deal with the Devil
+ 12. [4.185375] 1275 — 221B Baker Street: The Master Detective Game
+ 13. [4.185375] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 14. [4.128132] 313262 — Shamans
+ 15. [4.128132] 346773 — The Stifling Dark
+ 16. [4.128132] 460363 — Тайный Ритуал (Secret Ritual)
+ 17. [4.114670] 134352 — Two Rooms and a Boom
+ 18. [4.114670] 225167 — Human Punishment: Social Deduction 2.0
+ 19. [4.114670] 437139 — Ouija Manor
+ 20. [4.114670] 437168 — Paradox Island
+
+=== tf_logarithmic__idf_probabilistic__norm_euclidean ===
+  1. [0.290781] 204431 — One Night Ultimate Alien
+  2. [0.273355] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.262230] 225167 — Human Punishment: Social Deduction 2.0
+  4. [0.258682] 359527 — Hidden Leaders (Kickstarter Edition)
+  5. [0.256974] 193213 — Millions of Dollars
+  6. [0.250947] 134352 — Two Rooms and a Boom
+  7. [0.245823] 32969 — Innsmouth Escape
+  8. [0.241667] 313262 — Shamans
+  9. [0.235295] 373709 — Werwölfe: Schnupperpack
+ 10. [0.232218] 370597 — Fugitive (Second Edition)
+ 11. [0.231151] 339647 — One Night Ultimate Werewolf: Epic Battle
+ 12. [0.230508] 192927 — Last Friday
+ 13. [0.225452] 425442 — Time Bomb: Undercover
+ 14. [0.218464] 152241 — Ultimate Werewolf
+ 15. [0.217568] 409869 — Last Code Standing
+ 16. [0.216767] 1533 — Ghost Chase
+ 17. [0.210849] 176361 — One Night Revolution
+ 18. [0.210226] 153064 — Good Cop Bad Cop
+ 19. [0.209777] 281206 — Agatha Christie: Death on the Cards
+ 20. [0.205305] 400489 — Galactic Heroes
+
+=== tf_maximum__idf_classic__norm_none ===
+  1. [2.325590] 193213 — Millions of Dollars
+  2. [2.238641] 225167 — Human Punishment: Social Deduction 2.0
+  3. [2.162591] 313262 — Shamans
+  4. [2.155597] 359527 — Hidden Leaders (Kickstarter Edition)
+  5. [2.118226] 339647 — One Night Ultimate Werewolf: Epic Battle
+  6. [2.088316] 373709 — Werwölfe: Schnupperpack
+  7. [2.076470] 153064 — Good Cop Bad Cop
+  8. [2.032527] 204431 — One Night Ultimate Alien
+  9. [2.028790] 400489 — Galactic Heroes
+ 10. [2.023156] 176361 — One Night Revolution
+ 11. [2.021288] 343696 — Dune: Betrayal
+ 12. [2.012960] 324914 — Inside Job
+ 13. [1.990348] 102148 — NOIR: Deductive Mystery Game
+ 14. [1.978886] 163166 — One Night Ultimate Werewolf: Daybreak
+ 15. [1.977225] 370597 — Fugitive (Second Edition)
+ 16. [1.971169] 306321 — Night of the Ninja
+ 17. [1.967524] 368948 — Harry Potter: Kampf gegen die dunklen Mächte
+ 18. [1.965324] 359235 — Death Note: Le Jeu d'Enquête
+ 19. [1.958288] 32969 — Innsmouth Escape
+ 20. [1.949095] 454722 — Boo Party
+
+=== tf_maximum__idf_classic__norm_euclidean ===
+  1. [0.288980] 204431 — One Night Ultimate Alien
+  2. [0.253332] 225167 — Human Punishment: Social Deduction 2.0
+  3. [0.250222] 373709 — Werwölfe: Schnupperpack
+  4. [0.248381] 193213 — Millions of Dollars
+  5. [0.237352] 32969 — Innsmouth Escape
+  6. [0.236536] 339647 — One Night Ultimate Werewolf: Epic Battle
+  7. [0.235540] 359235 — Death Note: Le Jeu d'Enquête
+  8. [0.228918] 425442 — Time Bomb: Undercover
+  9. [0.227547] 134352 — Two Rooms and a Boom
+ 10. [0.225976] 370597 — Fugitive (Second Edition)
+ 11. [0.223416] 313262 — Shamans
+ 12. [0.223028] 409869 — Last Code Standing
+ 13. [0.222599] 359527 — Hidden Leaders (Kickstarter Edition)
+ 14. [0.211070] 1533 — Ghost Chase
+ 15. [0.210524] 152241 — Ultimate Werewolf
+ 16. [0.208556] 286927 — One Night Ultimate Super Heroes
+ 17. [0.206044] 30879 — Police 07
+ 18. [0.205869] 415508 — Betrayal: Deck of Lost Souls
+ 19. [0.205770] 93823 — Spy Alley Junior
+ 20. [0.203432] 285183 — Secret Operation
+
+=== tf_maximum__idf_smoothed__norm_none ===
+  1. [4.424967] 193213 — Millions of Dollars
+  2. [4.238032] 225167 — Human Punishment: Social Deduction 2.0
+  3. [4.090571] 313262 — Shamans
+  4. [4.071671] 359527 — Hidden Leaders (Kickstarter Edition)
+  5. [4.017653] 339647 — One Night Ultimate Werewolf: Epic Battle
+  6. [3.962752] 373709 — Werwölfe: Schnupperpack
+  7. [3.933048] 153064 — Good Cop Bad Cop
+  8. [3.865315] 204431 — One Night Ultimate Alien
+  9. [3.846423] 400489 — Galactic Heroes
+ 10. [3.840792] 176361 — One Night Revolution
+ 11. [3.833241] 343696 — Dune: Betrayal
+ 12. [3.824919] 324914 — Inside Job
+ 13. [3.775524] 102148 — NOIR: Deductive Mystery Game
+ 14. [3.756129] 163166 — One Night Ultimate Werewolf: Daybreak
+ 15. [3.749417] 370597 — Fugitive (Second Edition)
+ 16. [3.744775] 368948 — Harry Potter: Kampf gegen die dunklen Mächte
+ 17. [3.743365] 306321 — Night of the Ninja
+ 18. [3.737523] 359235 — Death Note: Le Jeu d'Enquête
+ 19. [3.707755] 32969 — Innsmouth Escape
+ 20. [3.698569] 454722 — Boo Party
+
+=== tf_maximum__idf_smoothed__norm_euclidean ===
+  1. [0.329092] 204431 — One Night Ultimate Alien
+  2. [0.320959] 373709 — Werwölfe: Schnupperpack
+  3. [0.318111] 193213 — Millions of Dollars
+  4. [0.316250] 339647 — One Night Ultimate Werewolf: Epic Battle
+  5. [0.307166] 225167 — Human Punishment: Social Deduction 2.0
+  6. [0.291821] 409869 — Last Code Standing
+  7. [0.279796] 425442 — Time Bomb: Undercover
+  8. [0.279290] 32969 — Innsmouth Escape
+  9. [0.279058] 359235 — Death Note: Le Jeu d'Enquête
+ 10. [0.277178] 134352 — Two Rooms and a Boom
+ 11. [0.272602] 313262 — Shamans
+ 12. [0.270303] 359527 — Hidden Leaders (Kickstarter Edition)
+ 13. [0.268451] 370597 — Fugitive (Second Edition)
+ 14. [0.262352] 30879 — Police 07
+ 15. [0.257074] 153064 — Good Cop Bad Cop
+ 16. [0.253696] 1533 — Ghost Chase
+ 17. [0.252348] 286927 — One Night Ultimate Super Heroes
+ 18. [0.249653] 330401 — Dokojong
+ 19. [0.249040] 415508 — Betrayal: Deck of Lost Souls
+ 20. [0.248440] 285183 — Secret Operation
+
+=== tf_maximum__idf_probabilistic__norm_none ===
+  1. [2.249684] 193213 — Millions of Dollars
+  2. [2.168586] 225167 — Human Punishment: Social Deduction 2.0
+  3. [2.095296] 313262 — Shamans
+  4. [2.089253] 359527 — Hidden Leaders (Kickstarter Edition)
+  5. [2.050928] 339647 — One Night Ultimate Werewolf: Epic Battle
+  6. [2.021661] 373709 — Werwölfe: Schnupperpack
+  7. [2.011169] 153064 — Good Cop Bad Cop
+  8. [1.966514] 204431 — One Night Ultimate Alien
+  9. [1.964600] 400489 — Galactic Heroes
+ 10. [1.958298] 176361 — One Night Revolution
+ 11. [1.957161] 343696 — Dune: Betrayal
+ 12. [1.948051] 324914 — Inside Job
+ 13. [1.927042] 102148 — NOIR: Deductive Mystery Game
+ 14. [1.915551] 163166 — One Night Ultimate Werewolf: Daybreak
+ 15. [1.914540] 370597 — Fugitive (Second Edition)
+ 16. [1.907914] 306321 — Night of the Ninja
+ 17. [1.903205] 368948 — Harry Potter: Kampf gegen die dunklen Mächte
+ 18. [1.901450] 359235 — Death Note: Le Jeu d'Enquête
+ 19. [1.896839] 32969 — Innsmouth Escape
+ 20. [1.886884] 454722 — Boo Party
+
+=== tf_maximum__idf_probabilistic__norm_euclidean ===
+  1. [0.284586] 204431 — One Night Ultimate Alien
+  2. [0.248177] 225167 — Human Punishment: Social Deduction 2.0
+  3. [0.243718] 373709 — Werwölfe: Schnupperpack
+  4. [0.242120] 193213 — Millions of Dollars
+  5. [0.233320] 32969 — Innsmouth Escape
+  6. [0.231017] 359235 — Death Note: Le Jeu d'Enquête
+  7. [0.230168] 339647 — One Night Ultimate Werewolf: Epic Battle
+  8. [0.224226] 425442 — Time Bomb: Undercover
+  9. [0.223233] 134352 — Two Rooms and a Boom
+ 10. [0.222110] 370597 — Fugitive (Second Edition)
+ 11. [0.218943] 313262 — Shamans
+ 12. [0.218607] 359527 — Hidden Leaders (Kickstarter Edition)
+ 13. [0.218495] 409869 — Last Code Standing
+ 14. [0.207137] 1533 — Ghost Chase
+ 15. [0.206543] 152241 — Ultimate Werewolf
+ 16. [0.204083] 286927 — One Night Ultimate Super Heroes
+ 17. [0.203319] 93823 — Spy Alley Junior
+ 18. [0.202307] 30879 — Police 07
+ 19. [0.201704] 415508 — Betrayal: Deck of Lost Souls
+ 20. [0.199632] 152242 — Ultimate Werewolf: Deluxe Edition
+
+=== tf_boolean__idf_classic__norm_none ===
+  1. [3.341306] 102148 — NOIR: Deductive Mystery Game
+  2. [3.341306] 111124 — Dark Moon
+  3. [3.341306] 1254 — Crack the Case
+  4. [3.341306] 1275 — 221B Baker Street: The Master Detective Game
+  5. [3.341306] 134352 — Two Rooms and a Boom
+  6. [3.341306] 135779 — A Fake Artist Goes to New York
+  7. [3.341306] 139030 — Mascarade
+  8. [3.341306] 143741 — BANG! The Dice Game
+  9. [3.341306] 147949 — One Night Ultimate Werewolf
+ 10. [3.341306] 1484 — Clue: The Great Museum Caper
+ 11. [3.341306] 148740 — Scotland Yard Master
+ 12. [3.341306] 149869 — Sherlock 13
+ 13. [3.341306] 152241 — Ultimate Werewolf
+ 14. [3.341306] 152242 — Ultimate Werewolf: Deluxe Edition
+ 15. [3.341306] 153064 — Good Cop Bad Cop
+ 16. [3.341306] 1533 — Ghost Chase
+ 17. [3.341306] 156129 — Deception: Murder in Hong Kong
+ 18. [3.341306] 163166 — One Night Ultimate Werewolf: Daybreak
+ 19. [3.341306] 166136 — One Night Werewolf: Super Powers
+ 20. [3.341306] 166384 — Spyfall
+
+=== tf_boolean__idf_classic__norm_euclidean ===
+  1. [0.291277] 204431 — One Night Ultimate Alien
+  2. [0.277826] 373709 — Werwölfe: Schnupperpack
+  3. [0.237182] 339647 — One Night Ultimate Werewolf: Epic Battle
+  4. [0.236056] 225167 — Human Punishment: Social Deduction 2.0
+  5. [0.229450] 425442 — Time Bomb: Undercover
+  6. [0.228130] 32969 — Innsmouth Escape
+  7. [0.218310] 193213 — Millions of Dollars
+  8. [0.218018] 370597 — Fugitive (Second Edition)
+  9. [0.217109] 134352 — Two Rooms and a Boom
+ 10. [0.216601] 286927 — One Night Ultimate Super Heroes
+ 11. [0.213603] 359235 — Death Note: Le Jeu d'Enquête
+ 12. [0.212771] 1533 — Ghost Chase
+ 13. [0.208754] 415508 — Betrayal: Deck of Lost Souls
+ 14. [0.207483] 30879 — Police 07
+ 15. [0.207319] 152241 — Ultimate Werewolf
+ 16. [0.205529] 285183 — Secret Operation
+ 17. [0.204689] 152242 — Ultimate Werewolf: Deluxe Edition
+ 18. [0.202809] 307997 — Insider Black
+ 19. [0.202072] 369496 — TimeBomb Legacy
+ 20. [0.200609] 313262 — Shamans
+
+=== tf_boolean__idf_smoothed__norm_none ===
+  1. [6.340403] 102148 — NOIR: Deductive Mystery Game
+  2. [6.340403] 111124 — Dark Moon
+  3. [6.340403] 1254 — Crack the Case
+  4. [6.340403] 1275 — 221B Baker Street: The Master Detective Game
+  5. [6.340403] 134352 — Two Rooms and a Boom
+  6. [6.340403] 135779 — A Fake Artist Goes to New York
+  7. [6.340403] 139030 — Mascarade
+  8. [6.340403] 143741 — BANG! The Dice Game
+  9. [6.340403] 147949 — One Night Ultimate Werewolf
+ 10. [6.340403] 1484 — Clue: The Great Museum Caper
+ 11. [6.340403] 148740 — Scotland Yard Master
+ 12. [6.340403] 149869 — Sherlock 13
+ 13. [6.340403] 152241 — Ultimate Werewolf
+ 14. [6.340403] 152242 — Ultimate Werewolf: Deluxe Edition
+ 15. [6.340403] 153064 — Good Cop Bad Cop
+ 16. [6.340403] 1533 — Ghost Chase
+ 17. [6.340403] 156129 — Deception: Murder in Hong Kong
+ 18. [6.340403] 163166 — One Night Ultimate Werewolf: Daybreak
+ 19. [6.340403] 166136 — One Night Werewolf: Super Powers
+ 20. [6.340403] 166384 — Spyfall
+
+=== tf_boolean__idf_smoothed__norm_euclidean ===
+  1. [0.357735] 373709 — Werwölfe: Schnupperpack
+  2. [0.333426] 204431 — One Night Ultimate Alien
+  3. [0.319711] 339647 — One Night Ultimate Werewolf: Epic Battle
+  4. [0.286485] 225167 — Human Punishment: Social Deduction 2.0
+  5. [0.280998] 425442 — Time Bomb: Undercover
+  6. [0.280869] 193213 — Millions of Dollars
+  7. [0.271493] 32969 — Innsmouth Escape
+  8. [0.267403] 134352 — Two Rooms and a Boom
+  9. [0.265266] 30879 — Police 07
+ 10. [0.264188] 286927 — One Night Ultimate Super Heroes
+ 11. [0.262160] 454722 — Boo Party
+ 12. [0.257581] 370597 — Fugitive (Second Edition)
+ 13. [0.255484] 1533 — Ghost Chase
+ 14. [0.253440] 359235 — Death Note: Le Jeu d'Enquête
+ 15. [0.253191] 415508 — Betrayal: Deck of Lost Souls
+ 16. [0.251826] 285183 — Secret Operation
+ 17. [0.250163] 135779 — A Fake Artist Goes to New York
+ 18. [0.247906] 153064 — Good Cop Bad Cop
+ 19. [0.247058] 313262 — Shamans
+ 20. [0.244903] 152241 — Ultimate Werewolf
+
+=== tf_boolean__idf_probabilistic__norm_none ===
+  1. [3.234658] 102148 — NOIR: Deductive Mystery Game
+  2. [3.234658] 111124 — Dark Moon
+  3. [3.234658] 1254 — Crack the Case
+  4. [3.234658] 1275 — 221B Baker Street: The Master Detective Game
+  5. [3.234658] 134352 — Two Rooms and a Boom
+  6. [3.234658] 135779 — A Fake Artist Goes to New York
+  7. [3.234658] 139030 — Mascarade
+  8. [3.234658] 143741 — BANG! The Dice Game
+  9. [3.234658] 147949 — One Night Ultimate Werewolf
+ 10. [3.234658] 1484 — Clue: The Great Museum Caper
+ 11. [3.234658] 148740 — Scotland Yard Master
+ 12. [3.234658] 149869 — Sherlock 13
+ 13. [3.234658] 152241 — Ultimate Werewolf
+ 14. [3.234658] 152242 — Ultimate Werewolf: Deluxe Edition
+ 15. [3.234658] 153064 — Good Cop Bad Cop
+ 16. [3.234658] 1533 — Ghost Chase
+ 17. [3.234658] 156129 — Deception: Murder in Hong Kong
+ 18. [3.234658] 163166 — One Night Ultimate Werewolf: Daybreak
+ 19. [3.234658] 166136 — One Night Werewolf: Super Powers
+ 20. [3.234658] 166384 — Spyfall
+
+=== tf_boolean__idf_probabilistic__norm_euclidean ===
+  1. [0.287009] 204431 — One Night Ultimate Alien
+  2. [0.270642] 373709 — Werwölfe: Schnupperpack
+  3. [0.231278] 225167 — Human Punishment: Social Deduction 2.0
+  4. [0.230665] 339647 — One Night Ultimate Werewolf: Epic Battle
+  5. [0.224774] 425442 — Time Bomb: Undercover
+  6. [0.223972] 32969 — Innsmouth Escape
+  7. [0.214362] 370597 — Fugitive (Second Edition)
+  8. [0.212907] 193213 — Millions of Dollars
+  9. [0.212799] 134352 — Two Rooms and a Boom
+ 10. [0.211929] 286927 — One Night Ultimate Super Heroes
+ 11. [0.209595] 359235 — Death Note: Le Jeu d'Enquête
+ 12. [0.208911] 1533 — Ghost Chase
+ 13. [0.204542] 415508 — Betrayal: Deck of Lost Souls
+ 14. [0.203645] 30879 — Police 07
+ 15. [0.203377] 152241 — Ultimate Werewolf
+ 16. [0.201339] 285183 — Secret Operation
+ 17. [0.200968] 152242 — Ultimate Werewolf: Deluxe Edition
+ 18. [0.199517] 307997 — Insider Black
+ 19. [0.197926] 369496 — TimeBomb Legacy
+ 20. [0.196650] 139030 — Mascarade
+
+=== tf_log_average__idf_classic__norm_none ===
+  1. [4.107296] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [4.009166] 192927 — Last Friday
+  3. [3.997588] 470193 — Possess Me, Satan
+  4. [3.930668] 320718 — Hidden Leaders
+  5. [3.916927] 359235 — Death Note: Le Jeu d'Enquête
+  6. [3.775056] 193213 — Millions of Dollars
+  7. [3.757259] 313262 — Shamans
+  8. [3.733308] 367379 — Deal with the Devil
+  9. [3.725412] 171131 — Captain Sonar
+ 10. [3.716185] 271601 — Feed the Kraken
+ 11. [3.680440] 176361 — One Night Revolution
+ 12. [3.634266] 1275 — 221B Baker Street: The Master Detective Game
+ 13. [3.631839] 225167 — Human Punishment: Social Deduction 2.0
+ 14. [3.591559] 437139 — Ouija Manor
+ 15. [3.574958] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 16. [3.531423] 403000 — Traitors Aboard
+ 17. [3.526499] 410722 — Dark Romance
+ 18. [3.501699] 153064 — Good Cop Bad Cop
+ 19. [3.500074] 434283 — Habemus Papam
+ 20. [3.477066] 316287 — Quest
+
+=== tf_log_average__idf_classic__norm_euclidean ===
+  1. [0.295435] 204431 — One Night Ultimate Alien
+  2. [0.278703] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.267651] 225167 — Human Punishment: Social Deduction 2.0
+  4. [0.263632] 193213 — Millions of Dollars
+  5. [0.262911] 359527 — Hidden Leaders (Kickstarter Edition)
+  6. [0.255226] 134352 — Two Rooms and a Boom
+  7. [0.249642] 32969 — Innsmouth Escape
+  8. [0.246366] 313262 — Shamans
+  9. [0.241617] 373709 — Werwölfe: Schnupperpack
+ 10. [0.237534] 339647 — One Night Ultimate Werewolf: Epic Battle
+ 11. [0.236214] 370597 — Fugitive (Second Edition)
+ 12. [0.235832] 192927 — Last Friday
+ 13. [0.230196] 425442 — Time Bomb: Undercover
+ 14. [0.222442] 152241 — Ultimate Werewolf
+ 15. [0.222056] 409869 — Last Code Standing
+ 16. [0.220996] 1533 — Ghost Chase
+ 17. [0.215427] 176361 — One Night Revolution
+ 18. [0.214999] 153064 — Good Cop Bad Cop
+ 19. [0.213044] 281206 — Agatha Christie: Death on the Cards
+ 20. [0.209510] 400489 — Galactic Heroes
+
+=== tf_log_average__idf_smoothed__norm_none ===
+  1. [7.731638] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [7.586561] 192927 — Last Friday
+  3. [7.585752] 470193 — Possess Me, Satan
+  4. [7.461189] 359235 — Death Note: Le Jeu d'Enquête
+  5. [7.403386] 320718 — Hidden Leaders
+  6. [7.184596] 193213 — Millions of Dollars
+  7. [7.090011] 313262 — Shamans
+  8. [7.084258] 367379 — Deal with the Devil
+  9. [7.083943] 171131 — Captain Sonar
+ 10. [7.049097] 271601 — Feed the Kraken
+ 11. [6.991350] 176361 — One Night Revolution
+ 12. [6.912514] 1275 — 221B Baker Street: The Master Detective Game
+ 13. [6.862874] 225167 — Human Punishment: Social Deduction 2.0
+ 14. [6.799707] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 15. [6.786760] 437139 — Ouija Manor
+ 16. [6.720919] 403000 — Traitors Aboard
+ 17. [6.710021] 410722 — Dark Romance
+ 18. [6.618412] 153064 — Good Cop Bad Cop
+ 19. [6.609442] 306321 — Night of the Ninja
+ 20. [6.598890] 434283 — Habemus Papam
+
+=== tf_log_average__idf_smoothed__norm_euclidean ===
+  1. [0.337143] 193213 — Millions of Dollars
+  2. [0.336417] 204431 — One Night Ultimate Alien
+  3. [0.329149] 359235 — Death Note: Le Jeu d'Enquête
+  4. [0.324849] 225167 — Human Punishment: Social Deduction 2.0
+  5. [0.317671] 339647 — One Night Ultimate Werewolf: Epic Battle
+  6. [0.313743] 359527 — Hidden Leaders (Kickstarter Edition)
+  7. [0.310597] 373709 — Werwölfe: Schnupperpack
+  8. [0.304762] 134352 — Two Rooms and a Boom
+  9. [0.298877] 313262 — Shamans
+ 10. [0.293051] 192927 — Last Friday
+ 11. [0.289885] 32969 — Innsmouth Escape
+ 12. [0.289509] 409869 — Last Code Standing
+ 13. [0.281194] 425442 — Time Bomb: Undercover
+ 14. [0.280997] 370597 — Fugitive (Second Edition)
+ 15. [0.274782] 153064 — Good Cop Bad Cop
+ 16. [0.265649] 1533 — Ghost Chase
+ 17. [0.264262] 30879 — Police 07
+ 18. [0.262082] 176361 — One Night Revolution
+ 19. [0.259382] 152241 — Ultimate Werewolf
+ 20. [0.257819] 281206 — Agatha Christie: Death on the Cards
+
+=== tf_log_average__idf_probabilistic__norm_none ===
+  1. [3.984464] 359527 — Hidden Leaders (Kickstarter Edition)
+  2. [3.883907] 192927 — Last Friday
+  3. [3.869993] 470193 — Possess Me, Satan
+  4. [3.812583] 320718 — Hidden Leaders
+  5. [3.787764] 359235 — Death Note: Le Jeu d'Enquête
+  6. [3.651545] 193213 — Millions of Dollars
+  7. [3.642606] 313262 — Shamans
+  8. [3.614148] 367379 — Deal with the Devil
+  9. [3.604522] 171131 — Captain Sonar
+ 10. [3.598019] 271601 — Feed the Kraken
+ 11. [3.561724] 176361 — One Night Revolution
+ 12. [3.519907] 225167 — Human Punishment: Social Deduction 2.0
+ 13. [3.516384] 1275 — 221B Baker Street: The Master Detective Game
+ 14. [3.480868] 437139 — Ouija Manor
+ 15. [3.458999] 208533 — Batman: The Animated Series – Almost Got 'Im Card Game
+ 16. [3.415883] 403000 — Traitors Aboard
+ 17. [3.411722] 410722 — Dark Romance
+ 18. [3.393829] 434283 — Habemus Papam
+ 19. [3.393494] 153064 — Good Cop Bad Cop
+ 20. [3.369621] 316287 — Quest
+
+=== tf_log_average__idf_probabilistic__norm_euclidean ===
+  1. [0.290781] 204431 — One Night Ultimate Alien
+  2. [0.273355] 359235 — Death Note: Le Jeu d'Enquête
+  3. [0.262230] 225167 — Human Punishment: Social Deduction 2.0
+  4. [0.258682] 359527 — Hidden Leaders (Kickstarter Edition)
+  5. [0.256974] 193213 — Millions of Dollars
+  6. [0.250947] 134352 — Two Rooms and a Boom
+  7. [0.245823] 32969 — Innsmouth Escape
+  8. [0.241667] 313262 — Shamans
+  9. [0.235295] 373709 — Werwölfe: Schnupperpack
+ 10. [0.232218] 370597 — Fugitive (Second Edition)
+ 11. [0.231151] 339647 — One Night Ultimate Werewolf: Epic Battle
+ 12. [0.230508] 192927 — Last Friday
+ 13. [0.225452] 425442 — Time Bomb: Undercover
+ 14. [0.218464] 152241 — Ultimate Werewolf
+ 15. [0.217568] 409869 — Last Code Standing
+ 16. [0.216767] 1533 — Ghost Chase
+ 17. [0.210849] 176361 — One Night Revolution
+ 18. [0.210226] 153064 — Good Cop Bad Cop
+ 19. [0.209777] 281206 — Agatha Christie: Death on the Cards
+ 20. [0.205305] 400489 — Galactic Heroes
+
+Report saved to: data/experiment_results/formal_evaluation/hidden_role_deduction_20261121_024856_782423.json

@@ -1,0 +1,271 @@
+﻿query_id	query	configuration	tf_method	idf_method	normalization	shared_documents	top10_overlap	top10_overlap_fraction	top20_overlap	top20_jaccard	spearman_rho	kendall_tau
+Q01	cooperative disease	tf_natural__idf_classic__norm_none	natural	classic	none	11	7	0.7	11	0.3793103448275862	0.6363636363636364	0.6
+Q01	cooperative disease	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	8	6	0.6	8	0.25	0.6666666666666667	0.5
+Q01	cooperative disease	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	7	6	0.6	7	0.21212121212121213	0.9642857142857143	0.9047619047619048
+Q01	cooperative disease	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	5	4	0.4	5	0.14285714285714285	0.5	0.4
+Q01	cooperative disease	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	11	7	0.7	11	0.3793103448275862	0.6363636363636364	0.6
+Q01	cooperative disease	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	8	6	0.6	8	0.25	0.6666666666666667	0.5
+Q01	cooperative disease	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	18	8	0.8	18	0.8181818181818182	0.8410732714138287	0.6862745098039216
+Q01	cooperative disease	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	18	9	0.9	18	0.8181818181818182	0.7915376676986584	0.6339869281045751
+Q01	cooperative disease	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	18	6	0.6	18	0.8181818181818182	0.6676986584107327	0.49019607843137253
+Q01	cooperative disease	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	16	8	0.8	16	0.6666666666666666	0.55	0.4
+Q01	cooperative disease	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	18	8	0.8	18	0.8181818181818182	0.8410732714138287	0.6862745098039216
+Q01	cooperative disease	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	18	9	0.9	18	0.8181818181818182	0.7936016511867905	0.6209150326797386
+Q01	cooperative disease	tf_maximum__idf_classic__norm_none	maximum	classic	none	18	7	0.7	18	0.8181818181818182	0.5335397316821465	0.477124183006536
+Q01	cooperative disease	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	16	5	0.5	16	0.6666666666666666	-0.34705882352941186	-0.2833333333333333
+Q01	cooperative disease	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	18	6	0.6	18	0.8181818181818182	0.39525283797729616	0.3333333333333333
+Q01	cooperative disease	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	15	4	0.4	15	0.6	-0.30000000000000004	-0.18095238095238095
+Q01	cooperative disease	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	18	7	0.7	18	0.8181818181818182	0.5294117647058824	0.46405228758169936
+Q01	cooperative disease	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	16	5	0.5	16	0.6666666666666666	-0.26764705882352935	-0.23333333333333334
+Q01	cooperative disease	tf_boolean__idf_classic__norm_none	boolean	classic	none	14	5	0.5	14	0.5384615384615384	-0.09010989010989001	-0.03296703296703297
+Q01	cooperative disease	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	14	4	0.4	14	0.5384615384615384	-0.31868131868131866	-0.23076923076923078
+Q01	cooperative disease	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	14	5	0.5	14	0.5384615384615384	-0.09010989010989001	-0.03296703296703297
+Q01	cooperative disease	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	13	4	0.4	13	0.48148148148148145	-0.30219780219780223	-0.20512820512820512
+Q01	cooperative disease	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	14	5	0.5	14	0.5384615384615384	-0.09010989010989001	-0.03296703296703297
+Q01	cooperative disease	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	14	4	0.4	14	0.5384615384615384	-0.3758241758241758	-0.2967032967032967
+Q01	cooperative disease	tf_log_average__idf_classic__norm_none	log_average	classic	none	18	8	0.8	18	0.8181818181818182	0.8679050567595459	0.7254901960784313
+Q01	cooperative disease	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	18	9	0.9	18	0.8181818181818182	0.7915376676986584	0.6339869281045751
+Q01	cooperative disease	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	18	7	0.7	18	0.8181818181818182	0.6924664602683179	0.5163398692810458
+Q01	cooperative disease	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	16	8	0.8	16	0.6666666666666666	0.55	0.4
+Q01	cooperative disease	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	18	8	0.8	18	0.8181818181818182	0.8761609907120743	0.738562091503268
+Q01	cooperative disease	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	18	9	0.9	18	0.8181818181818182	0.7936016511867905	0.6209150326797386
+Q02	medieval economic strategy	tf_natural__idf_classic__norm_none	natural	classic	none	5	3	0.3	5	0.14285714285714285	0.9	0.8
+Q02	medieval economic strategy	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	5	3	0.3	5	0.14285714285714285	0.6	0.4
+Q02	medieval economic strategy	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	4	3	0.3	4	0.1111111111111111	1.0	1.0
+Q02	medieval economic strategy	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	6	3	0.3	6	0.17647058823529413	0.6	0.4666666666666667
+Q02	medieval economic strategy	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	5	3	0.3	5	0.14285714285714285	0.9	0.8
+Q02	medieval economic strategy	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	5	2	0.2	5	0.14285714285714285	0.6	0.4
+Q02	medieval economic strategy	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	11	6	0.6	11	0.3793103448275862	-0.06363636363636371	-0.09090909090909091
+Q02	medieval economic strategy	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	9	5	0.5	9	0.2903225806451613	0.7166666666666667	0.5555555555555556
+Q02	medieval economic strategy	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	10	5	0.5	10	0.3333333333333333	-0.1393939393939394	-0.1111111111111111
+Q02	medieval economic strategy	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	10	5	0.5	10	0.3333333333333333	0.6606060606060606	0.4666666666666667
+Q02	medieval economic strategy	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	11	7	0.7	11	0.3793103448275862	0.045454545454545414	0.01818181818181818
+Q02	medieval economic strategy	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	0.7166666666666667	0.5555555555555556
+Q02	medieval economic strategy	tf_maximum__idf_classic__norm_none	maximum	classic	none	13	5	0.5	13	0.48148148148148145	0.5879120879120879	0.4358974358974359
+Q02	medieval economic strategy	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	9	4	0.4	9	0.2903225806451613	0.55	0.4444444444444444
+Q02	medieval economic strategy	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	12	4	0.4	12	0.42857142857142855	0.5804195804195804	0.42424242424242425
+Q02	medieval economic strategy	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	9	3	0.3	9	0.2903225806451613	0.3666666666666667	0.3333333333333333
+Q02	medieval economic strategy	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	13	5	0.5	13	0.48148148148148145	0.5659340659340659	0.41025641025641024
+Q02	medieval economic strategy	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	8	4	0.4	8	0.25	0.5476190476190477	0.42857142857142855
+Q02	medieval economic strategy	tf_boolean__idf_classic__norm_none	boolean	classic	none	4	2	0.2	4	0.1111111111111111	-0.19999999999999996	0.0
+Q02	medieval economic strategy	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	6	3	0.3	6	0.17647058823529413	0.8857142857142857	0.7333333333333333
+Q02	medieval economic strategy	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	4	2	0.2	4	0.1111111111111111	-0.19999999999999996	0.0
+Q02	medieval economic strategy	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	7	3	0.3	7	0.21212121212121213	0.3571428571428571	0.23809523809523808
+Q02	medieval economic strategy	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	4	2	0.2	4	0.1111111111111111	-0.19999999999999996	0.0
+Q02	medieval economic strategy	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	8	3	0.3	8	0.25	0.3571428571428571	0.21428571428571427
+Q02	medieval economic strategy	tf_log_average__idf_classic__norm_none	log_average	classic	none	14	7	0.7	14	0.5384615384615384	0.23516483516483522	0.2087912087912088
+Q02	medieval economic strategy	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	9	5	0.5	9	0.2903225806451613	0.7166666666666667	0.5555555555555556
+Q02	medieval economic strategy	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	13	6	0.6	13	0.48148148148148145	0.2637362637362637	0.1794871794871795
+Q02	medieval economic strategy	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	10	5	0.5	10	0.3333333333333333	0.6606060606060606	0.4666666666666667
+Q02	medieval economic strategy	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	14	8	0.8	14	0.5384615384615384	0.39780219780219783	0.25274725274725274
+Q02	medieval economic strategy	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	0.7166666666666667	0.5555555555555556
+Q03	space exploration	tf_natural__idf_classic__norm_none	natural	classic	none	4	1	0.1	4	0.1111111111111111	1.0	1.0
+Q03	space exploration	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	7	4	0.4	7	0.21212121212121213	0.0714285714285714	0.047619047619047616
+Q03	space exploration	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	4	1	0.1	4	0.1111111111111111	1.0	1.0
+Q03	space exploration	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	8	2	0.2	8	0.25	0.09523809523809523	0.07142857142857142
+Q03	space exploration	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	4	1	0.1	4	0.1111111111111111	1.0	1.0
+Q03	space exploration	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	0.1333333333333333	0.05555555555555555
+Q03	space exploration	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	7	3	0.3	7	0.21212121212121213	0.7142857142857143	0.6190476190476191
+Q03	space exploration	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	8	3	0.3	8	0.25	-0.0714285714285714	-0.07142857142857142
+Q03	space exploration	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	7	3	0.3	7	0.21212121212121213	0.7142857142857143	0.6190476190476191
+Q03	space exploration	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	9	3	0.3	9	0.2903225806451613	-0.03333333333333344	-0.05555555555555555
+Q03	space exploration	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	7	3	0.3	7	0.21212121212121213	0.7142857142857143	0.6190476190476191
+Q03	space exploration	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	7	3	0.3	7	0.21212121212121213	0.3928571428571429	0.23809523809523808
+Q03	space exploration	tf_maximum__idf_classic__norm_none	maximum	classic	none	8	3	0.3	8	0.25	0.47619047619047616	0.35714285714285715
+Q03	space exploration	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	5	1	0.1	5	0.14285714285714285	-1.0	-1.0
+Q03	space exploration	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	8	3	0.3	8	0.25	0.47619047619047616	0.35714285714285715
+Q03	space exploration	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	6	1	0.1	6	0.17647058823529413	-0.37142857142857144	-0.3333333333333333
+Q03	space exploration	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	8	3	0.3	8	0.25	0.47619047619047616	0.35714285714285715
+Q03	space exploration	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	5	1	0.1	5	0.14285714285714285	-1.0	-1.0
+Q03	space exploration	tf_boolean__idf_classic__norm_none	boolean	classic	none	1	0	0.0	1	0.02564102564102564		
+Q03	space exploration	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	2	0	0.0	2	0.05263157894736842	-1.0	-1.0
+Q03	space exploration	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	1	0	0.0	1	0.02564102564102564		
+Q03	space exploration	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	2	0	0.0	2	0.05263157894736842	1.0	1.0
+Q03	space exploration	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	1	0	0.0	1	0.02564102564102564		
+Q03	space exploration	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	2	0	0.0	2	0.05263157894736842	-1.0	-1.0
+Q03	space exploration	tf_log_average__idf_classic__norm_none	log_average	classic	none	11	5	0.5	11	0.3793103448275862	0.6727272727272727	0.5272727272727272
+Q03	space exploration	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	8	3	0.3	8	0.25	-0.0714285714285714	-0.07142857142857142
+Q03	space exploration	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	10	5	0.5	10	0.3333333333333333	0.6848484848484848	0.5555555555555556
+Q03	space exploration	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	9	3	0.3	9	0.2903225806451613	-0.03333333333333344	-0.05555555555555555
+Q03	space exploration	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	11	5	0.5	11	0.3793103448275862	0.7	0.5636363636363636
+Q03	space exploration	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	7	3	0.3	7	0.21212121212121213	0.3928571428571429	0.23809523809523808
+Q04	deck building fantasy	tf_natural__idf_classic__norm_none	natural	classic	none	4	2	0.2	4	0.1111111111111111	1.0	1.0
+Q04	deck building fantasy	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	8	3	0.3	8	0.25	0.1428571428571429	0.14285714285714285
+Q04	deck building fantasy	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	4	2	0.2	4	0.1111111111111111	0.8	0.6666666666666666
+Q04	deck building fantasy	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	9	4	0.4	9	0.2903225806451613	0.55	0.3333333333333333
+Q04	deck building fantasy	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	4	2	0.2	4	0.1111111111111111	1.0	1.0
+Q04	deck building fantasy	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	7	3	0.3	7	0.21212121212121213	0.6071428571428572	0.3333333333333333
+Q04	deck building fantasy	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	8	3	0.3	8	0.25	0.30952380952380953	0.21428571428571427
+Q04	deck building fantasy	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	11	4	0.4	11	0.3793103448275862	0.509090909090909	0.34545454545454546
+Q04	deck building fantasy	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	8	3	0.3	8	0.25	0.30952380952380953	0.21428571428571427
+Q04	deck building fantasy	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	13	5	0.5	13	0.48148148148148145	0.7417582417582418	0.5641025641025641
+Q04	deck building fantasy	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	8	3	0.3	8	0.25	0.30952380952380953	0.21428571428571427
+Q04	deck building fantasy	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	11	4	0.4	11	0.3793103448275862	0.5181818181818182	0.38181818181818183
+Q04	deck building fantasy	tf_maximum__idf_classic__norm_none	maximum	classic	none	11	3	0.3	11	0.3793103448275862	0.34545454545454546	0.2727272727272727
+Q04	deck building fantasy	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	10	4	0.4	10	0.3333333333333333	0.7090909090909091	0.5111111111111111
+Q04	deck building fantasy	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	11	3	0.3	11	0.3793103448275862	0.2909090909090909	0.23636363636363636
+Q04	deck building fantasy	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	10	4	0.4	10	0.3333333333333333	0.793939393939394	0.6
+Q04	deck building fantasy	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	11	3	0.3	11	0.3793103448275862	0.3545454545454545	0.2727272727272727
+Q04	deck building fantasy	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	0.65	0.3888888888888889
+Q04	deck building fantasy	tf_boolean__idf_classic__norm_none	boolean	classic	none	2	0	0.0	2	0.05263157894736842	-1.0	-1.0
+Q04	deck building fantasy	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	7	2	0.2	7	0.21212121212121213	0.8571428571428572	0.7142857142857143
+Q04	deck building fantasy	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	2	0	0.0	2	0.05263157894736842	-1.0	-1.0
+Q04	deck building fantasy	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	6	2	0.2	6	0.17647058823529413	0.4285714285714286	0.4666666666666667
+Q04	deck building fantasy	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	2	0	0.0	2	0.05263157894736842	-1.0	-1.0
+Q04	deck building fantasy	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	6	1	0.1	6	0.17647058823529413	0.8285714285714285	0.7333333333333333
+Q04	deck building fantasy	tf_log_average__idf_classic__norm_none	log_average	classic	none	10	3	0.3	10	0.3333333333333333	0.2727272727272727	0.15555555555555556
+Q04	deck building fantasy	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	11	4	0.4	11	0.3793103448275862	0.509090909090909	0.34545454545454546
+Q04	deck building fantasy	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	10	3	0.3	10	0.3333333333333333	0.38181818181818183	0.24444444444444444
+Q04	deck building fantasy	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	13	5	0.5	13	0.48148148148148145	0.7417582417582418	0.5641025641025641
+Q04	deck building fantasy	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	10	3	0.3	10	0.3333333333333333	0.36969696969696975	0.24444444444444444
+Q04	deck building fantasy	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	11	4	0.4	11	0.3793103448275862	0.5181818181818182	0.38181818181818183
+Q05	hidden role deduction	tf_natural__idf_classic__norm_none	natural	classic	none	5	2	0.2	5	0.14285714285714285	-0.10000000000000009	0.0
+Q05	hidden role deduction	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	9	5	0.5	9	0.2903225806451613	0.6166666666666667	0.4444444444444444
+Q05	hidden role deduction	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	5	2	0.2	5	0.14285714285714285	-0.10000000000000009	0.0
+Q05	hidden role deduction	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	7	5	0.5	7	0.21212121212121213	0.4642857142857143	0.3333333333333333
+Q05	hidden role deduction	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	5	2	0.2	5	0.14285714285714285	-0.10000000000000009	0.0
+Q05	hidden role deduction	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	9	5	0.5	9	0.2903225806451613	0.5	0.3888888888888889
+Q05	hidden role deduction	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	9	3	0.3	9	0.2903225806451613	-0.10000000000000009	-0.16666666666666666
+Q05	hidden role deduction	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	14	7	0.7	14	0.5384615384615384	0.2395604395604396	0.16483516483516483
+Q05	hidden role deduction	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	9	3	0.3	9	0.2903225806451613	0.01666666666666672	-0.1111111111111111
+Q05	hidden role deduction	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	14	8	0.8	14	0.5384615384615384	0.5076923076923077	0.3626373626373626
+Q05	hidden role deduction	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	9	3	0.3	9	0.2903225806451613	-0.10000000000000009	-0.16666666666666666
+Q05	hidden role deduction	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	14	6	0.6	14	0.5384615384615384	0.19999999999999996	0.12087912087912088
+Q05	hidden role deduction	tf_maximum__idf_classic__norm_none	maximum	classic	none	14	6	0.6	14	0.5384615384615384	0.7142857142857143	0.6483516483516484
+Q05	hidden role deduction	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	11	5	0.5	11	0.3793103448275862	-0.15454545454545454	-0.12727272727272726
+Q05	hidden role deduction	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	14	6	0.6	14	0.5384615384615384	0.7142857142857143	0.6483516483516484
+Q05	hidden role deduction	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	12	5	0.5	12	0.42857142857142855	0.027972027972028024	0.0
+Q05	hidden role deduction	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	14	6	0.6	14	0.5384615384615384	0.7142857142857143	0.6483516483516484
+Q05	hidden role deduction	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	11	5	0.5	11	0.3793103448275862	-0.13636363636363646	-0.09090909090909091
+Q05	hidden role deduction	tf_boolean__idf_classic__norm_none	boolean	classic	none	3	1	0.1	3	0.08108108108108109	1.0	1.0
+Q05	hidden role deduction	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	10	4	0.4	10	0.3333333333333333	-0.2606060606060605	-0.24444444444444444
+Q05	hidden role deduction	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	3	1	0.1	3	0.08108108108108109	1.0	1.0
+Q05	hidden role deduction	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	11	4	0.4	11	0.3793103448275862	-0.09090909090909083	-0.09090909090909091
+Q05	hidden role deduction	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	3	1	0.1	3	0.08108108108108109	1.0	1.0
+Q05	hidden role deduction	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	-0.3833333333333333	-0.2777777777777778
+Q05	hidden role deduction	tf_log_average__idf_classic__norm_none	log_average	classic	none	11	5	0.5	11	0.3793103448275862	0.23636363636363633	0.12727272727272726
+Q05	hidden role deduction	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	14	7	0.7	14	0.5384615384615384	0.2395604395604396	0.16483516483516483
+Q05	hidden role deduction	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	11	5	0.5	11	0.3793103448275862	0.2909090909090909	0.16363636363636364
+Q05	hidden role deduction	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	14	8	0.8	14	0.5384615384615384	0.5076923076923077	0.3626373626373626
+Q05	hidden role deduction	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	11	5	0.5	11	0.3793103448275862	0.23636363636363633	0.12727272727272726
+Q05	hidden role deduction	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	14	6	0.6	14	0.5384615384615384	0.19999999999999996	0.12087912087912088
+Q06	civilization development	tf_natural__idf_classic__norm_none	natural	classic	none	5	1	0.1	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q06	civilization development	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	3	2	0.2	3	0.08108108108108109	-0.5	-0.3333333333333333
+Q06	civilization development	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	5	1	0.1	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q06	civilization development	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	4	1	0.1	4	0.1111111111111111	-0.3999999999999999	-0.3333333333333333
+Q06	civilization development	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	5	1	0.1	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q06	civilization development	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	3	2	0.2	3	0.08108108108108109	-0.5	-0.3333333333333333
+Q06	civilization development	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	14	6	0.6	14	0.5384615384615384	0.20879120879120883	0.054945054945054944
+Q06	civilization development	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	13	8	0.8	13	0.48148148148148145	0.7197802197802198	0.5128205128205128
+Q06	civilization development	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	14	6	0.6	14	0.5384615384615384	0.20879120879120883	0.054945054945054944
+Q06	civilization development	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	17	8	0.8	17	0.7391304347826086	0.6151960784313726	0.4852941176470588
+Q06	civilization development	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	14	6	0.6	14	0.5384615384615384	0.20879120879120883	0.054945054945054944
+Q06	civilization development	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	13	8	0.8	13	0.48148148148148145	0.7417582417582418	0.5384615384615384
+Q06	civilization development	tf_maximum__idf_classic__norm_none	maximum	classic	none	17	7	0.7	17	0.7391304347826086	0.3088235294117647	0.20588235294117646
+Q06	civilization development	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	12	6	0.6	12	0.42857142857142855	0.5524475524475525	0.42424242424242425
+Q06	civilization development	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	17	7	0.7	17	0.7391304347826086	0.32843137254901966	0.23529411764705882
+Q06	civilization development	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	13	6	0.6	13	0.48148148148148145	0.532967032967033	0.38461538461538464
+Q06	civilization development	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	17	7	0.7	17	0.7391304347826086	0.3088235294117647	0.20588235294117646
+Q06	civilization development	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	12	7	0.7	12	0.42857142857142855	0.5314685314685315	0.42424242424242425
+Q06	civilization development	tf_boolean__idf_classic__norm_none	boolean	classic	none	5	1	0.1	5	0.14285714285714285	-0.8	-0.6
+Q06	civilization development	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	11	4	0.4	11	0.3793103448275862	0.12727272727272732	0.05454545454545454
+Q06	civilization development	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	5	1	0.1	5	0.14285714285714285	-0.8	-0.6
+Q06	civilization development	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	11	4	0.4	11	0.3793103448275862	0.18181818181818177	0.09090909090909091
+Q06	civilization development	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	5	1	0.1	5	0.14285714285714285	-0.8	-0.6
+Q06	civilization development	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	11	4	0.4	11	0.3793103448275862	0.12727272727272732	0.05454545454545454
+Q06	civilization development	tf_log_average__idf_classic__norm_none	log_average	classic	none	16	6	0.6	16	0.6666666666666666	0.19117647058823528	0.1
+Q06	civilization development	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	13	8	0.8	13	0.48148148148148145	0.7197802197802198	0.5128205128205128
+Q06	civilization development	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	16	6	0.6	16	0.6666666666666666	0.17647058823529416	0.08333333333333333
+Q06	civilization development	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	17	8	0.8	17	0.7391304347826086	0.6151960784313726	0.4852941176470588
+Q06	civilization development	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	16	6	0.6	16	0.6666666666666666	0.19117647058823528	0.1
+Q06	civilization development	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	13	8	0.8	13	0.48148148148148145	0.7417582417582418	0.5384615384615384
+Q07	train route building	tf_natural__idf_classic__norm_none	natural	classic	none	7	2	0.2	7	0.21212121212121213	-0.1428571428571428	-0.047619047619047616
+Q07	train route building	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	6	3	0.3	6	0.17647058823529413	0.37142857142857144	0.3333333333333333
+Q07	train route building	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	7	2	0.2	7	0.21212121212121213	-0.1428571428571428	-0.047619047619047616
+Q07	train route building	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	6	3	0.3	6	0.17647058823529413	0.3142857142857143	0.2
+Q07	train route building	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	7	2	0.2	7	0.21212121212121213	-0.1428571428571428	-0.047619047619047616
+Q07	train route building	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	7	2	0.2	7	0.21212121212121213	0.6071428571428572	0.5238095238095238
+Q07	train route building	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	12	5	0.5	12	0.42857142857142855	0.19580419580419584	0.09090909090909091
+Q07	train route building	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	13	7	0.7	13	0.48148148148148145	0.5274725274725275	0.358974358974359
+Q07	train route building	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	10	5	0.5	10	0.3333333333333333	0.2606060606060606	0.06666666666666667
+Q07	train route building	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	13	6	0.6	13	0.48148148148148145	0.2692307692307693	0.1794871794871795
+Q07	train route building	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	12	5	0.5	12	0.42857142857142855	0.19580419580419584	0.09090909090909091
+Q07	train route building	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	13	7	0.7	13	0.48148148148148145	0.5714285714285714	0.41025641025641024
+Q07	train route building	tf_maximum__idf_classic__norm_none	maximum	classic	none	15	6	0.6	15	0.6	0.2321428571428571	0.14285714285714285
+Q07	train route building	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	11	5	0.5	11	0.3793103448275862	0.2272727272727273	0.16363636363636364
+Q07	train route building	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	14	6	0.6	14	0.5384615384615384	0.01538461538461533	-0.03296703296703297
+Q07	train route building	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	10	5	0.5	10	0.3333333333333333	0.1515151515151515	0.1111111111111111
+Q07	train route building	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	16	6	0.6	16	0.6666666666666666	0.2852941176470588	0.16666666666666666
+Q07	train route building	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	11	5	0.5	11	0.3793103448275862	0.28181818181818186	0.2
+Q07	train route building	tf_boolean__idf_classic__norm_none	boolean	classic	none	4	0	0.0	4	0.1111111111111111	-0.3999999999999999	-0.3333333333333333
+Q07	train route building	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	8	4	0.4	8	0.25	-0.3571428571428572	-0.2857142857142857
+Q07	train route building	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	4	0	0.0	4	0.1111111111111111	-0.3999999999999999	-0.3333333333333333
+Q07	train route building	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	9	3	0.3	9	0.2903225806451613	-0.1333333333333333	-0.1111111111111111
+Q07	train route building	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	4	0	0.0	4	0.1111111111111111	-0.3999999999999999	-0.3333333333333333
+Q07	train route building	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	8	4	0.4	8	0.25	-0.3571428571428572	-0.2857142857142857
+Q07	train route building	tf_log_average__idf_classic__norm_none	log_average	classic	none	13	5	0.5	13	0.48148148148148145	0.2417582417582418	0.20512820512820512
+Q07	train route building	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	13	7	0.7	13	0.48148148148148145	0.5274725274725275	0.358974358974359
+Q07	train route building	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	13	4	0.4	13	0.48148148148148145	0.2912087912087912	0.2564102564102564
+Q07	train route building	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	13	6	0.6	13	0.48148148148148145	0.2692307692307693	0.1794871794871795
+Q07	train route building	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	13	5	0.5	13	0.48148148148148145	0.1923076923076923	0.1794871794871795
+Q07	train route building	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	13	7	0.7	13	0.48148148148148145	0.5714285714285714	0.41025641025641024
+Q08	negotiation trading	tf_natural__idf_classic__norm_none	natural	classic	none	5	2	0.2	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q08	negotiation trading	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	10	5	0.5	10	0.3333333333333333	0.406060606060606	0.2
+Q08	negotiation trading	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	5	2	0.2	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q08	negotiation trading	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	11	5	0.5	11	0.3793103448275862	0.6181818181818182	0.38181818181818183
+Q08	negotiation trading	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	5	2	0.2	5	0.14285714285714285	-0.30000000000000004	-0.2
+Q08	negotiation trading	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	9	5	0.5	9	0.2903225806451613	0.2666666666666667	0.16666666666666666
+Q08	negotiation trading	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	6	3	0.3	6	0.17647058823529413	0.08571428571428574	0.06666666666666667
+Q08	negotiation trading	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	11	4	0.4	11	0.3793103448275862	0.018181818181818188	0.01818181818181818
+Q08	negotiation trading	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	6	3	0.3	6	0.17647058823529413	0.08571428571428574	0.06666666666666667
+Q08	negotiation trading	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	10	5	0.5	10	0.3333333333333333	0.1636363636363637	0.06666666666666667
+Q08	negotiation trading	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	6	3	0.3	6	0.17647058823529413	0.08571428571428574	0.06666666666666667
+Q08	negotiation trading	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	10	4	0.4	10	0.3333333333333333	-0.018181818181818077	-0.022222222222222223
+Q08	negotiation trading	tf_maximum__idf_classic__norm_none	maximum	classic	none	13	5	0.5	13	0.48148148148148145	0.07692307692307687	0.07692307692307693
+Q08	negotiation trading	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	8	3	0.3	8	0.25	0.04761904761904767	-0.07142857142857142
+Q08	negotiation trading	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	13	5	0.5	13	0.48148148148148145	0.07692307692307687	0.07692307692307693
+Q08	negotiation trading	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	8	3	0.3	8	0.25	0.23809523809523814	0.07142857142857142
+Q08	negotiation trading	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	13	5	0.5	13	0.48148148148148145	0.07692307692307687	0.07692307692307693
+Q08	negotiation trading	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	8	3	0.3	8	0.25	-0.11904761904761907	-0.21428571428571427
+Q08	negotiation trading	tf_boolean__idf_classic__norm_none	boolean	classic	none	5	0	0.0	5	0.14285714285714285	0.6	0.4
+Q08	negotiation trading	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	7	2	0.2	7	0.21212121212121213	-0.3214285714285714	-0.23809523809523808
+Q08	negotiation trading	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	5	0	0.0	5	0.14285714285714285	0.6	0.4
+Q08	negotiation trading	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	7	3	0.3	7	0.21212121212121213	-0.3928571428571428	-0.3333333333333333
+Q08	negotiation trading	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	5	0	0.0	5	0.14285714285714285	0.6	0.4
+Q08	negotiation trading	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	7	2	0.2	7	0.21212121212121213	-0.3214285714285714	-0.23809523809523808
+Q08	negotiation trading	tf_log_average__idf_classic__norm_none	log_average	classic	none	8	5	0.5	8	0.25	0.45238095238095233	0.2857142857142857
+Q08	negotiation trading	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	11	4	0.4	11	0.3793103448275862	0.018181818181818188	0.01818181818181818
+Q08	negotiation trading	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	8	5	0.5	8	0.25	0.45238095238095233	0.2857142857142857
+Q08	negotiation trading	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	10	5	0.5	10	0.3333333333333333	0.1636363636363637	0.06666666666666667
+Q08	negotiation trading	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	8	5	0.5	8	0.25	0.45238095238095233	0.2857142857142857
+Q08	negotiation trading	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	10	4	0.4	10	0.3333333333333333	-0.018181818181818077	-0.022222222222222223
+Q09	solo adventure campaign	tf_natural__idf_classic__norm_none	natural	classic	none	3	1	0.1	3	0.08108108108108109	-0.5	-0.3333333333333333
+Q09	solo adventure campaign	tf_natural__idf_classic__norm_euclidean	natural	classic	euclidean	9	4	0.4	9	0.2903225806451613	0.2666666666666667	0.2777777777777778
+Q09	solo adventure campaign	tf_natural__idf_smoothed__norm_none	natural	smoothed	none	3	1	0.1	3	0.08108108108108109	-0.5	-0.3333333333333333
+Q09	solo adventure campaign	tf_natural__idf_smoothed__norm_euclidean	natural	smoothed	euclidean	10	3	0.3	10	0.3333333333333333	0.1515151515151515	0.1111111111111111
+Q09	solo adventure campaign	tf_natural__idf_probabilistic__norm_none	natural	probabilistic	none	3	1	0.1	3	0.08108108108108109	-0.5	-0.3333333333333333
+Q09	solo adventure campaign	tf_natural__idf_probabilistic__norm_euclidean	natural	probabilistic	euclidean	9	4	0.4	9	0.2903225806451613	0.2666666666666667	0.2777777777777778
+Q09	solo adventure campaign	tf_logarithmic__idf_classic__norm_none	logarithmic	classic	none	13	4	0.4	13	0.48148148148148145	-0.005494505494505475	0.02564102564102564
+Q09	solo adventure campaign	tf_logarithmic__idf_classic__norm_euclidean	logarithmic	classic	euclidean	10	6	0.6	10	0.3333333333333333	0.5151515151515151	0.5111111111111111
+Q09	solo adventure campaign	tf_logarithmic__idf_smoothed__norm_none	logarithmic	smoothed	none	13	4	0.4	13	0.48148148148148145	-0.01098901098901095	0.0
+Q09	solo adventure campaign	tf_logarithmic__idf_smoothed__norm_euclidean	logarithmic	smoothed	euclidean	12	7	0.7	12	0.42857142857142855	0.5104895104895104	0.45454545454545453
+Q09	solo adventure campaign	tf_logarithmic__idf_probabilistic__norm_none	logarithmic	probabilistic	none	13	4	0.4	13	0.48148148148148145	-0.027472527472527375	0.0
+Q09	solo adventure campaign	tf_logarithmic__idf_probabilistic__norm_euclidean	logarithmic	probabilistic	euclidean	10	6	0.6	10	0.3333333333333333	0.5151515151515151	0.5111111111111111
+Q09	solo adventure campaign	tf_maximum__idf_classic__norm_none	maximum	classic	none	13	6	0.6	13	0.48148148148148145	-0.03296703296703307	0.0
+Q09	solo adventure campaign	tf_maximum__idf_classic__norm_euclidean	maximum	classic	euclidean	9	6	0.6	9	0.2903225806451613	0.8333333333333334	0.6666666666666666
+Q09	solo adventure campaign	tf_maximum__idf_smoothed__norm_none	maximum	smoothed	none	13	6	0.6	13	0.48148148148148145	-0.03296703296703307	0.0
+Q09	solo adventure campaign	tf_maximum__idf_smoothed__norm_euclidean	maximum	smoothed	euclidean	8	5	0.5	8	0.25	0.8095238095238095	0.6428571428571429
+Q09	solo adventure campaign	tf_maximum__idf_probabilistic__norm_none	maximum	probabilistic	none	13	6	0.6	13	0.48148148148148145	-0.03296703296703307	0.0
+Q09	solo adventure campaign	tf_maximum__idf_probabilistic__norm_euclidean	maximum	probabilistic	euclidean	9	6	0.6	9	0.2903225806451613	0.8333333333333334	0.6666666666666666
+Q09	solo adventure campaign	tf_boolean__idf_classic__norm_none	boolean	classic	none	1	0	0.0	1	0.02564102564102564		
+Q09	solo adventure campaign	tf_boolean__idf_classic__norm_euclidean	boolean	classic	euclidean	7	4	0.4	7	0.21212121212121213	0.7142857142857143	0.5238095238095238
+Q09	solo adventure campaign	tf_boolean__idf_smoothed__norm_none	boolean	smoothed	none	1	0	0.0	1	0.02564102564102564		
+Q09	solo adventure campaign	tf_boolean__idf_smoothed__norm_euclidean	boolean	smoothed	euclidean	6	2	0.2	6	0.17647058823529413	0.8285714285714285	0.6
+Q09	solo adventure campaign	tf_boolean__idf_probabilistic__norm_none	boolean	probabilistic	none	1	0	0.0	1	0.02564102564102564		
+Q09	solo adventure campaign	tf_boolean__idf_probabilistic__norm_euclidean	boolean	probabilistic	euclidean	7	4	0.4	7	0.21212121212121213	0.7142857142857143	0.5238095238095238
+Q09	solo adventure campaign	tf_log_average__idf_classic__norm_none	log_average	classic	none	14	6	0.6	14	0.5384615384615384	-0.06373626373626373	-0.03296703296703297
+Q09	solo adventure campaign	tf_log_average__idf_classic__norm_euclidean	log_average	classic	euclidean	10	6	0.6	10	0.3333333333333333	0.5151515151515151	0.5111111111111111
+Q09	solo adventure campaign	tf_log_average__idf_smoothed__norm_none	log_average	smoothed	none	14	6	0.6	14	0.5384615384615384	-0.06373626373626373	-0.03296703296703297
+Q09	solo adventure campaign	tf_log_average__idf_smoothed__norm_euclidean	log_average	smoothed	euclidean	12	7	0.7	12	0.42857142857142855	0.5104895104895104	0.45454545454545453
+Q09	solo adventure campaign	tf_log_average__idf_probabilistic__norm_none	log_average	probabilistic	none	14	6	0.6	14	0.5384615384615384	-0.06373626373626373	-0.03296703296703297
+Q09	solo adventure campaign	tf_log_average__idf_probabilistic__norm_euclidean	log_average	probabilistic	euclidean	10	6	0.6	10	0.3333333333333333	0.5151515151515151	0.5111111111111111

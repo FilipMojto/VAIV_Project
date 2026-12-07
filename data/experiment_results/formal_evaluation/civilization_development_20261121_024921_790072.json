@@ -1,0 +1,4065 @@
+{
+  "created_at": "2026-11-21T02:49:21.787695+01:00",
+  "query": "civilization development",
+  "processed_terms": {
+    "civilization": 1,
+    "development": 1
+  },
+  "dataset": {
+    "source_filename": "bgg_games_deduplicated_20261121_003935.tsv",
+    "source_sha256": "16cd41ed6f71efdf581a5ecae06e5951265638316d077337b67b2037ab91d465",
+    "document_count": "17648"
+  },
+  "index": {
+    "database_path": "data/indexes/bgg_games.sqlite3",
+    "schema_version": "1",
+    "tokenizer_pattern": "\\b[a-zA-Z]{3,}\\b",
+    "indexed_fields": [
+      "game_title",
+      "alternate_names",
+      "short_description",
+      "description",
+      "game_type",
+      "game_category",
+      "game_mechanic",
+      "game_family",
+      "designer",
+      "publisher",
+      "awards_honors"
+    ]
+  },
+  "experiment": {
+    "configuration_count": 30,
+    "candidate_count": 850,
+    "top_k": 20
+  },
+  "timings": {
+    "query_processing_seconds": 3.127800300717354e-05,
+    "candidate_retrieval_seconds": 0.2674443089927081,
+    "document_enrichment_seconds": 2.4226256426918553,
+    "ranking_wall_seconds": 24.430343205996905,
+    "total_experiment_seconds": 24.715184101994964
+  },
+  "configurations": {
+    "tf_natural__idf_classic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6702558940305607,
+        "sorting_seconds": 0.0008603850001236424,
+        "total_seconds": 0.6711162790306844,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 37.79739163768171
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 29.211802326803202
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 26.026082768400297
+        },
+        {
+          "rank": 4,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 19.65464365159449
+        },
+        {
+          "rank": 5,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 18.142747986087223
+        },
+        {
+          "rank": 6,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 18.142747986087223
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 15.442813109849418
+        },
+        {
+          "rank": 8,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 15.118956655072683
+        },
+        {
+          "rank": 9,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 13.93091744434215
+        },
+        {
+          "rank": 10,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 13.607060989565415
+        },
+        {
+          "rank": 11,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 13.607060989565415
+        },
+        {
+          "rank": 12,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 12.257093551446514
+        },
+        {
+          "rank": 13,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 12.095165324058147
+        },
+        {
+          "rank": 14,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 12.095165324058147
+        },
+        {
+          "rank": 15,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 12.095165324058147
+        },
+        {
+          "rank": 16,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 10.907126113327612
+        },
+        {
+          "rank": 17,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 10.745197885939247
+        },
+        {
+          "rank": 18,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 10.745197885939247
+        },
+        {
+          "rank": 19,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 10.58326965855088
+        },
+        {
+          "rank": 20,
+          "app_id": "182028",
+          "game_title": "Through the Ages: A New Story of Civilization",
+          "score": 10.58326965855088
+        }
+      ]
+    },
+    "tf_natural__idf_classic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6228435729863122,
+        "sorting_seconds": 0.0008029870077734813,
+        "total_seconds": 0.6236465599940857,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 0.5886200874029017
+        },
+        {
+          "rank": 2,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.5313902253190886
+        },
+        {
+          "rank": 3,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 0.49180275314148925
+        },
+        {
+          "rank": 4,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.4802959148462871
+        },
+        {
+          "rank": 5,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 0.4667188637312834
+        },
+        {
+          "rank": 6,
+          "app_id": "60",
+          "game_title": "Vinci",
+          "score": 0.4470267844585547
+        },
+        {
+          "rank": 7,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.43758807465716143
+        },
+        {
+          "rank": 8,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 0.4303535704520699
+        },
+        {
+          "rank": 9,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 0.42803174280795425
+        },
+        {
+          "rank": 10,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 0.41691929182688126
+        },
+        {
+          "rank": 11,
+          "app_id": "248125",
+          "game_title": "Monumental",
+          "score": 0.39838801548308084
+        },
+        {
+          "rank": 12,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 0.38814951176684753
+        },
+        {
+          "rank": 13,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.3806243081134585
+        },
+        {
+          "rank": 14,
+          "app_id": "3870",
+          "game_title": "7 Ages",
+          "score": 0.3740023477604519
+        },
+        {
+          "rank": 15,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 0.3703477580234292
+        },
+        {
+          "rank": 16,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 0.3684889762036971
+        },
+        {
+          "rank": 17,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 0.35386304302047117
+        },
+        {
+          "rank": 18,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.34676911085870027
+        },
+        {
+          "rank": 19,
+          "app_id": "249106",
+          "game_title": "SPQF",
+          "score": 0.33341088684622044
+        },
+        {
+          "rank": 20,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 0.32949681680945586
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6055180352414027,
+        "sorting_seconds": 0.0007958339992910624,
+        "total_seconds": 0.6063138692406937,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 62.77803008522322
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 48.19600576068103
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 43.01219572189272
+        },
+        {
+          "rank": 4,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 32.64457564431608
+        },
+        {
+          "rank": 5,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 30.133454440907148
+        },
+        {
+          "rank": 6,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 30.133454440907148
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 25.43434729803021
+        },
+        {
+          "rank": 8,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 25.11121203408929
+        },
+        {
+          "rank": 9,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 22.92322609462128
+        },
+        {
+          "rank": 10,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 22.60009083068036
+        },
+        {
+          "rank": 11,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 22.60009083068036
+        },
+        {
+          "rank": 12,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 20.25053725924189
+        },
+        {
+          "rank": 13,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 20.08896962727143
+        },
+        {
+          "rank": 14,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 20.08896962727143
+        },
+        {
+          "rank": 15,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 20.08896962727143
+        },
+        {
+          "rank": 16,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 17.900983687803425
+        },
+        {
+          "rank": 17,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 17.739416055832965
+        },
+        {
+          "rank": 18,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 17.739416055832965
+        },
+        {
+          "rank": 19,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 17.577848423862502
+        },
+        {
+          "rank": 20,
+          "app_id": "182028",
+          "game_title": "Through the Ages: A New Story of Civilization",
+          "score": 17.577848423862502
+        }
+      ]
+    },
+    "tf_natural__idf_smoothed__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6235420309094479,
+        "sorting_seconds": 0.0007924069941509515,
+        "total_seconds": 0.6243344379035989,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 0.5807502116089419
+        },
+        {
+          "rank": 2,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 0.4991118865401477
+        },
+        {
+          "rank": 3,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.49069306674761043
+        },
+        {
+          "rank": 4,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 0.46599837705765407
+        },
+        {
+          "rank": 5,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 0.44386839617584345
+        },
+        {
+          "rank": 6,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 0.43937525423567003
+        },
+        {
+          "rank": 7,
+          "app_id": "60",
+          "game_title": "Vinci",
+          "score": 0.42045468510500256
+        },
+        {
+          "rank": 8,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 0.4172403300093876
+        },
+        {
+          "rank": 9,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.4129491737388078
+        },
+        {
+          "rank": 10,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 0.40877765519462733
+        },
+        {
+          "rank": 11,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 0.40288601985031
+        },
+        {
+          "rank": 12,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.38291410478453786
+        },
+        {
+          "rank": 13,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.3699736113938965
+        },
+        {
+          "rank": 14,
+          "app_id": "249106",
+          "game_title": "SPQF",
+          "score": 0.36255991127497766
+        },
+        {
+          "rank": 15,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 0.3407505768220473
+        },
+        {
+          "rank": 16,
+          "app_id": "248125",
+          "game_title": "Monumental",
+          "score": 0.3289629518062018
+        },
+        {
+          "rank": 17,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.32763659723632604
+        },
+        {
+          "rank": 18,
+          "app_id": "3870",
+          "game_title": "7 Ages",
+          "score": 0.323453083894616
+        },
+        {
+          "rank": 19,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.317707440314651
+        },
+        {
+          "rank": 20,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 0.31068312658588587
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_none": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6272376040869858,
+        "sorting_seconds": 0.001038325994159095,
+        "total_seconds": 0.6282759300811449,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 37.45808122330586
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 28.966735922099488
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 25.803891360106007
+        },
+        {
+          "rank": 4,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 19.47820223611905
+        },
+        {
+          "rank": 5,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 17.979878987186815
+        },
+        {
+          "rank": 6,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 17.979878987186815
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 15.315628617580366
+        },
+        {
+          "rank": 8,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 14.983232489322344
+        },
+        {
+          "rank": 9,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 13.817305368648132
+        },
+        {
+          "rank": 10,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 13.48490924039011
+        },
+        {
+          "rank": 11,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 13.48490924039011
+        },
+        {
+          "rank": 12,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 12.152784055586887
+        },
+        {
+          "rank": 13,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 11.986585991457876
+        },
+        {
+          "rank": 14,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 11.986585991457876
+        },
+        {
+          "rank": 15,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 11.986585991457876
+        },
+        {
+          "rank": 16,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 10.820658870783664
+        },
+        {
+          "rank": 17,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 10.654460806654653
+        },
+        {
+          "rank": 18,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 10.654460806654653
+        },
+        {
+          "rank": 19,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 10.488262742525642
+        },
+        {
+          "rank": 20,
+          "app_id": "182028",
+          "game_title": "Through the Ages: A New Story of Civilization",
+          "score": 10.488262742525642
+        }
+      ]
+    },
+    "tf_natural__idf_probabilistic__norm_euclidean": {
+      "tf_method": "natural",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6410357140848646,
+        "sorting_seconds": 0.0010359320003772154,
+        "total_seconds": 0.6420716460852418,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "264647",
+          "game_title": "Age of Civilization",
+          "score": 0.5909835982883931
+        },
+        {
+          "rank": 2,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.5418331128784388
+        },
+        {
+          "rank": 3,
+          "app_id": "77130",
+          "game_title": "Sid Meier's Civilization: The Board Game",
+          "score": 0.4925924501093053
+        },
+        {
+          "rank": 4,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.48792005246122405
+        },
+        {
+          "rank": 5,
+          "app_id": "210663",
+          "game_title": "Tribes: Early Civilization",
+          "score": 0.4686623671546842
+        },
+        {
+          "rank": 6,
+          "app_id": "60",
+          "game_title": "Vinci",
+          "score": 0.45069778302664193
+        },
+        {
+          "rank": 7,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.44309740886002863
+        },
+        {
+          "rank": 8,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 0.4324330419861522
+        },
+        {
+          "rank": 9,
+          "app_id": "3633",
+          "game_title": "Sid Meier's Civilization: The Boardgame",
+          "score": 0.42659499963010605
+        },
+        {
+          "rank": 10,
+          "app_id": "143347",
+          "game_title": "Civilization Central America",
+          "score": 0.41618073489841273
+        },
+        {
+          "rank": 11,
+          "app_id": "248125",
+          "game_title": "Monumental",
+          "score": 0.4098866961454758
+        },
+        {
+          "rank": 12,
+          "app_id": "329551",
+          "game_title": "Mosaic: A Story of Civilization",
+          "score": 0.3877159317594136
+        },
+        {
+          "rank": 13,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.3825749561893498
+        },
+        {
+          "rank": 14,
+          "app_id": "3870",
+          "game_title": "7 Ages",
+          "score": 0.3807538669106558
+        },
+        {
+          "rank": 15,
+          "app_id": "352596",
+          "game_title": "Ancient Realm",
+          "score": 0.37458958260748365
+        },
+        {
+          "rank": 16,
+          "app_id": "233247",
+          "game_title": "Civilization: A New Dawn",
+          "score": 0.3678873326071509
+        },
+        {
+          "rank": 17,
+          "app_id": "462479",
+          "game_title": "Timespan",
+          "score": 0.3568626932113576
+        },
+        {
+          "rank": 18,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.35092191998295713
+        },
+        {
+          "rank": 19,
+          "app_id": "249106",
+          "game_title": "SPQF",
+          "score": 0.3340347718492014
+        },
+        {
+          "rank": 20,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 0.33342010393954497
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6086381529166829,
+        "sorting_seconds": 0.001172035001218319,
+        "total_seconds": 0.6098101879179012,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 5.804840296889199
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 5.467718034430815
+        },
+        {
+          "rank": 3,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 5.05496859451968
+        },
+        {
+          "rank": 4,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 4.967290821249788
+        },
+        {
+          "rank": 5,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 4.746360477498769
+        },
+        {
+          "rank": 6,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 4.463419622029146
+        },
+        {
+          "rank": 7,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 4.410948314555592
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 4.410948314555592
+        },
+        {
+          "rank": 9,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 4.362203060966996
+        },
+        {
+          "rank": 10,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 4.362203060966996
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 4.242489278278127
+        },
+        {
+          "rank": 12,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 4.1447167032555905
+        },
+        {
+          "rank": 13,
+          "app_id": "28143",
+          "game_title": "Race for the Galaxy",
+          "score": 4.1447167032555905
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 4.1447167032555905
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 4.1447167032555905
+        },
+        {
+          "rank": 16,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 4.095971449666994
+        },
+        {
+          "rank": 17,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 4.095971449666994
+        },
+        {
+          "rank": 18,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 4.095971449666994
+        },
+        {
+          "rank": 19,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 4.095971449666994
+        },
+        {
+          "rank": 20,
+          "app_id": "6778",
+          "game_title": "The Settlers of Zarahemla",
+          "score": 3.984336514361019
+        }
+      ]
+    },
+    "tf_logarithmic__idf_classic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6228369158343412,
+        "sorting_seconds": 0.0006758399977115914,
+        "total_seconds": 0.6235127558320528,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.24754893648457793
+        },
+        {
+          "rank": 2,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.23907354420743337
+        },
+        {
+          "rank": 3,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.2323498556366112
+        },
+        {
+          "rank": 4,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.22273488053751608
+        },
+        {
+          "rank": 5,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.2175707283462741
+        },
+        {
+          "rank": 6,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.21748443663369676
+        },
+        {
+          "rank": 7,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.21586279536223663
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.2111342121018086
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.2032722482861351
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.1988255691023554
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.19779910418666485
+        },
+        {
+          "rank": 12,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.19445596261831335
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.19175168673772294
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.1843285326978158
+        },
+        {
+          "rank": 15,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.17737411135474418
+        },
+        {
+          "rank": 16,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.1764359039134426
+        },
+        {
+          "rank": 17,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.17571590362307465
+        },
+        {
+          "rank": 18,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17567038464583015
+        },
+        {
+          "rank": 19,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.17443014201232218
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 0.17364586297885454
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6213420091808075,
+        "sorting_seconds": 0.0007437160093104467,
+        "total_seconds": 0.622085725190118,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 9.482697909295451
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 8.941677245072373
+        },
+        {
+          "rank": 3,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 8.25613796223551
+        },
+        {
+          "rank": 4,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 8.110513154552876
+        },
+        {
+          "rank": 5,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 7.743567945748755
+        },
+        {
+          "rank": 6,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 7.305953646027447
+        },
+        {
+          "rank": 7,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 7.186478846637364
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 7.186478846637364
+        },
+        {
+          "rank": 9,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 7.137842143085857
+        },
+        {
+          "rank": 10,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 7.137842143085857
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 6.939008437223327
+        },
+        {
+          "rank": 12,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 6.744292352287669
+        },
+        {
+          "rank": 13,
+          "app_id": "28143",
+          "game_title": "Race for the Galaxy",
+          "score": 6.744292352287669
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 6.744292352287669
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 6.744292352287669
+        },
+        {
+          "rank": 16,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 6.695655648736162
+        },
+        {
+          "rank": 17,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 6.695655648736162
+        },
+        {
+          "rank": 18,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 6.695655648736162
+        },
+        {
+          "rank": 19,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 6.695655648736162
+        },
+        {
+          "rank": 20,
+          "app_id": "6778",
+          "game_title": "The Settlers of Zarahemla",
+          "score": 6.459006689399766
+        }
+      ]
+    },
+    "tf_logarithmic__idf_smoothed__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6351112079137238,
+        "sorting_seconds": 0.000706688006175682,
+        "total_seconds": 0.6358178959198995,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.25435544439173235
+        },
+        {
+          "rank": 2,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.25313811597758007
+        },
+        {
+          "rank": 3,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.23840205096820027
+        },
+        {
+          "rank": 4,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.23221555451219641
+        },
+        {
+          "rank": 5,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.2257055943867805
+        },
+        {
+          "rank": 6,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.22536431482386166
+        },
+        {
+          "rank": 7,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.22227912859980764
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.22223543764510925
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.22037647524555187
+        },
+        {
+          "rank": 10,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.20906060215302866
+        },
+        {
+          "rank": 11,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.20613998429214586
+        },
+        {
+          "rank": 12,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20249041535427514
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.2009986341005658
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.1939663444479126
+        },
+        {
+          "rank": 15,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 0.1880665513173507
+        },
+        {
+          "rank": 16,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.18660342979373473
+        },
+        {
+          "rank": 17,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 0.18610396260397155
+        },
+        {
+          "rank": 18,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 0.18589211530133243
+        },
+        {
+          "rank": 19,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.18452320228925354
+        },
+        {
+          "rank": 20,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.18426978922748685
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_none": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6389904318493791,
+        "sorting_seconds": 0.0006618339975830168,
+        "total_seconds": 0.6396522658469621,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 5.761184023906132
+        },
+        {
+          "rank": 2,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 5.426080281956022
+        },
+        {
+          "rank": 3,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 5.0170361290348495
+        },
+        {
+          "rank": 4,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 4.930145446627336
+        },
+        {
+          "rank": 5,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 4.711198413449832
+        },
+        {
+          "rank": 6,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 4.429074602973905
+        },
+        {
+          "rank": 7,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 4.3787972741531
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 4.3787972741531
+        },
+        {
+          "rank": 9,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 4.328766671628982
+        },
+        {
+          "rank": 10,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 4.328766671628982
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 4.210127569796402
+        },
+        {
+          "rank": 12,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 4.114955646776224
+        },
+        {
+          "rank": 13,
+          "app_id": "28143",
+          "game_title": "Race for the Galaxy",
+          "score": 4.114955646776224
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 4.114955646776224
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 4.114955646776224
+        },
+        {
+          "rank": 16,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 4.064925044252106
+        },
+        {
+          "rank": 17,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 4.064925044252106
+        },
+        {
+          "rank": 18,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 4.064925044252106
+        },
+        {
+          "rank": 19,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 4.064925044252106
+        },
+        {
+          "rank": 20,
+          "app_id": "6778",
+          "game_title": "The Settlers of Zarahemla",
+          "score": 3.9570230593888813
+        }
+      ]
+    },
+    "tf_logarithmic__idf_probabilistic__norm_euclidean": {
+      "tf_method": "logarithmic",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6579992212209618,
+        "sorting_seconds": 0.0007234389922814444,
+        "total_seconds": 0.6587226602132432,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.24880449151573159
+        },
+        {
+          "rank": 2,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.23977336186139442
+        },
+        {
+          "rank": 3,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.23427162933869797
+        },
+        {
+          "rank": 4,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.2232120073588827
+        },
+        {
+          "rank": 5,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.2188533751559923
+        },
+        {
+          "rank": 6,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.2184361931626229
+        },
+        {
+          "rank": 7,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.21682011130498557
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.2119231861934881
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.20360947305381943
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20001047978796627
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.198237268209155
+        },
+        {
+          "rank": 12,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.19506874718962158
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.1927869476008479
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.18467680224533195
+        },
+        {
+          "rank": 15,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.17819639536907905
+        },
+        {
+          "rank": 16,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17818816859898054
+        },
+        {
+          "rank": 17,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.1778285229043577
+        },
+        {
+          "rank": 18,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.17621702897306962
+        },
+        {
+          "rank": 19,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.1760278032723817
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 0.1741769352373339
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7903937788214535,
+        "sorting_seconds": 0.0009919399890350178,
+        "total_seconds": 0.7913857188104885,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 2.144388818838931
+        },
+        {
+          "rank": 2,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 2.0405763577822538
+        },
+        {
+          "rank": 3,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 2.030822822663289
+        },
+        {
+          "rank": 4,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 2.0218268100306025
+        },
+        {
+          "rank": 5,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 1.9809542097900419
+        },
+        {
+          "rank": 6,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 1.9809542097900419
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 1.9789301069476872
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 1.9533625307145845
+        },
+        {
+          "rank": 9,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 1.911431735041742
+        },
+        {
+          "rank": 10,
+          "app_id": "29256",
+          "game_title": "Origins: How We Became Human",
+          "score": 1.911431735041742
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 1.9006365198825177
+        },
+        {
+          "rank": 12,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 1.8798894137627045
+        },
+        {
+          "rank": 13,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 1.8583364090683605
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 1.8583364090683605
+        },
+        {
+          "rank": 15,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 1.8556376052785541
+        },
+        {
+          "rank": 16,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 1.8264510375914353
+        },
+        {
+          "rank": 17,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 1.8204111762302306
+        },
+        {
+          "rank": 18,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 1.8204111762302306
+        },
+        {
+          "rank": 19,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 1.819959971993355
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 1.81374811789684
+        }
+      ]
+    },
+    "tf_maximum__idf_classic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7987600082560675,
+        "sorting_seconds": 0.0007454900041921064,
+        "total_seconds": 0.7995054982602596,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.2325992581055868
+        },
+        {
+          "rank": 2,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20456696436599836
+        },
+        {
+          "rank": 3,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.20385378867686108
+        },
+        {
+          "rank": 4,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.20356786402211935
+        },
+        {
+          "rank": 5,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.20243834649571718
+        },
+        {
+          "rank": 6,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.19854380759073775
+        },
+        {
+          "rank": 7,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.19705664893458263
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.1900979969523715
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.18942109802382953
+        },
+        {
+          "rank": 10,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.18531412043244777
+        },
+        {
+          "rank": 11,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.18483250830806275
+        },
+        {
+          "rank": 12,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.1788447360987018
+        },
+        {
+          "rank": 13,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.17722676783645241
+        },
+        {
+          "rank": 14,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17628784658706867
+        },
+        {
+          "rank": 15,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.17259054791800638
+        },
+        {
+          "rank": 16,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.17199957012435863
+        },
+        {
+          "rank": 17,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.17034245834247774
+        },
+        {
+          "rank": 18,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.16615706091180837
+        },
+        {
+          "rank": 19,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.16564961426473868
+        },
+        {
+          "rank": 20,
+          "app_id": "207330",
+          "game_title": "Hellas",
+          "score": 0.16489620283069917
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7879526184988208,
+        "sorting_seconds": 0.0006840959977125749,
+        "total_seconds": 0.7886367144965334,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 3.500274565752381
+        },
+        {
+          "rank": 2,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 3.331047355053866
+        },
+        {
+          "rank": 3,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 3.30739064611558
+        },
+        {
+          "rank": 4,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 3.2984146665616656
+        },
+        {
+          "rank": 5,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 3.2297832972445457
+        },
+        {
+          "rank": 6,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 3.2297832972445457
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 3.227763701844915
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 3.1875090564306854
+        },
+        {
+          "rank": 9,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 3.110286023272991
+        },
+        {
+          "rank": 10,
+          "app_id": "29256",
+          "game_title": "Origins: How We Became Human",
+          "score": 3.110286023272991
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 3.099514847808294
+        },
+        {
+          "rank": 12,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 3.062983537494249
+        },
+        {
+          "rank": 13,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 3.023889189293186
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 3.023889189293186
+        },
+        {
+          "rank": 15,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 3.021196395427012
+        },
+        {
+          "rank": 16,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 2.977544498868789
+        },
+        {
+          "rank": 17,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 2.9659395384828393
+        },
+        {
+          "rank": 18,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 2.962177165021896
+        },
+        {
+          "rank": 19,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 2.962177165021896
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 2.9490186045836007
+        }
+      ]
+    },
+    "tf_maximum__idf_smoothed__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8038274697901215,
+        "sorting_seconds": 0.0007039729971438646,
+        "total_seconds": 0.8045314427872654,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.2373364683606622
+        },
+        {
+          "rank": 2,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.21873554341602958
+        },
+        {
+          "rank": 3,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.21327653718892303
+        },
+        {
+          "rank": 4,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.21109073466912676
+        },
+        {
+          "rank": 5,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20867865842435984
+        },
+        {
+          "rank": 6,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.20565768891023734
+        },
+        {
+          "rank": 7,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.20565310731302672
+        },
+        {
+          "rank": 8,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.20453405564373492
+        },
+        {
+          "rank": 9,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.20283470079013635
+        },
+        {
+          "rank": 10,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.19686076697197424
+        },
+        {
+          "rank": 11,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.19142562247902586
+        },
+        {
+          "rank": 12,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.19094724566061103
+        },
+        {
+          "rank": 13,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.19051913683476007
+        },
+        {
+          "rank": 14,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.1825240198229265
+        },
+        {
+          "rank": 15,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.18236673068289525
+        },
+        {
+          "rank": 16,
+          "app_id": "29256",
+          "game_title": "Origins: How We Became Human",
+          "score": 0.18180301878329885
+        },
+        {
+          "rank": 17,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.18033424601941928
+        },
+        {
+          "rank": 18,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.17629278085463573
+        },
+        {
+          "rank": 19,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.17552585716198285
+        },
+        {
+          "rank": 20,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 0.17405001208084192
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_none": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8057266488613095,
+        "sorting_seconds": 0.0007266750035341829,
+        "total_seconds": 0.8064533238648437,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 2.128409017338896
+        },
+        {
+          "rank": 2,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 2.025358147940684
+        },
+        {
+          "rank": 3,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 2.0160896350478064
+        },
+        {
+          "rank": 4,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 2.0068564092628614
+        },
+        {
+          "rank": 5,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 1.9663904722378618
+        },
+        {
+          "rank": 6,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 1.9663904722378618
+        },
+        {
+          "rank": 7,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 1.9643129964362491
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 1.93885710616106
+        },
+        {
+          "rank": 9,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 1.8977067371960878
+        },
+        {
+          "rank": 10,
+          "app_id": "29256",
+          "game_title": "Origins: How We Became Human",
+          "score": 1.8977067371960878
+        },
+        {
+          "rank": 11,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 1.8866268662541539
+        },
+        {
+          "rank": 12,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 1.8661764618068362
+        },
+        {
+          "rank": 13,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 1.8449926611628635
+        },
+        {
+          "rank": 14,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 1.8449926611628635
+        },
+        {
+          "rank": 15,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 1.8422226934273798
+        },
+        {
+          "rank": 16,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 1.8130409941848846
+        },
+        {
+          "rank": 17,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 1.8073397497105599
+        },
+        {
+          "rank": 18,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 1.8073397497105599
+        },
+        {
+          "rank": 19,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 1.8066521136082159
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 1.8008480025901366
+        }
+      ]
+    },
+    "tf_maximum__idf_probabilistic__norm_euclidean": {
+      "tf_method": "maximum",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.8270144937559962,
+        "sorting_seconds": 0.0006872119993204251,
+        "total_seconds": 0.8277017057553167,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.23384799767388031
+        },
+        {
+          "rank": 2,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20578366494153227
+        },
+        {
+          "rank": 3,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.20443452733517642
+        },
+        {
+          "rank": 4,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.2043411700171123
+        },
+        {
+          "rank": 5,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.2038638443757962
+        },
+        {
+          "rank": 6,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.1990960593249885
+        },
+        {
+          "rank": 7,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.19774097417300385
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.1905993385410436
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.18973996905664026
+        },
+        {
+          "rank": 10,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.1857592464630566
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.18567242329195635
+        },
+        {
+          "rank": 12,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.17933359485353184
+        },
+        {
+          "rank": 13,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17882719164057878
+        },
+        {
+          "rank": 14,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.17817182184658809
+        },
+        {
+          "rank": 15,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.17341123404002012
+        },
+        {
+          "rank": 16,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.17222930860147526
+        },
+        {
+          "rank": 17,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.17011631148632045
+        },
+        {
+          "rank": 18,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.16689031529081286
+        },
+        {
+          "rank": 19,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.16586232260972966
+        },
+        {
+          "rank": 20,
+          "app_id": "207330",
+          "game_title": "Hellas",
+          "score": 0.1657465123004232
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6265838541294215,
+        "sorting_seconds": 0.0006634169985773042,
+        "total_seconds": 0.6272472711279988,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 3,
+          "app_id": "145371",
+          "game_title": "Three Kingdoms Redux",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 4,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 5,
+          "app_id": "152846",
+          "game_title": "The Convicted",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 6,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 7,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 8,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 9,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 10,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 11,
+          "app_id": "173346",
+          "game_title": "7 Wonders Duel",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 12,
+          "app_id": "174785",
+          "game_title": "Mare Nostrum: Empires",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 13,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 14,
+          "app_id": "178944",
+          "game_title": "BATTALIA: The Creation",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 15,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 16,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 17,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 18,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 19,
+          "app_id": "199792",
+          "game_title": "Everdell",
+          "score": 3.1857195584029037
+        },
+        {
+          "rank": 20,
+          "app_id": "202583",
+          "game_title": "Rise of Tribes",
+          "score": 3.1857195584029037
+        }
+      ]
+    },
+    "tf_boolean__idf_classic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6419294248189544,
+        "sorting_seconds": 0.0007034320005914196,
+        "total_seconds": 0.6426328568195459,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.21569419497444137
+        },
+        {
+          "rank": 2,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.21205205513628755
+        },
+        {
+          "rank": 3,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.2004686100797668
+        },
+        {
+          "rank": 4,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.20010301867941166
+        },
+        {
+          "rank": 5,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.19463457314043228
+        },
+        {
+          "rank": 6,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.19105868597513304
+        },
+        {
+          "rank": 7,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.18962197182599178
+        },
+        {
+          "rank": 8,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.18076629864115307
+        },
+        {
+          "rank": 9,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.17963838967137546
+        },
+        {
+          "rank": 10,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.17872930775707227
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.17135772010831363
+        },
+        {
+          "rank": 12,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.17039127039699517
+        },
+        {
+          "rank": 13,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.17029480281909584
+        },
+        {
+          "rank": 14,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.16881083771808497
+        },
+        {
+          "rank": 15,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.16867126829438403
+        },
+        {
+          "rank": 16,
+          "app_id": "207330",
+          "game_title": "Hellas",
+          "score": 0.16773739890107556
+        },
+        {
+          "rank": 17,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.16447955948900994
+        },
+        {
+          "rank": 18,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.1634982900134424
+        },
+        {
+          "rank": 19,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 0.16303223038014325
+        },
+        {
+          "rank": 20,
+          "app_id": "37919",
+          "game_title": "Ascending Empires",
+          "score": 0.16150714709207734
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6303666470048483,
+        "sorting_seconds": 0.0007082410011207685,
+        "total_seconds": 0.6310748880059691,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 3,
+          "app_id": "145371",
+          "game_title": "Three Kingdoms Redux",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 4,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 5,
+          "app_id": "152846",
+          "game_title": "The Convicted",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 6,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 7,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 8,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 9,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 10,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 11,
+          "app_id": "173346",
+          "game_title": "7 Wonders Duel",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 12,
+          "app_id": "174785",
+          "game_title": "Mare Nostrum: Empires",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 13,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 14,
+          "app_id": "178944",
+          "game_title": "BATTALIA: The Creation",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 15,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 16,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 17,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 18,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 19,
+          "app_id": "199792",
+          "game_title": "Everdell",
+          "score": 5.1838100387883195
+        },
+        {
+          "rank": 20,
+          "app_id": "202583",
+          "game_title": "Rise of Tribes",
+          "score": 5.1838100387883195
+        }
+      ]
+    },
+    "tf_boolean__idf_smoothed__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6417601121211192,
+        "sorting_seconds": 0.0007175179925980046,
+        "total_seconds": 0.6424776301137172,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.220667582612261
+        },
+        {
+          "rank": 2,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.21649301567609913
+        },
+        {
+          "rank": 3,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.2135443827313916
+        },
+        {
+          "rank": 4,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.2106459829545763
+        },
+        {
+          "rank": 5,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.20611149237930448
+        },
+        {
+          "rank": 6,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.20010423058935162
+        },
+        {
+          "rank": 7,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.1933823811070795
+        },
+        {
+          "rank": 8,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.19191963324656403
+        },
+        {
+          "rank": 9,
+          "app_id": "29256",
+          "game_title": "Origins: How We Became Human",
+          "score": 0.18494752490398103
+        },
+        {
+          "rank": 10,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.18467490681479207
+        },
+        {
+          "rank": 11,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.1841584621389704
+        },
+        {
+          "rank": 12,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.18242546859139447
+        },
+        {
+          "rank": 13,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.18188855477682586
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.1794474903538293
+        },
+        {
+          "rank": 15,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.17861949632824126
+        },
+        {
+          "rank": 16,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.17857403884137601
+        },
+        {
+          "rank": 17,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.17823591513433235
+        },
+        {
+          "rank": 18,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 0.17738149148700078
+        },
+        {
+          "rank": 19,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 0.17501150507528573
+        },
+        {
+          "rank": 20,
+          "app_id": "207330",
+          "game_title": "Hellas",
+          "score": 0.17424904497242608
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_none": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6475195878447266,
+        "sorting_seconds": 0.0009640080097597092,
+        "total_seconds": 0.6484835958544863,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 2,
+          "app_id": "119881",
+          "game_title": "Medioevo Universale",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 3,
+          "app_id": "145371",
+          "game_title": "Three Kingdoms Redux",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 4,
+          "app_id": "146115",
+          "game_title": "StarForce Trilogy",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 5,
+          "app_id": "152846",
+          "game_title": "The Convicted",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 6,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 7,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 8,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 9,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 10,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 11,
+          "app_id": "173346",
+          "game_title": "7 Wonders Duel",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 12,
+          "app_id": "174785",
+          "game_title": "Mare Nostrum: Empires",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 13,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 14,
+          "app_id": "178944",
+          "game_title": "BATTALIA: The Creation",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 15,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 16,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 17,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 18,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 19,
+          "app_id": "199792",
+          "game_title": "Everdell",
+          "score": 3.16284456199348
+        },
+        {
+          "rank": 20,
+          "app_id": "202583",
+          "game_title": "Rise of Tribes",
+          "score": 3.16284456199348
+        }
+      ]
+    },
+    "tf_boolean__idf_probabilistic__norm_euclidean": {
+      "tf_method": "boolean",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.6644282570196083,
+        "sorting_seconds": 0.0006633870070800185,
+        "total_seconds": 0.6650916440266883,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.21685238087198175
+        },
+        {
+          "rank": 2,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.2134155620242445
+        },
+        {
+          "rank": 3,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.20132359315264092
+        },
+        {
+          "rank": 4,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.20062676095657372
+        },
+        {
+          "rank": 5,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.1980389741974823
+        },
+        {
+          "rank": 6,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.19147833661825384
+        },
+        {
+          "rank": 7,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.19079751981511112
+        },
+        {
+          "rank": 8,
+          "app_id": "194097",
+          "game_title": "Catan: Big Game Event Kit",
+          "score": 0.18172610138375853
+        },
+        {
+          "rank": 9,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.1801527454883363
+        },
+        {
+          "rank": 10,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.17856194375474177
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.17174448226881223
+        },
+        {
+          "rank": 12,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.17098326910535308
+        },
+        {
+          "rank": 13,
+          "app_id": "64159",
+          "game_title": "Die Siedler von Catan: Einsteiger-Variante",
+          "score": 0.17050254974372195
+        },
+        {
+          "rank": 14,
+          "app_id": "255507",
+          "game_title": "Orbis",
+          "score": 0.1695361155168686
+        },
+        {
+          "rank": 15,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.16888170024335863
+        },
+        {
+          "rank": 16,
+          "app_id": "207330",
+          "game_title": "Hellas",
+          "score": 0.16855788326529458
+        },
+        {
+          "rank": 17,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.16480303622984419
+        },
+        {
+          "rank": 18,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.16413970452983714
+        },
+        {
+          "rank": 19,
+          "app_id": "193322",
+          "game_title": "Master of Orion: The Board Game",
+          "score": 0.16331754218471917
+        },
+        {
+          "rank": 20,
+          "app_id": "37919",
+          "game_title": "Ascending Empires",
+          "score": 0.16192704873278319
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7359723600820871,
+        "sorting_seconds": 0.0008369510032935068,
+        "total_seconds": 0.7368093110853806,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 4.295801786279918
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 3.8961604604047992
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.8750504158036367
+        },
+        {
+          "rank": 4,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 3.861244650814829
+        },
+        {
+          "rank": 5,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 3.744301151738547
+        },
+        {
+          "rank": 6,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 3.7301882812104443
+        },
+        {
+          "rank": 7,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 3.6877444207032872
+        },
+        {
+          "rank": 8,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 3.66290774056475
+        },
+        {
+          "rank": 9,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 3.6454392748858044
+        },
+        {
+          "rank": 10,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 3.640120832079593
+        },
+        {
+          "rank": 11,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 3.6123353597443
+        },
+        {
+          "rank": 12,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 3.6018345573074715
+        },
+        {
+          "rank": 13,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 3.5293584791045998
+        },
+        {
+          "rank": 14,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 3.526242784178035
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 3.4769099361718125
+        },
+        {
+          "rank": 16,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 3.4572888056816575
+        },
+        {
+          "rank": 17,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 3.4109228940032255
+        },
+        {
+          "rank": 18,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 3.3505796463463504
+        },
+        {
+          "rank": 19,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 3.3294052694669265
+        },
+        {
+          "rank": 20,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 3.3066497630336915
+        }
+      ]
+    },
+    "tf_log_average__idf_classic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "classic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7534717389644356,
+        "sorting_seconds": 0.0007095330074662343,
+        "total_seconds": 0.7541812719719019,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.24754893648457793
+        },
+        {
+          "rank": 2,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.23907354420743343
+        },
+        {
+          "rank": 3,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.23234985563661117
+        },
+        {
+          "rank": 4,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.22273488053751608
+        },
+        {
+          "rank": 5,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.21757072834627406
+        },
+        {
+          "rank": 6,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.21748443663369663
+        },
+        {
+          "rank": 7,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.21586279536223657
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.2111342121018086
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.20327224828613516
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.19882556910235538
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.1977991041866648
+        },
+        {
+          "rank": 12,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.19445596261831338
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.19175168673772292
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.18432853269781577
+        },
+        {
+          "rank": 15,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.1773741113547442
+        },
+        {
+          "rank": 16,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.17643590391344263
+        },
+        {
+          "rank": 17,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.17571590362307465
+        },
+        {
+          "rank": 18,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17567038464583012
+        },
+        {
+          "rank": 19,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.17443014201232218
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 0.17364586297885454
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7376114213402616,
+        "sorting_seconds": 0.0006504229968413711,
+        "total_seconds": 0.738261844337103,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 7.016212176747416
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 6.364707858019718
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 6.337095276001479
+        },
+        {
+          "rank": 4,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 6.299523698313813
+        },
+        {
+          "rank": 5,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 6.105763065380085
+        },
+        {
+          "rank": 6,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 6.1003528274441
+        },
+        {
+          "rank": 7,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 6.028329802832172
+        },
+        {
+          "rank": 8,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 5.991045834031018
+        },
+        {
+          "rank": 9,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 5.959173879251095
+        },
+        {
+          "rank": 10,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 5.956304078009325
+        },
+        {
+          "rank": 11,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 5.885349316857295
+        },
+        {
+          "rank": 12,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 5.860913301981168
+        },
+        {
+          "rank": 13,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 5.775064420001062
+        },
+        {
+          "rank": 14,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 5.757592924673442
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 5.657635677173695
+        },
+        {
+          "rank": 16,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 5.625708129458781
+        },
+        {
+          "rank": 17,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 5.571488387728365
+        },
+        {
+          "rank": 18,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 5.4771689234853635
+        },
+        {
+          "rank": 19,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 5.442555318897687
+        },
+        {
+          "rank": 20,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 5.40116599804016
+        }
+      ]
+    },
+    "tf_log_average__idf_smoothed__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "smoothed",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7544118998775957,
+        "sorting_seconds": 0.0007231189956655726,
+        "total_seconds": 0.7551350188732613,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.25435544439173235
+        },
+        {
+          "rank": 2,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.2531381159775801
+        },
+        {
+          "rank": 3,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.2384020509682002
+        },
+        {
+          "rank": 4,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.2322155545121964
+        },
+        {
+          "rank": 5,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.2257055943867805
+        },
+        {
+          "rank": 6,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.2253643148238616
+        },
+        {
+          "rank": 7,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.22227912859980764
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.22223543764510928
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.22037647524555187
+        },
+        {
+          "rank": 10,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.20906060215302874
+        },
+        {
+          "rank": 11,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.2061399842921458
+        },
+        {
+          "rank": 12,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.20249041535427514
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.2009986341005657
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.19396634444791266
+        },
+        {
+          "rank": 15,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 0.18806655131735067
+        },
+        {
+          "rank": 16,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.18660342979373484
+        },
+        {
+          "rank": 17,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 0.1861039626039715
+        },
+        {
+          "rank": 18,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 0.18589211530133246
+        },
+        {
+          "rank": 19,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.18452320228925362
+        },
+        {
+          "rank": 20,
+          "app_id": "40",
+          "game_title": "Borderlands",
+          "score": 0.18426978922748682
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_none": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "none",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.7641329390316969,
+        "sorting_seconds": 0.0006603610090678558,
+        "total_seconds": 0.7647933000407647,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "71",
+          "game_title": "Civilization",
+          "score": 4.263566105693415
+        },
+        {
+          "rank": 2,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 3.8668587335792717
+        },
+        {
+          "rank": 3,
+          "app_id": "184424",
+          "game_title": "Mega Civilization",
+          "score": 3.8455411417290497
+        },
+        {
+          "rank": 4,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 3.832639716072892
+        },
+        {
+          "rank": 5,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 3.717009247815893
+        },
+        {
+          "rank": 6,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 3.701485313878959
+        },
+        {
+          "rank": 7,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 3.659792270704548
+        },
+        {
+          "rank": 8,
+          "app_id": "164027",
+          "game_title": "Uruk II: Die Entwicklung geht weiter",
+          "score": 3.6349670800891807
+        },
+        {
+          "rank": 9,
+          "app_id": "25420",
+          "game_title": "Ur",
+          "score": 3.6178077869630405
+        },
+        {
+          "rank": 10,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 3.6122192200551746
+        },
+        {
+          "rank": 11,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 3.5860053436533743
+        },
+        {
+          "rank": 12,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 3.575971655361686
+        },
+        {
+          "rank": 13,
+          "app_id": "30658",
+          "game_title": "Rise of Empires",
+          "score": 3.5023058631278916
+        },
+        {
+          "rank": 14,
+          "app_id": "267304",
+          "game_title": "Mega Empires: The West",
+          "score": 3.499873559193729
+        },
+        {
+          "rank": 15,
+          "app_id": "92319",
+          "game_title": "Olympos",
+          "score": 3.4519440530023306
+        },
+        {
+          "rank": 16,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 3.432463811652379
+        },
+        {
+          "rank": 17,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 3.3852994113065566
+        },
+        {
+          "rank": 18,
+          "app_id": "111341",
+          "game_title": "The Great Zimbabwe",
+          "score": 3.325183118232416
+        },
+        {
+          "rank": 19,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 3.3041692376594445
+        },
+        {
+          "rank": 20,
+          "app_id": "217576",
+          "game_title": "Hellenica: Story of Greece",
+          "score": 3.2818095993536507
+        }
+      ]
+    },
+    "tf_log_average__idf_probabilistic__norm_euclidean": {
+      "tf_method": "log_average",
+      "idf_method": "probabilistic",
+      "normalization": "euclidean",
+      "alpha": 0.5,
+      "timing": {
+        "scoring_seconds": 0.778979576920392,
+        "sorting_seconds": 0.0006121009937487543,
+        "total_seconds": 0.7795916779141407,
+        "documents_ranked": 850
+      },
+      "top_results": [
+        {
+          "rank": 1,
+          "app_id": "420523",
+          "game_title": "Monumental Duel: Trade",
+          "score": 0.24880449151573159
+        },
+        {
+          "rank": 2,
+          "app_id": "421310",
+          "game_title": "Beyond the Horizon",
+          "score": 0.23977336186139447
+        },
+        {
+          "rank": 3,
+          "app_id": "197269",
+          "game_title": "Guns &amp; Steel: Renaissance",
+          "score": 0.23427162933869794
+        },
+        {
+          "rank": 4,
+          "app_id": "380109",
+          "game_title": "Gibberers: The Word Game of Language Invention and Civilization Development",
+          "score": 0.22321200735888264
+        },
+        {
+          "rank": 5,
+          "app_id": "176334",
+          "game_title": "Guns &amp; Steel",
+          "score": 0.2188533751559923
+        },
+        {
+          "rank": 6,
+          "app_id": "157096",
+          "game_title": "Historia",
+          "score": 0.21843619316262292
+        },
+        {
+          "rank": 7,
+          "app_id": "250754",
+          "game_title": "Trade on the Tigris",
+          "score": 0.21682011130498557
+        },
+        {
+          "rank": 8,
+          "app_id": "385680",
+          "game_title": "Path of Civilization",
+          "score": 0.21192318619348802
+        },
+        {
+          "rank": 9,
+          "app_id": "400817",
+          "game_title": "Epochs: Course of Cultures",
+          "score": 0.20360947305381943
+        },
+        {
+          "rank": 10,
+          "app_id": "24511",
+          "game_title": "Simply Catan",
+          "score": 0.2000104797879663
+        },
+        {
+          "rank": 11,
+          "app_id": "299659",
+          "game_title": "Clash of Cultures: Monumental Edition",
+          "score": 0.198237268209155
+        },
+        {
+          "rank": 12,
+          "app_id": "154182",
+          "game_title": "Helios",
+          "score": 0.19506874718962167
+        },
+        {
+          "rank": 13,
+          "app_id": "131240",
+          "game_title": "Civilization: The New World",
+          "score": 0.19278694760084794
+        },
+        {
+          "rank": 14,
+          "app_id": "152959",
+          "game_title": "The Settlers of Catan",
+          "score": 0.18467680224533198
+        },
+        {
+          "rank": 15,
+          "app_id": "31745",
+          "game_title": "Utopia",
+          "score": 0.178196395369079
+        },
+        {
+          "rank": 16,
+          "app_id": "272756",
+          "game_title": "Tides of Time: Demo Deck",
+          "score": 0.17818816859898057
+        },
+        {
+          "rank": 17,
+          "app_id": "115944",
+          "game_title": "another damn Civilization game",
+          "score": 0.17782852290435774
+        },
+        {
+          "rank": 18,
+          "app_id": "334537",
+          "game_title": "Altay: Dawn of Civilization",
+          "score": 0.17621702897306962
+        },
+        {
+          "rank": 19,
+          "app_id": "420517",
+          "game_title": "Monumental Duel: Exploration",
+          "score": 0.1760278032723817
+        },
+        {
+          "rank": 20,
+          "app_id": "167590",
+          "game_title": "New Earth",
+          "score": 0.17417693523733394
+        }
+      ]
+    }
+  }
+}

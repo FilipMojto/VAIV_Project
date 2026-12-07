@@ -1,0 +1,28 @@
+{
+  "query_id": "Q09",
+  "query": "solo adventure campaign",
+  "documents": [
+    {
+      "assessment_id": "LX-Q09-001",
+      "app_id": "426342",
+      "appearances": [
+        {
+          "system": "bgg_only",
+          "rank": 16,
+          "score": 4.4288,
+          "game_title": "Aventuria: Curse of the Desert",
+          "report_filename": "solo_adventure_campaign_20261123_050243_975570.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_bgg"
+        },
+        {
+          "system": "enriched",
+          "rank": 16,
+          "score": 4.4288,
+          "game_title": "Aventuria: Curse of the Desert",
+          "report_filename": "solo_adventure_campaign_20261123_050257_228086.json",
+          "index_path": "data/indexes/lucene_aligned/lucene_enriched"
+        }
+      ]
+    }
+  ]
+}
